@@ -3,6 +3,7 @@
 Proyecto de tutorías 1:1 en línea de química y física (incluidas las AP) para alumnos de high school en EE. UU., con maestros de México. Antes se llamaba «Newton & Co. Tutors». Ese nombre sigue en el nombre de la base y de la interfaz de Airtable (hay que cambiarlos a mano), en la landing de Webflow (pendiente) y en el handoff original, que se conserva como histórico.
 
 - Contexto completo: `00-contexto/handoff-original.md`
+- Documento maestro (v0.2, 7 dic 2026): `00-contexto/documento-maestro-2026-12-07.md`. Reúne la planeación académica (perfil del estudiante, programas A/B, siete pilares; los puntos 3 a 6 siguen pendientes), el manual de marca conceptual V1.0 (*Go further, together.*) y los criterios para retomar el trabajo. Son propuestas por aprobar: no presentes como evidencia real los datos ilustrativos que incluye.
 - Idioma de trabajo con Rafael: español. La landing y los materiales para clientes van en inglés.
 
 ## Reglas
