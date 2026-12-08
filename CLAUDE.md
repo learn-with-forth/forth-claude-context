@@ -4,6 +4,8 @@ Proyecto de tutorías 1:1 en línea de química y física (incluidas las AP) par
 
 - Contexto completo: `00-contexto/handoff-original.md`
 - Documento maestro (v0.2, 7 dic 2026): `00-contexto/documento-maestro-2026-12-07.md`. Reúne la planeación académica (perfil del estudiante, programas A/B, siete pilares; los puntos 3 a 6 siguen pendientes), el manual de marca conceptual V1.0 (*Go further, together.*) y los criterios para retomar el trabajo. Son propuestas por aprobar: no presentes como evidencia real los datos ilustrativos que incluye.
+- Documento maestro de marketing (V1, 7 dic 2026): `02-marketing/estrategia/documento-maestro-marketing-v1-2026-12-07.md`. Cubre diagnóstico, competencia, público objetivo, naming, contenido, la campaña piloto de USD 100 y la landing; su Anexo A es el mismo manual de marca V1.0 del documento maestro (solo cambian las referencias visuales, que apuntan a PNG de `visuales/` no incluidos en el repo: usa las páginas del PDF original). También son propuestas por aprobar.
+- Tokens CSS de la marca (colores, tipografía, espaciado, radios): `02-marketing/marca/design-tokens.css`.
 - Idioma de trabajo con Rafael: español. La landing y los materiales para clientes van en inglés.
 
 ## Reglas
@@ -14,7 +16,7 @@ Proyecto de tutorías 1:1 en línea de química y física (incluidas las AP) par
 ## Carpetas
 - `00-contexto/`: handoff, resúmenes y decisiones
 - `01-estrategia/`: oferta, precios, garantía y metas
-- `02-marketing/`: landing, anuncios, contenido y correos
+- `02-marketing/`: landing, anuncios, contenido y correos; `estrategia/` para planes de marketing y `marca/` para identidad y recursos de marca
 - `03-ventas/`: guiones de llamada y clase de diagnóstico
 - `04-operacion/`: maestros, alumnos, sesiones y reportes a padres
 - `05-automatizaciones/`: flujos de Zapier, Webflow y Airtable
