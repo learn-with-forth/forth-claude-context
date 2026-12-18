@@ -3,8 +3,12 @@
 Proyecto de tutorías 1:1 en línea de química y física (incluidas las AP) para alumnos de high school en EE. UU., con maestros de México. Antes se llamaba «Newton & Co. Tutors». Ese nombre sigue en el nombre de la base y de la interfaz de Airtable (hay que cambiarlos a mano), en la landing de Webflow (pendiente) y en el handoff original, que se conserva como histórico.
 
 - Contexto completo: `00-contexto/handoff-original.md`
-- Documento maestro (v0.2, 7 dic 2026): `00-contexto/documento-maestro-2026-12-07.md`. Reúne la planeación académica (perfil del estudiante, programas A/B, siete pilares; los puntos 3 a 6 siguen pendientes), el manual de marca conceptual V1.0 (*Go further, together.*) y los criterios para retomar el trabajo. Son propuestas por aprobar: no presentes como evidencia real los datos ilustrativos que incluye.
+- Documento maestro (v0.2, 7 dic 2026): `00-contexto/documento-maestro-2026-12-07.md`. Reúne la planeación académica (perfil del estudiante, programas A/B, siete pilares; los puntos 3 y 4 están en archivos aparte y los puntos 5 y 6 siguen pendientes), el manual de marca conceptual V1.0 (*Go further, together.*) y los criterios para retomar el trabajo. Son propuestas por aprobar: no presentes como evidencia real los datos ilustrativos que incluye.
 - Documento maestro de marketing (V1, 7 dic 2026): `02-marketing/estrategia/documento-maestro-marketing-v1-2026-12-07.md`. Cubre diagnóstico, competencia, público objetivo, naming, contenido, la campaña piloto de USD 100 y la landing; su Anexo A es el mismo manual de marca V1.0 del documento maestro (solo cambian las referencias visuales, que apuntan a PNG de `visuales/` no incluidos en el repo: usa las páginas del PDF original). También son propuestas por aprobar.
+- Puntos 3 y 4 de la planeación, en `04-operacion/pedagogia/` (17 dic 2026), propuestas por aprobar:
+  - `03-enfoque-pedagogico.md` (v0.2): metodologías, ciclo de acompañamiento, plantilla de sesión, sesión con examen próximo, clase de diagnóstico, diferenciación A/B, motivación, retroalimentación, accesibilidad, evaluación y coherencia con la marca.
+  - `04-contexto-educativo-eeuu.md` (v0.1): sistema escolar, cursos, NGSS, formatos AP/SAT/ACT verificados el 17 dic 2026 (revisar cada ciclo), admisión, IEP/504, zonas horarias, calendario anual y glosario docente.
+  - Cada archivo lleva un registro de versiones al final. Los puntos 5 y 6 siguen pendientes.
 - Tokens CSS de la marca (colores, tipografía, espaciado, radios): `02-marketing/marca/design-tokens.css`.
 - Idioma de trabajo con Rafael: español. La landing y los materiales para clientes van en inglés.
 

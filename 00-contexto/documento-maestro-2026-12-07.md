@@ -52,8 +52,8 @@ Este documento consolida la conversación de planeación educativa. Es una versi
 
 1. Perfil del estudiante y segmentación pedagógica — desarrollado.
 2. Enfoque académico y desarrollo de competencias científicas — desarrollado.
-3. Enfoque pedagógico — pendiente.
-4. Contexto educativo estadounidense — pendiente.
+3. Enfoque pedagógico — en desarrollo (v0.2, ver `04-operacion/pedagogia/03-enfoque-pedagogico.md`).
+4. Contexto educativo estadounidense — en desarrollo (v0.1, ver `04-operacion/pedagogia/04-contexto-educativo-eeuu.md`).
 5. Diseño de materiales educativos — pendiente.
 6. Objetivo general e integración del servicio — pendiente de consolidación.
 
@@ -594,11 +594,15 @@ Science Hooks; Personalized Learning; Real-World Science; Interactive Simulation
 
 Cada unidad debe responder: ¿qué enseñar?, ¿por qué debería interesar?, ¿dónde se aplica?, ¿cómo comprobar comprensión?, ¿cómo puede aparecer en una evaluación?
 
-### 3. Enfoque pedagógico — pendiente de desarrollo
+### 3. Enfoque pedagógico — en desarrollo
+
+> Desarrollado en un archivo aparte (v0.2, 17 dic 2026): [`04-operacion/pedagogia/03-enfoque-pedagogico.md`](../04-operacion/pedagogia/03-enfoque-pedagogico.md). El texto siguiente es la propuesta inicial original.
 
 Propuesta inicial: evaluación diagnóstica, aprendizaje significativo, andamiaje, aprendizaje basado en problemas, evaluación formativa, práctica espaciada y simulación de evaluaciones. Desarrollar metodologías, diseño de sesiones remotas, diferenciación A/B, estrategias motivacionales, retroalimentación, accesibilidad y evaluación.
 
-### 4. Contexto educativo estadounidense — pendiente de desarrollo
+### 4. Contexto educativo estadounidense — en desarrollo
+
+> Desarrollado en un archivo aparte (v0.1, 17 dic 2026): [`04-operacion/pedagogia/04-contexto-educativo-eeuu.md`](../04-operacion/pedagogia/04-contexto-educativo-eeuu.md). El texto siguiente es la nota preliminar original.
 
 Investigar NGSS, variaciones curriculares por escuela y estado, SAT, ACT, AP Chemistry y AP Physics; distinguir estándares, pruebas de admisión y cursos/exámenes avanzados. Verificar especificaciones vigentes y objetivos individuales.
 
