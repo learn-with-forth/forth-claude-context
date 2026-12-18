@@ -96,6 +96,7 @@ El prototipo desarrolla un kit completo para el hook de química **«Why does so
 ## 5.4. Nomenclatura y versiones
 
 - **Código de kit:** `MATERIA-TEMA-NN`, por ejemplo `CHEM-GS-01` (Chemistry, Gas Solubility, kit 1) o `PHYS-PM-01` (Physics, Projectile Motion). Propuesta.
+- **Código de tema:** cada kit se ancla a un tema de los [temarios de clase](temarios/00-indice-y-convenciones.md) (por ejemplo, CHEM-GS-01 → `CHEM-11.03`; PHYS-PM-01 → `PHYS-02.03`). Los temarios proponen que los kits de la v1.0 usen el código de tema más un número de kit (`CHEM-11.03-K1`); decisión abierta.
 - **Pie de cada hoja:** código, tipo de pieza y versión (`v0.1 draft`). La guía del maestro lleva «uso interno».
 - **Archivos:** un HTML por kit en `04-operacion/materiales/`, con los tokens de marca. Las versiones se registran al final de este documento.
 
@@ -150,7 +151,7 @@ El documento maestro enumera los materiales del punto 5. Estado tras esta versi�
 | Bancos de preguntas | Ficha del banco de hooks definida; banco de preguntas tipo examen pendiente (ficha técnica del punto 2.9.3) |
 | Rúbricas | Pendiente (partir de la rúbrica de 4 puntos del punto 2.9.7 y del marco CER) |
 | Diagnósticos | Pendiente (instrumentos del punto 3.5: diagnóstico de 10 preguntas y mini-diagnóstico en vivo) |
-| Planes de estudio | Pendiente (plan escrito del punto 3.3.1) |
+| Planes de estudio | Temarios de clase completos por curso en [`temarios/`](temarios/00-indice-y-convenciones.md) (v1.0 borrador, 17 dic 2026: 472 temas en 7 temarios). Pendiente la plantilla del plan escrito del alumno (punto 3.3.1) |
 | Simuladores | Pendiente (especificación del simulador de baloncesto, punto 2.8.5) |
 | Reportes individuales | Pendiente (reporte semanal a padres, punto 3.8.3, con iconos de marca) |
 
@@ -175,3 +176,4 @@ Siguientes pasos sugeridos: (1) revisar este prototipo con los socios; (2) produ
 ## Registro de versiones
 
 - **v0.1 (17 dic 2026):** versión preliminar. Principios de diseño, sistema visual (roles de color, tipografía, componentes), catálogo y prototipo HTML del kit CHEM-GS-01 (diapositiva, Hook card, Concept notes, Practice, exit ticket, Error Log, guía del maestro) y ficha del banco de Science Hooks con cuatro ejemplos. Estado del resto del alcance y decisiones abiertas.
+- **v0.1, actualización (17 dic 2026):** enlaza los temarios de clase (`temarios/`): código de tema en 5.4 y estado de «Planes de estudio» en 5.7.
