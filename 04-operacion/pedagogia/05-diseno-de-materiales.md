@@ -1,10 +1,12 @@
 # Forth — Punto 5. Diseño de materiales educativos
 
-**Planeación académica y pedagógica | Versión 0.1 (preliminar) | 17 de diciembre de 2026 | Documento interno de trabajo**
+**Planeación académica y pedagógica | Versión 0.2 | 17 de diciembre de 2026 | Documento interno de trabajo**
 
 Desarrolla el punto 5 del [documento maestro](../../00-contexto/documento-maestro-2026-12-07.md) («Diseño de materiales educativos — pendiente de desarrollo»). Se apoya en el pilar 6 (Science Hooks y secuencia Engage → Assess, puntos 2.8.3–2.8.6), el pilar 7 (SCIENCE Method y Student Error Log, puntos 2.9.4 y 2.9.8), el [punto 3](03-enfoque-pedagogico.md) (plantilla de sesión 3.4.1, pistas graduadas 3.4.2, UDL 3.9, retroalimentación 3.8) y el manual de marca V1.0.
 
-**Prototipo visual:** [`04-operacion/materiales/forth-materiales-v0.1.html`](../materiales/forth-materiales-v0.1.html). Se abre en el navegador; cada hoja se imprime en tamaño carta (la diapositiva y el exit ticket, en horizontal).
+**Prototipo visual (v0.1):** [`04-operacion/materiales/forth-materiales-v0.1.html`](../materiales/forth-materiales-v0.1.html). Se abre en el navegador; cada hoja se imprime en tamaño carta (la diapositiva y el exit ticket, en horizontal).
+
+**Materiales v1.0 de química, temas 1–10:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html). Kits completos de `CHEM-00.01` a `CHEM-01.05`; detalle en la sección 5.9.
 
 **Estado.** Todo lo que sigue es **propuesta por aprobar**. El contenido científico del kit de ejemplo es real y está redondeado, pero no ha sido revisado por un maestro de química de Forth; los datos del Error Log son ilustrativos.
 
@@ -143,13 +145,13 @@ Antes de usar el kit con alumnos: revisión por un maestro de química de Forth,
 
 El documento maestro enumera los materiales del punto 5. Estado tras esta versión:
 
-| Material | Estado en v0.1 |
+| Material | Estado (v0.2) |
 |---|---|
-| Contenidos teóricos | Formato definido (Concept notes); un tema desarrollado |
-| Secuencias didácticas | Formato definido (kit + guía del maestro); un kit |
+| Contenidos teóricos | Formato definido (Concept notes); en v0.2, once temas de química (kit de la soda y `CHEM-00.01`–`CHEM-01.05`) |
+| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.2, once kits |
 | Ejercicios | Formato definido (Practice con apoyos que se retiran) |
 | Bancos de preguntas | Ficha del banco de hooks definida; banco de preguntas tipo examen pendiente (ficha técnica del punto 2.9.3) |
-| Rúbricas | Pendiente (partir de la rúbrica de 4 puntos del punto 2.9.7 y del marco CER) |
+| Rúbricas | Rúbrica de 4 puntos para el transfer (marco CER) en cada clave v1.0; pendientes las rúbricas de FRQ (punto 2.9.7) |
 | Diagnósticos | Pendiente (instrumentos del punto 3.5: diagnóstico de 10 preguntas y mini-diagnóstico en vivo) |
 | Planes de estudio | Temarios de clase completos por curso en [`temarios/`](temarios/00-indice-y-convenciones.md) (v1.0 borrador, 17 dic 2026: 472 temas en 7 temarios). Pendiente la plantilla del plan escrito del alumno (punto 3.3.1) |
 | Simuladores | Pendiente (especificación del simulador de baloncesto, punto 2.8.5) |
@@ -171,9 +173,84 @@ El documento maestro enumera los materiales del punto 5. Estado tras esta versi�
 
 Siguientes pasos sugeridos: (1) revisar este prototipo con los socios; (2) producir un segundo kit de física (`PHYS-PM-01`, baloncesto) para validar que el sistema funciona en las dos materias; (3) diseñar el reporte semanal a padres y la plantilla del diagnóstico.
 
+> **Actualización v0.2:** los socios aprobaron el diseño preliminar y se produjo la v1.0 de los materiales de química para los diez primeros temas (sección 5.9). Las decisiones de la tabla siguen abiertas, salvo la de la herramienta de producción, que la v1.0 resuelve de forma provisional (5.9.2).
+
+---
+
+## 5.9. Materiales v1.0: química, temas 1–10
+
+Primera versión de producción del sistema aprobado en la v0.1. Cubre las unidades **CHEM-00 Foundations of Chemistry** y **CHEM-01 Matter and Change** del [temario CHEM](temarios/02-chemistry.md): 10 temas y unas 8 sesiones. La producción del resto del temario espera la luz verde de la directiva.
+
+### 5.9.1. Qué trae cada tema
+
+Siete piezas por tema (63 hojas tamaño carta y 10 diapositivas en total):
+
+| Pieza | Cambio frente a la v0.1 |
+|---|---|
+| Diapositiva del hook (16:9) | Igual |
+| Science Hook card | Igual |
+| Concept notes | La caja inferior derecha cambia según el tema: frases modelo, seguridad de laboratorio, reglas o selección de instrumentos |
+| Practice | La escalera de pistas pasa a una franja horizontal arriba; Practice 1 y 2 van lado a lado. El transfer admite columnas propias además de CER (por ejemplo, «I would change / measure / keep the same») |
+| Exit ticket | Más espacio para escribir |
+| Guía del maestro | Añade el código del tema, las sesiones y una nota para los temas de media sesión |
+| **Clave de respuestas** (nueva) | Respuestas de hook, prácticas, transfer y exit ticket; rúbrica de 4 puntos para el transfer y qué hacer si el alumno falla |
+
+Más tres hojas del curso: el Student Error Log (con ejemplos de esta unidad) y dos hojas de fichas del banco con los diez Science Hooks.
+
+### 5.9.2. Cómo están hechos
+
+- **Contenido separado del diseño.** Los textos de los diez temas están en [`chem-v1.0/temas-01-10.js`](../materiales/chem-v1.0/temas-01-10.js); el diseño común, en `kit.css` y `kit.js`. Corregir un texto se hace en un solo lugar, y un cambio de diseño se aplica a todas las hojas.
+- **Visor:** `index.html` muestra un tema a la vez (enlaces con `#CHEM-00-05`, por ejemplo) y la vista `#curso`. Al imprimir desde el navegador salen solo las hojas del tema abierto, en tamaño carta.
+- **Se abre** con doble clic en cualquier navegador. Requiere conexión para las fuentes Manrope e Inter; sin ella, usa fuentes del sistema y las hojas pueden quedar más largas.
+- **Código de kit:** se adoptó de forma provisional la propuesta de los temarios, `CURSO-UU.TT-K1` (por ejemplo, `CHEM-00.05-K1`), para que kit, temario y registro de dominio compartan clave. Sigue como decisión abierta.
+- **Comprobación:** las 73 piezas se midieron en el navegador: todas caben en su página, con al menos 9 px de margen, y la vista de celular no se desborda a lo ancho.
+
+### 5.9.3. Temas y Science Hooks
+
+| Tema | Science Hook | Origen | Ses. |
+|---|---|---|---:|
+| CHEM-00.01 Scientific method and lab safety | Which melts ice faster: salt or sugar? | Nuevo | 0.5 |
+| CHEM-00.02 Measurement and SI units | Why do doctors say not to measure kids' medicine with a kitchen spoon? | Nuevo | 1 |
+| CHEM-00.03 Significant figures | Your calculator says 2.7058823529. Should you copy every digit? | Nuevo | 1 |
+| CHEM-00.04 Dimensional analysis | How did a units mix-up destroy a spacecraft at Mars? | Nuevo | 1 |
+| CHEM-00.05 Density | Why does a can of diet soda float while regular soda sinks? | Temario | 1 |
+| CHEM-01.01 Classifying matter | The label says "100% pure orange juice." Would a chemist call it pure? | Nuevo | 1 |
+| CHEM-01.02 Physical and chemical properties | Why is there gold inside your phone? | Nuevo | 0.5 |
+| CHEM-01.03 Physical and chemical changes | Why does fruit turn brown after being cut? | Banco 2.8.3 | 0.5 |
+| CHEM-01.04 States of matter and phase changes | Why does popcorn pop? | Banco 2.8.3 | 1 |
+| CHEM-01.05 Separating mixtures | How can a lab tell which pen wrote a mystery note? | Nuevo | 1 |
+
+Los temas de media sesión se planean en pareja: 00.01 con 00.02, y 01.02 con 01.03.
+
+### 5.9.4. Verificación del contenido
+
+Hechos y valores que conviene confirmar en la revisión científica (están redondeados y explicados así a los alumnos):
+
+| Tema | Dato | Nota |
+|---|---|---|
+| 00.01 | La sal derrite el hielo más rápido que la misma masa de azúcar | Más partículas disueltas por gramo; la explicación formal llega en CHEM-11 |
+| 00.02 | Las cucharas de cocina varían de tamaño; se recomienda dosificar en mL con jeringa o vasito | Recomendación pediátrica conocida en EE. UU.; sin cifras en el material |
+| 00.04 | Mars Climate Orbiter (1999): datos en libra-fuerza·segundo frente a newton·segundo | 1 lbf·s ≈ 4.45 N·s |
+| 00.05 | Una lata normal lleva unos 39 g de azúcar; la de dieta flota por su densidad promedio | «Often around 39 g»; varía por marca. Probar la demostración antes |
+| 00.05 | Petróleo ≈ 0.8–0.95 g/mL; agua de mar ≈ 1.03 g/mL | Solo en la clave |
+| 01.01 | Oro de 14 k ≈ 58 % de oro | 14/24 |
+| 01.02 | Cobre funde a 1085 °C; aluminio a 660 °C y 2.70 g/cm³ | Valores redondeados |
+| 01.03 | Oscurecimiento enzimático con oxígeno; el ácido lo frena | Sin nombrar la enzima en el material del alumno |
+| 01.04 | Las palomitas revientan hacia los 180 °C por el vapor de agua interno | Valor aproximado |
+| 01.05 | Cromatografía en papel con plumón lavable; en reciclaje real se usan separadores por corrientes de Foucault | La tinta permanente no se separa con agua |
+
+Los datos de las tablas de práctica y del Error Log son de ejemplo y van marcados como tales.
+
+### 5.9.5. Pendiente para la siguiente versión
+
+- Revisión científica de los diez kits por un maestro de química y prueba con uno o dos alumnos piloto.
+- Confirmar con la directiva si se mantiene este formato antes de producir el resto del temario CHEM (unidades 02–18).
+- Versión en PDF por tema, si las sesiones lo necesitan (depende del formato de trabajo del alumno, 5.8).
+
 ---
 
 ## Registro de versiones
 
 - **v0.1 (17 dic 2026):** versión preliminar. Principios de diseño, sistema visual (roles de color, tipografía, componentes), catálogo y prototipo HTML del kit CHEM-GS-01 (diapositiva, Hook card, Concept notes, Practice, exit ticket, Error Log, guía del maestro) y ficha del banco de Science Hooks con cuatro ejemplos. Estado del resto del alcance y decisiones abiertas.
 - **v0.1, actualización (17 dic 2026):** enlaza los temarios de clase (`temarios/`): código de tema en 5.4 y estado de «Planes de estudio» en 5.7.
+- **v0.2 (17 dic 2026):** nueva sección 5.9 con los materiales v1.0 de química para los temas `CHEM-00.01` a `CHEM-01.05` (`materiales/chem-v1.0/`): siete piezas por tema, nueva clave de respuestas, ajustes de la plantilla de Practice, Error Log y banco de hooks del curso, siete Science Hooks nuevos y tabla de datos para la revisión científica.
