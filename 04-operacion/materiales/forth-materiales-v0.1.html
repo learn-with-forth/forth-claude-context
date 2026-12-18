@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiales Forth v0.1</title>
+<meta name="claude:search" content="Preliminary design of Forth's tutoring materials for high school chemistry and physics: a complete lesson kit built around a Science Hook about why soda loses its fizz. Shows a screen slide, a student hook card, concept notes, scaffolded practice, an exit ticket, an error log, a teacher guide in Spanish and a hook bank card format. Printable letter-size sheets in forest green, ivory, sage and terracotta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Tokens copiados de 02-marketing/marca/design-tokens.css (manual de marca V1.0). Propuesta sujeta a aprobación. */
+:root{
+  --forest:#254538;--ivory:#EDF0E7;--clay:#BB8055;--sage:#B9C4AD;--deep:#172820;--white:#FFFFFF;
+  --sage-soft:#E3E8DC;--clay-soft:#F3E6DB;--line:#C9D1C0;
+  --h:"Manrope",system-ui,sans-serif;--b:"Inter",system-ui,sans-serif;
+  color-scheme:light dark;
+  --bg:light-dark(var(--ivory),var(--deep));--ink:light-dark(var(--forest),var(--ivory));--muted:light-dark(#4d6359,#b9c4ad);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--b);overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--h);margin:0;line-height:1.12}
+p{margin:0}
+svg{display:block}
+.band{padding-block:clamp(28px,4vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+
+/* ---------- Cabecera de la página de revisión ---------- */
+.top{background:var(--forest);color:var(--ivory)}
+.top .logo{width:120px;color:var(--ivory);margin-bottom:28px}
+.top h1{font-size:clamp(34px,5vw,52px);font-weight:800;max-width:22ch;line-height:1.05}
+.top .lead{font-size:18px;max-width:62ch;margin-top:18px;color:#dfe5d8}
+.draft{display:inline-block;margin-top:20px;background:var(--clay);color:var(--deep);font:600 13px/1 var(--b);padding:8px 12px;border-radius:8px}
+.sys{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:40px}
+.sys>div{background:#2e5244;border-radius:12px;padding:18px}
+.sys h3{font-size:16px;font-weight:700;margin-bottom:10px}
+.sys p{font-size:14.5px;color:#dfe5d8}
+.sw{display:flex;gap:8px;margin-bottom:12px}
+.sw i{width:34px;height:34px;border-radius:6px;display:block;border:1px solid #ffffff33}
+.jr{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.jr span{font:600 12.5px/1 var(--b);padding:7px 9px;border-radius:6px;background:var(--sage);color:var(--deep)}
+.jr span.on{background:var(--ivory)}
+.nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:36px;padding-top:20px;border-top:1px solid #ffffff2a}
+.nav a{color:var(--ivory);font:500 14.5px var(--b);text-decoration:none;border-bottom:1px solid var(--clay);padding-bottom:2px}
+.nav a:hover,.nav a:focus-visible{color:var(--white);outline:none;border-bottom-width:2px}
+
+/* ---------- Cada pieza ---------- */
+.piece{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start;padding-block:clamp(28px,4vw,56px);border-top:1px solid light-dark(#cfd6c6,#2e4a3e)}
+.cap{position:sticky;top:24px}
+.cap .k{font:600 12.5px/1 var(--b);text-transform:uppercase;letter-spacing:.06em;color:var(--clay)}
+.cap h2{font-size:clamp(26px,3vw,32px);font-weight:800;margin:10px 0 12px}
+.cap p{font-size:15.5px;color:var(--muted)}
+.cap dl{margin:18px 0 0;display:grid;grid-template-columns:auto 1fr;gap:8px 12px;font-size:14.5px}
+.cap dt{font-weight:600;color:var(--ink)}
+.cap dd{margin:0;color:var(--muted)}
+@media(max-width:860px){.piece{grid-template-columns:minmax(0,1fr)}.cap{position:static}}
+.stage{display:flex;flex-direction:column;gap:20px;align-items:center}
+
+/* ---------- Hoja tamaño carta ---------- */
+.sheet{width:100%;max-width:816px;aspect-ratio:8.5/11;background:var(--white);color:var(--deep);padding:36px 48px 28px;display:flex;flex-direction:column;gap:14px;border-radius:4px;box-shadow:0 1px 2px #17282014,0 8px 28px #17282018;font-size:14px;line-height:1.45}
+.sheet.half{aspect-ratio:11/8.5;max-width:816px}
+.sheet h3{font-size:15px;font-weight:700;color:var(--forest)}
+.sh{display:flex;align-items:center;gap:16px;padding-bottom:12px;border-bottom:2px solid var(--forest)}
+.sh .logo{width:70px;color:var(--forest);flex:none}
+.sh .kind{font:700 12.5px/1.2 var(--b);text-transform:uppercase;letter-spacing:.06em;color:var(--forest)}
+.sh .kind small{display:block;font-weight:500;text-transform:none;letter-spacing:0;color:#5b6f65;font-size:13px;margin-top:3px}
+.sh .fields{margin-left:auto;display:flex;gap:14px;font-size:13px;color:#5b6f65}
+.sh .fields span{border-bottom:1px solid var(--line);min-width:110px;padding-bottom:2px}
+.sf{margin-top:auto;display:flex;justify-content:space-between;gap:12px;font-size:13px;color:#6b7d74;border-top:1px solid var(--line);padding-top:10px}
+.sf b{color:var(--forest);font-family:var(--h);font-weight:700}
+
+/* Recorrido de seis fases (Progress Steps) */
+.path{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.path div{font:600 13px/1.2 var(--b);color:#5b6f65;padding:8px 8px 7px;border-top:4px solid var(--sage-soft)}
+.path div.on{color:var(--forest);border-top-color:var(--forest)}
+.path div.end{border-top-color:var(--clay);color:var(--forest)}
+
+/* Marcador «te toca»: el punto Forth */
+.you::before{content:"";display:inline-block;width:9px;height:9px;background:var(--clay);margin-right:8px;vertical-align:1px}
+.lines{background:repeating-linear-gradient(to bottom,transparent 0 25px,var(--line) 25px 26px);min-height:52px}
+.l1{min-height:26px}.l3{min-height:78px}.l4{min-height:104px}
+.box{border:1.5px solid var(--sage);border-radius:12px;padding:14px 16px}
+.key{background:var(--forest);color:var(--ivory);border-radius:12px;padding:16px 20px}
+.key h3{color:var(--sage);font-size:13px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.key p{font:600 17px/1.4 var(--h)}
+.hint{background:var(--sage-soft);border-radius:12px;padding:12px 14px}
+.warn{background:var(--clay-soft);border-radius:12px;padding:12px 14px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.conf{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.conf span{display:flex;align-items:center;gap:6px;font-size:13px;color:#4d6359}
+.conf span::before{content:"";width:16px;height:16px;border:1.5px solid var(--forest);border-radius:3px}
+.opt{display:grid;gap:6px;margin-top:6px}
+.opt span{display:flex;gap:10px;align-items:flex-start}
+.opt span b{flex:none;width:22px;height:22px;border:1.5px solid var(--forest);border-radius:5px;display:grid;place-items:center;font:700 12.5px var(--h);color:var(--forest)}
+.eq{font:800 24px/1 var(--h);color:var(--forest);letter-spacing:.01em}
+.eq i{font-style:italic}
+table{border-collapse:collapse;width:100%}
+.sheet th,.sheet td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top;font-size:13px}
+.sheet th{font:700 13px var(--b);color:var(--forest);background:var(--sage-soft)}
+.blank{display:inline-block;min-width:64px;border-bottom:1.5px solid var(--forest);height:18px;vertical-align:-4px}
+.sample{font-size:13px;color:#6b7d74;font-style:italic}
+.tag{display:inline-block;font:600 12.5px/1 var(--b);padding:5px 8px;border-radius:6px;background:var(--sage-soft);color:var(--forest)}
+.tag.c{background:var(--clay-soft);color:#6a4325}
+
+/* ---------- Diapositiva 16:9 ---------- */
+.slide{width:100%;max-width:960px;aspect-ratio:16/9;background:var(--forest);color:var(--ivory);border-radius:6px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);overflow:hidden;box-shadow:0 8px 28px #17282030}
+.slide .l{padding:clamp(20px,4.5%,48px);display:flex;flex-direction:column;gap:clamp(8px,2%,18px)}
+.slide .lab{font:700 clamp(10px,1.4vw,14px)/1 var(--b);text-transform:uppercase;letter-spacing:.06em;color:var(--sage);display:flex;align-items:center;gap:10px}
+.slide .lab::before{content:"";width:12px;height:12px;background:var(--clay)}
+.slide h4{font-size:clamp(22px,4.4vw,48px);font-weight:800;line-height:1.05}
+.slide .q{font:500 clamp(12px,1.7vw,18px)/1.35 var(--b);color:#dfe5d8}
+.slide .ch{display:grid;gap:clamp(4px,1%,8px)}
+.slide .ch span{display:flex;gap:10px;align-items:center;font:500 clamp(11px,1.55vw,16px)/1.25 var(--b);background:#2e5244;border-radius:8px;padding:clamp(5px,1.1%,10px) 12px}
+.slide .ch b{flex:none;width:clamp(18px,2.6vw,26px);height:clamp(18px,2.6vw,26px);display:grid;place-items:center;border-radius:5px;background:var(--ivory);color:var(--forest);font:800 clamp(10px,1.4vw,14px) var(--h)}
+.slide .ft{margin-top:auto;display:flex;align-items:center;gap:14px;font-size:clamp(10px,1.3vw,13px);color:var(--sage)}
+.slide .ft .logo{width:clamp(48px,7vw,74px);color:var(--ivory)}
+.slide .r{background:var(--sage);display:grid;place-items:center;padding:6%;color:var(--forest)}
+.slide .r svg{width:78%;height:auto;max-height:100%}
+
+/* ---------- Tarjetas del banco de hooks ---------- */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;flex:1}
+.card{border:1.5px solid var(--sage);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.card .t{display:flex;gap:6px;flex-wrap:wrap}
+.card h4{font-size:18px;font-weight:800;color:var(--forest);line-height:1.2}
+.card .art{background:var(--ivory);border-radius:10px;padding:10px;height:150px;display:grid;place-items:center;color:var(--forest)}
+.card .art svg{height:100%;width:auto}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:0;font-size:13px}
+.card dt{font-weight:600;color:var(--forest)}
+.card dd{margin:0;color:#3d5148}
+
+/* ---------- Guía del maestro ---------- */
+.tl{display:flex;height:34px;border-radius:6px;overflow:hidden;font:600 12.5px/1.1 var(--b)}
+.tl span{display:flex;align-items:center;justify-content:center;text-align:center;padding:0 3px;color:var(--deep);border-right:2px solid var(--white)}
+.tl .s1{background:var(--sage-soft)}.tl .s2{background:var(--sage)}.tl .s3{background:var(--clay);color:var(--deep)}.tl .s4{background:var(--forest);color:var(--ivory)}
+.tlrow{display:grid;grid-template-columns:90px minmax(0,1fr);gap:10px;align-items:center;font-size:13px}
+.steps{display:grid;gap:6px}
+.steps div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px}
+.steps b{font:700 13px var(--h);color:var(--clay)}
+.say{font-style:italic;color:var(--forest)}
+
+/* ---------- Error log ---------- */
+.codes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.codes div{background:var(--ivory);border-radius:8px;padding:7px 8px;font-size:13px;line-height:1.25}
+.codes b{display:block;font:800 13px var(--h);color:var(--forest)}
+.log~tbody td{height:36px}
+.bars{display:grid;gap:5px}
+.bars div{display:grid;grid-template-columns:120px minmax(0,1fr) 26px;gap:8px;align-items:center;font-size:13px}
+.bars i{display:block;height:14px;background:var(--forest);border-radius:3px}
+.bars div:first-child i{background:var(--clay)}
+
+/* ---------- Responsive ---------- */
+@media(max-width:700px){
+  .sheet{aspect-ratio:auto;padding:24px 18px}
+  .g2,.cards{grid-template-columns:minmax(0,1fr)}
+  .g3{grid-template-columns:minmax(0,1fr)}
+  .codes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .path{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sh{flex-wrap:wrap}.sh .fields{margin-left:0;width:100%}
+  .slide{grid-template-columns:minmax(0,1fr);aspect-ratio:auto}.slide .r{display:none}
+  .bars div{grid-template-columns:96px minmax(0,1fr) 22px}
+}
+
+/* ---------- Impresión: solo las hojas ---------- */
+@page{size:letter;margin:0}
+@page wide{size:letter landscape;margin:0}
+@media print{
+  body{background:#fff}
+  .top,.cap,.foot{display:none}
+  .band{padding:0}.piece{display:block;padding:0;border:0}
+  .stage{display:block}
+  .sheet{width:8.5in;max-width:none;height:11in;aspect-ratio:auto;box-shadow:none;border-radius:0;break-after:page;overflow:hidden}
+  .sheet.half,.slide{page:wide;width:11in;height:8.5in;max-width:none;aspect-ratio:auto;border-radius:0;box-shadow:none;break-after:page}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.foot{font-size:14px;color:var(--muted)}
+.foot p{max-width:80ch;margin-bottom:8px}
+</style>
+</head>
+<body>
+
+<!-- ===== Sprite: logo, ilustraciones e iconos ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="56 56 474 176">
+    <path fill="currentColor" d="M79 223V133H62V109H79V94C79 72 92 62 115 62C125 62 133 64 140 66L136 88C129 86 124 85 119 86C113 87 110 92 110 99V109H132V133H110V223H79Z"/>
+    <path fill="currentColor" fill-rule="evenodd" d="M185 106C220 106 243 131 243 166C243 201 220 226 185 226C150 226 126 201 126 166C126 131 150 106 185 106ZM185 131C168 131 157 145 157 166C157 187 168 201 185 201C202 201 212 187 212 166C212 145 202 131 185 131Z"/>
+    <path fill="currentColor" d="M248 109H277V124C285 112 293 106 306 106C313 106 319 108 324 111L314 139C308 136 303 134 297 134C284 134 279 146 279 167V223H248V109Z"/>
+    <path fill="currentColor" d="M320 109V86L351 68V109H371V133H351V184C351 194 354 199 362 199C365 199 368 198 371 197L374 221C365 224 358 226 349 226C329 226 320 215 320 194V133H311V109H320Z"/>
+    <path fill="currentColor" d="M375 65H406V121C416 111 427 106 441 106C465 106 479 121 479 149V223H448V156C448 139 441 131 429 131C415 131 406 142 406 160V223H375V65Z"/>
+    <path fill="#BB8055" d="M523 192H492V223H523V192Z"/>
+  </symbol>
+
+  <!-- Botella de soda abierta; las burbujas que escapan usan currentColor -->
+  <symbol id="soda" viewBox="0 0 200 260">
+    <path d="M45 130H155V236Q155 252 139 252H61Q45 252 45 236Z" fill="#BB8055"/>
+    <path d="M82 52H118V80C118 96 155 104 155 128V236Q155 252 139 252H61Q45 252 45 236V128C45 104 82 96 82 80Z" fill="none" stroke="#254538" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="76" y="46" width="48" height="9" rx="2" fill="#254538"/>
+    <rect x="132" y="10" width="38" height="14" rx="3" fill="#254538" transform="rotate(28 151 17)"/>
+    <rect x="47" y="168" width="106" height="40" fill="#EDF0E7"/>
+    <text x="100" y="196" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="20" fill="#254538">SODA</text>
+    <g fill="#EDF0E7">
+      <circle cx="62" cy="146" r="4"/><circle cx="84" cy="140" r="3"/><circle cx="112" cy="150" r="5"/><circle cx="138" cy="143" r="3.5"/>
+      <circle cx="70" cy="226" r="5"/><circle cx="96" cy="236" r="3"/><circle cx="122" cy="222" r="4"/><circle cx="142" cy="236" r="3"/><circle cx="58" cy="244" r="2.5"/>
+      <circle cx="100" cy="118" r="4"/><circle cx="92" cy="98" r="3"/><circle cx="106" cy="82" r="3.5"/>
+    </g>
+    <g fill="none" stroke="currentColor" stroke-width="3">
+      <circle cx="96" cy="34" r="5"/><circle cx="110" cy="20" r="4"/><circle cx="86" cy="12" r="6"/><circle cx="118" cy="40" r="3"/>
+    </g>
+  </symbol>
+
+  <symbol id="ball" viewBox="0 0 160 100">
+    <line x1="4" y1="94" x2="156" y2="94" stroke="#B9C4AD" stroke-width="3"/>
+    <path d="M24 70L132 44" stroke="#B9C4AD" stroke-width="2.5" stroke-dasharray="5 5" fill="none"/>
+    <path d="M24 64Q76 -12 134 40" stroke="#254538" stroke-width="3" stroke-dasharray="6 5" fill="none"/>
+    <line x1="152" y1="14" x2="152" y2="56" stroke="#254538" stroke-width="4"/>
+    <line x1="124" y1="44" x2="150" y2="44" stroke="#BB8055" stroke-width="4"/>
+    <path d="M127 46L131 60M137 46L137 60M147 46L143 60" stroke="#254538" stroke-width="1.6"/>
+    <circle cx="20" cy="72" r="9" fill="#BB8055"/>
+    <path d="M11 72H29M20 63V81" stroke="#254538" stroke-width="1.6"/>
+  </symbol>
+
+  <symbol id="ice" viewBox="0 0 160 100">
+    <path d="M44 48L52 94H108L116 48Z" fill="#B9C4AD"/>
+    <path d="M40 8L52 94H108L120 8" fill="none" stroke="#254538" stroke-width="3.5" stroke-linejoin="round"/>
+    <line x1="45" y1="48" x2="115" y2="48" stroke="#254538" stroke-width="2"/>
+    <rect x="66" y="30" width="30" height="28" rx="3" fill="#FFFFFF" stroke="#254538" stroke-width="3" transform="rotate(-8 81 44)"/>
+    <text x="124" y="52" font-family="Inter,sans-serif" font-size="11" fill="#254538">water</text>
+  </symbol>
+
+  <symbol id="spoons" viewBox="0 0 160 100">
+    <text x="41" y="16" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="12" fill="#254538">20 °C</text>
+    <text x="119" y="16" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="12" fill="#254538">20 °C</text>
+    <path d="M41 24V50M33 42L41 52L49 42" fill="none" stroke="#BB8055" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M119 24V50M114 44L119 52L124 44" fill="none" stroke="#BB8055" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="10" y="58" width="62" height="28" rx="4" fill="#B9C4AD" stroke="#254538" stroke-width="2.5"/>
+    <rect x="88" y="58" width="62" height="28" rx="4" fill="#F3E6DB" stroke="#254538" stroke-width="2.5"/>
+    <path d="M96 66H140M96 72H132M96 78H142" stroke="#BB8055" stroke-width="1.4"/>
+    <text x="41" y="99" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="#254538">metal</text>
+    <text x="119" y="99" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="#254538">wood</text>
+  </symbol>
+
+  <!-- Iconos de 02-marketing/marca/iconos (trazo 1.8) -->
+  <symbol id="i-progress" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3V21H21M7 15L12 10L16 14L21 7M21 12V7H16"/></symbol>
+  <symbol id="i-test" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4H17C18.1 4 19 4.9 19 6V20C19 21.1 18.1 22 17 22H7C5.9 22 5 21.1 5 20V6C5 4.9 5.9 4 7 4Z"/><path d="M10 2H14C14.55 2 15 2.45 15 3V5C15 5.55 14.55 6 14 6H10C9.45 6 9 5.55 9 5V3C9 2.45 9.45 2 10 2Z"/><path d="M8 12L10 14L14 10M8 18H16"/></symbol>
+</svg>
+
+<!-- ===== Cabecera de revisión (en español, para los socios) ===== -->
+<header class="top band">
+  <div class="wrap">
+    <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+    <h1>Materiales de clase: un kit completo alrededor de un Science Hook</h1>
+    <p class="lead">Versión preliminar del punto 5. Cada pieza sigue la misma secuencia (Engage → Predict → Explain → Apply → Transfer → Assess) y el mismo tema, para que el maestro tenga un guion claro y el alumno reconozca dónde está en cada momento de la sesión. Materiales del alumno en inglés; planeación docente en español.</p>
+    <span class="draft">Propuesta por aprobar · contenido de ejemplo, no material validado</span>
+
+    <div class="sys">
+      <div>
+        <div class="sw"><i style="background:#EDF0E7"></i><i style="background:#254538"></i><i style="background:#B9C4AD"></i><i style="background:#BB8055"></i></div>
+        <h3>Cada color tiene un trabajo</h3>
+        <p>Blanco o ivory es el papel. Forest da estructura e ideas clave. Sage marca apoyo (pistas, vocabulario). Clay se reserva para lo que hace el alumno.</p>
+      </div>
+      <div>
+        <div class="jr"><span class="on">Engage</span><span class="on">Predict</span><span>Explain</span><span>Apply</span><span>Transfer</span><span>Assess</span></div>
+        <h3>Un recorrido visible</h3>
+        <p>La barra de seis fases (recurso <em>Progress Steps</em> del manual) aparece en cada hoja y marca en qué parte del recorrido está.</p>
+      </div>
+      <div>
+        <div class="sw"><i style="background:#BB8055;width:16px;height:16px;margin:9px 0;border-radius:0;border:0"></i></div>
+        <h3>El punto Forth = te toca</h3>
+        <p>El cuadrado terracota del logo señala cada lugar donde el alumno predice, escribe o resuelve. Una sola regla, fácil de aprender.</p>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Piezas del kit">
+      <a href="#slide">Diapositiva del hook</a><a href="#hook">Hook card</a><a href="#notes">Concept notes</a><a href="#practice">Practice</a><a href="#exit">Exit ticket</a><a href="#errors">Error log</a><a href="#guide">Guía del maestro</a><a href="#bank">Banco de hooks</a>
+    </nav>
+  </div>
+</header>
+
+<main class="band">
+<div class="wrap">
+
+<!-- ===== 1. Diapositiva ===== -->
+<section class="piece" id="slide">
+  <div class="cap">
+    <span class="k">Pantalla compartida</span>
+    <h2>Diapositiva del hook</h2>
+    <p>Lo primero que ve el alumno al empezar el tema: una pregunta grande y tres predicciones. Formato 16:9 para compartir pantalla; combinación <em>Signature</em> del manual (ivory sobre forest).</p>
+    <dl><dt>Quién</dt><dd>Maestro, en pantalla</dd><dt>Cuándo</dt><dd>Bloque 3 (hook, 4 min)</dd><dt>Fase</dt><dd>Engage · Predict</dd></dl>
+  </div>
+  <div class="stage">
+    <div class="slide" role="img" aria-label="Diapositiva: Why does soda lose its fizz after you open it?">
+      <div class="l">
+        <span class="lab">Science Hook · Chemistry</span>
+        <h4>Why does soda lose its fizz after you open it?</h4>
+        <p class="q">Before we explain anything: what do you think is inside the bubbles?</p>
+        <div class="ch">
+          <span><b>A</b>Air that got trapped when the can was filled</span>
+          <span><b>B</b>A gas that was dissolved in the drink all along</span>
+          <span><b>C</b>A new gas made by a reaction when you open it</span>
+        </div>
+        <div class="ft"><svg class="logo" viewBox="0 0 474 176"><use href="#logo"/></svg><span>Pick one and tell me why.</span></div>
+      </div>
+      <div class="r"><svg viewBox="0 0 200 260"><use href="#soda"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. Hook card ===== -->
+<section class="piece" id="hook">
+  <div class="cap">
+    <span class="k">Alumno · 1 hoja</span>
+    <h2>Science Hook card</h2>
+    <p>La hoja que abre y cierra el tema. Arriba registra lo que observa y su predicción con nivel de confianza; al final de la sesión vuelve a ella para comprobarla. Así el hook se conecta con el objetivo y no queda como entretenimiento suelto.</p>
+    <dl><dt>Quién</dt><dd>Alumno</dd><dt>Cuándo</dt><dd>Bloques 3 y 7</dd><dt>Fase</dt><dd>Engage · Predict · Assess</dd></dl>
+  </div>
+  <div class="stage">
+    <article class="sheet">
+      <header class="sh">
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <div class="kind">Science Hook<small>Chemistry · Gas solubility</small></div>
+        <div class="fields"><span>Name</span><span>Date</span></div>
+      </header>
+
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) 140px;gap:20px;align-items:center">
+        <div>
+          <h2 style="font-size:34px;font-weight:800;color:var(--forest);line-height:1.08">Why does soda lose its fizz after you open it?</h2>
+          <p style="margin-top:10px;font-size:15px;color:#3d5148">A sealed soda can sit on a shelf for months and stay fizzy. Open it, and in a few hours it's flat. Something changed the moment you opened it. Let's figure out what.</p>
+        </div>
+        <div style="background:var(--ivory);border-radius:12px;padding:12px;color:var(--forest)"><svg viewBox="0 0 200 260" style="width:100%;height:auto" aria-hidden="true"><use href="#soda"/></svg></div>
+      </div>
+
+      <div class="path" aria-label="Recorrido: Engage y Predict ahora; Assess al final"><div class="on">Engage</div><div class="on">Predict</div><div>Explain</div><div>Apply</div><div>Transfer</div><div class="end">Assess</div></div>
+
+      <div class="g2">
+        <div class="box">
+          <h3 class="you">Notice</h3>
+          <p style="margin:4px 0 6px">Watch a soda being opened. Write two things you see or hear.</p>
+          <div class="lines"></div>
+        </div>
+        <div class="box">
+          <h3 class="you">Wonder</h3>
+          <p style="margin:4px 0 6px">Write one question you have about what's happening.</p>
+          <div class="lines"></div>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3 class="you">Predict: what is inside the bubbles?</h3>
+        <div class="opt">
+          <span><b>A</b>Air that got trapped when the can was filled</span>
+          <span><b>B</b>A gas that was dissolved in the drink all along</span>
+          <span><b>C</b>A new gas made by a reaction when you open it</span>
+        </div>
+        <p style="margin:10px 0 4px">I think so because…</p>
+        <div class="lines"></div>
+        <p style="margin-top:6px;font-weight:600;color:var(--forest)">How sure are you?</p>
+        <div class="conf"><span>1 Guessing</span><span>2 Unsure</span><span>3 Fairly sure</span><span>4 Certain</span></div>
+      </div>
+
+      <div class="box" style="border-color:var(--clay);background:#fdf9f5">
+        <h3 class="you">At the end of the session: check your prediction</h3>
+        <div class="opt" style="grid-template-columns:repeat(3,auto);justify-content:start;gap:6px 22px">
+          <span><b></b>I was right</span><span><b></b>Partly right</span><span><b></b>I changed my mind</span>
+        </div>
+        <p style="margin:10px 0 4px">Now I can explain it like this:</p>
+        <div class="lines"></div>
+      </div>
+
+      <footer class="sf"><span><b>forth.</b> Go further, together.</span><span>CHEM-GS-01 · Hook card · v0.1 draft</span></footer>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 3. Concept notes ===== -->
+<section class="piece" id="notes">
+  <div class="cap">
+    <span class="k">Alumno · 1 hoja</span>
+    <h2>Concept notes</h2>
+    <p>Una sola idea clave, un diagrama que la muestra funcionando y un ejemplo resuelto con el SCIENCE Method. Incluye vocabulario y frases modelo para alumnos que aprenden inglés, y los errores típicos con su código del Error Log.</p>
+    <dl><dt>Quién</dt><dd>Alumno y maestro</dd><dt>Cuándo</dt><dd>Bloque 4 (explicación y modelado)</dd><dt>Fase</dt><dd>Explain</dd></dl>
+  </div>
+  <div class="stage">
+    <article class="sheet">
+      <header class="sh">
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <div class="kind">Concept notes<small>Gas solubility and Henry's law</small></div>
+        <div class="fields"><span>Name</span></div>
+      </header>
+      <div class="path"><div class="on">Engage</div><div class="on">Predict</div><div class="on">Explain</div><div>Apply</div><div>Transfer</div><div>Assess</div></div>
+
+      <div style="display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:16px;align-items:center">
+      <div class="key">
+        <h3>The big idea</h3>
+        <p>A gas dissolves better in a liquid when its pressure above the liquid is higher. Lower that pressure, and the extra gas escapes as bubbles.</p>
+      </div>
+
+      <svg viewBox="0 0 420 240" style="width:100%;height:auto;max-height:196px" role="img" aria-label="Diagram: a sealed bottle with high CO2 pressure and many dissolved CO2 molecules, next to an open bottle where CO2 escapes as bubbles">
+        <g font-family="Inter,sans-serif" font-size="15" font-weight="600" fill="#254538">
+          <g transform="translate(-20 0)">
+            <path d="M70 36H110V56C110 68 140 74 140 90V176Q140 188 128 188H52Q40 188 40 176V90C40 74 70 68 70 56Z" fill="#fff" stroke="#254538" stroke-width="3"/>
+            <path d="M40 104H140V176Q140 188 128 188H52Q40 188 40 176Z" fill="#BB8055" fill-opacity=".3"/>
+            <rect x="64" y="26" width="52" height="12" rx="2" fill="#254538"/>
+            <g><circle cx="56" cy="96" r="4"/><circle cx="72" cy="90" r="4"/><circle cx="90" cy="96" r="4"/><circle cx="108" cy="90" r="4"/><circle cx="124" cy="96" r="4"/><circle cx="86" cy="74" r="4"/><circle cx="96" cy="60" r="4"/>
+            <circle cx="52" cy="118" r="4"/><circle cx="70" cy="126" r="4"/><circle cx="92" cy="116" r="4"/><circle cx="114" cy="124" r="4"/><circle cx="130" cy="114" r="4"/><circle cx="58" cy="146" r="4"/><circle cx="80" cy="152" r="4"/><circle cx="102" cy="142" r="4"/><circle cx="124" cy="150" r="4"/><circle cx="66" cy="172" r="4"/><circle cx="90" cy="176" r="4"/><circle cx="114" cy="170" r="4"/><circle cx="132" cy="176" r="4"/></g>
+            <text x="90" y="16" text-anchor="middle" font-weight="700">Sealed</text>
+            <text x="90" y="212" text-anchor="middle" font-size="14">High pressure:</text>
+            <text x="90" y="230" text-anchor="middle" font-size="14" font-weight="400">lots of CO₂ dissolved</text>
+          </g>
+          <path d="M140 112H184" stroke="#BB8055" stroke-width="4" stroke-linecap="round"/><path d="M176 103L188 112L176 121" fill="none" stroke="#BB8055" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="164" y="94" text-anchor="middle" font-size="13" font-weight="500" fill="#5b6f65">open it</text>
+          <g transform="translate(-100 0)">
+            <path d="M350 36H390V56C390 68 420 74 420 90V176Q420 188 408 188H332Q320 188 320 176V90C320 74 350 68 350 56Z" fill="#fff" stroke="#254538" stroke-width="3"/>
+            <path d="M320 104H420V176Q420 188 408 188H332Q320 188 320 176Z" fill="#BB8055" fill-opacity=".3"/>
+            <g><circle cx="342" cy="150" r="4"/><circle cx="396" cy="166" r="4"/><circle cx="366" cy="176" r="4"/><circle cx="404" cy="124" r="4"/></g>
+            <g fill="none" stroke="#254538" stroke-width="2"><circle cx="360" cy="132" r="6"/><circle cx="372" cy="110" r="5"/><circle cx="368" cy="82" r="5"/><circle cx="376" cy="54" r="5"/><circle cx="364" cy="24" r="5"/><circle cx="384" cy="10" r="4"/></g>
+            <g><circle cx="368" cy="82" r="2.5"/><circle cx="376" cy="54" r="2.5"/><circle cx="364" cy="24" r="2.5"/><circle cx="360" cy="132" r="2.5"/><circle cx="372" cy="110" r="2.5"/></g>
+            <text x="370" y="212" text-anchor="middle" font-size="14">Low pressure:</text>
+            <text x="370" y="230" text-anchor="middle" font-size="14" font-weight="400">CO₂ escapes as bubbles</text>
+          </g>
+          <circle cx="344" cy="104" r="4"/><text x="354" y="109" font-size="14" font-weight="400">= CO₂</text>
+          <text x="340" y="128" font-size="12" font-weight="400" fill="#5b6f65">not to scale</text>
+        </g>
+      </svg>
+      </div>
+
+      <div class="g2">
+        <div class="box">
+          <h3>Henry's law</h3>
+          <p class="eq" style="margin:6px 0 8px"><i>C</i> = <i>k</i><sub style="font-size:14px">H</sub> × <i>P</i></p>
+          <p><b>C</b>: dissolved gas (mol/L)<br><b>k<sub>H</sub></b>: constant for that gas, liquid and temperature<br><b>P</b>: pressure of the gas above the liquid (atm)</p>
+          <p style="margin-top:8px;color:var(--forest);font-weight:600">Double the pressure → double the dissolved gas.</p>
+        </div>
+        <div class="hint">
+          <h3>Words to know</h3>
+          <p style="margin-top:6px"><b>dissolve</b>: mix into a liquid evenly<br><b>solubility</b>: how much can dissolve<br><b>pressure</b>: how hard a gas pushes on a surface<br><b>equilibrium</b>: a balance where gas enters and leaves the liquid at the same rate<br><b>warmer liquid</b>: holds <em>less</em> gas</p>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:6px">Worked example with the SCIENCE Method</h3>
+        <p style="margin-bottom:6px">A sealed soda has CO₂ at 2.5 atm. At 25 °C, <i>k</i><sub>H</sub> for CO₂ is 0.034 mol/(L·atm). How much CO₂ is dissolved?</p>
+        <table>
+          <tbody>
+            <tr><th style="width:118px">S · Scan</th><td>Asked for: concentration of dissolved CO₂.</td></tr>
+            <tr><th>C · Clarify</th><td><i>P</i> = 2.5 atm, <i>k</i><sub>H</sub> = 0.034 mol/(L·atm), T = 25 °C.</td></tr>
+            <tr><th>I · Identify</th><td>Henry's law: <i>C</i> = <i>k</i><sub>H</sub> × <i>P</i>.</td></tr>
+            <tr><th>E · Execute</th><td><i>C</i> = 0.034 × 2.5 = <b>0.085 mol/L</b></td></tr>
+            <tr><th>N · Note</th><td>0.085 mol/L of CO₂ (two significant figures).</td></tr>
+            <tr><th>C · Check</th><td>atm cancels and leaves mol/L. Much higher pressure than open air, so much more gas. Makes sense.</td></tr>
+            <tr><th>E · Evaluate</th><td>Open air has only about 0.0004 atm of CO₂, so <i>C</i> drops to about 0.000014 mol/L: thousands of times less. The extra CO₂ leaves as bubbles.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="g2">
+        <div class="warn">
+          <h3>Watch out</h3>
+          <p style="margin-top:4px">The bubbles are CO₂, not air. Opening doesn't make gas: it was dissolved all along. If <i>P</i> is in kPa, convert first: 1 atm = 101.3 kPa <span class="tag c">E04 units</span></p>
+        </div>
+        <div class="hint">
+          <h3>Say it like a scientist</h3>
+          <p style="margin-top:4px" class="say">"When the pressure of CO₂ decreases, its solubility decreases, so…"<br>"The data show that… because…"</p>
+        </div>
+      </div>
+
+      <footer class="sf"><span><b>forth.</b> Go further, together.</span><span>CHEM-GS-01 · Concept notes · v0.1 draft</span></footer>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 4. Practice ===== -->
+<section class="piece" id="practice">
+  <div class="cap">
+    <span class="k">Alumno · 1 hoja</span>
+    <h2>Practice</h2>
+    <p>Práctica con apoyos que se retiran: el primer problema está casi resuelto, el segundo tiene una pista y el tercero va sin ayuda, con datos. Cierra con un problema de transferencia que pide una respuesta CER. La escalera de pistas es la misma del punto 3.4.2.</p>
+    <dl><dt>Quién</dt><dd>Alumno, en la pizarra o el cuaderno</dd><dt>Cuándo</dt><dd>Bloques 5 y 6</dd><dt>Fase</dt><dd>Apply · Transfer</dd></dl>
+  </div>
+  <div class="stage">
+    <article class="sheet">
+      <header class="sh">
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <div class="kind">Practice<small>Henry's law, step by step</small></div>
+        <div class="fields"><span>Name</span><span>Date</span></div>
+      </header>
+      <div class="path"><div class="on">Engage</div><div class="on">Predict</div><div class="on">Explain</div><div class="on">Apply</div><div class="on">Transfer</div><div>Assess</div></div>
+
+      <div style="display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:16px;align-items:start">
+        <div style="display:grid;gap:12px">
+          <div class="box">
+            <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 class="you">1. Guided</h3><span class="tag">We do it together</span></div>
+            <p style="margin:6px 0">A can of sparkling water is sealed with CO₂ at 3.0 atm. <i>k</i><sub>H</sub> = 0.034 mol/(L·atm). How much CO₂ is dissolved?</p>
+            <p style="font-size:15px"><i>C</i> = <i>k</i><sub>H</sub> × <i>P</i> = <span class="blank"></span> × <span class="blank"></span> = <span class="blank"></span> mol/L</p>
+          </div>
+          <div class="box">
+            <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 class="you">2. A little help</h3><span class="tag">One hint</span></div>
+            <p style="margin:6px 0">Another bottle has CO₂ at 202.6 kPa. Same <i>k</i><sub>H</sub>. How much CO₂ is dissolved?</p>
+            <p style="font-size:13px;color:#4d6359;margin-bottom:4px">Hint: look at the units of <i>k</i><sub>H</sub> before you calculate.</p>
+            <div class="lines"></div>
+          </div>
+          <div class="box">
+            <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 class="you">3. On your own</h3><span class="tag">Data</span></div>
+            <div style="display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;margin-top:6px">
+              <table><thead><tr><th>P (atm)</th><th>C (mol/L)</th></tr></thead><tbody><tr><td>1.0</td><td>0.034</td></tr><tr><td>2.0</td><td>0.068</td></tr><tr><td>3.0</td><td>0.102</td></tr><tr><td>4.0</td><td>0.136</td></tr></tbody></table>
+              <div><p>a) Describe the pattern in one sentence.</p><div class="lines l1"></div><p style="margin-top:4px">b) Predict <i>C</i> at 5.0 atm and show how.</p><div class="lines l1"></div></div>
+            </div>
+          </div>
+        </div>
+        <aside class="hint" style="align-self:stretch">
+          <h3>Stuck? Climb the hint ladder</h3>
+          <ol style="margin:8px 0 0;padding-left:18px;display:grid;gap:8px;font-size:13px">
+            <li>Re-read: what is the question asking for?</li>
+            <li>Which idea connects pressure and dissolved gas?</li>
+            <li>Check one step: do your units match <i>k</i><sub>H</sub>?</li>
+            <li>Ask your tutor to show one step, then finish it yourself.</li>
+          </ol>
+          <p style="margin-top:14px;font-size:13px;color:#3d5148">Got it wrong? Good: that's information. Write the error code in your Error Log.</p>
+        </aside>
+      </div>
+
+      <div class="box" style="border-color:var(--forest)">
+        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 class="you">4. Real world: fish on a hot day</h3><span class="tag c">Transfer</span></div>
+        <p style="margin:6px 0 8px">On hot summer days, fish in shallow ponds sometimes swim near the surface, gulping. Use what you learned about gases and temperature to explain why.</p>
+        <div class="g3">
+          <div><p style="font-weight:600;color:var(--forest)">Claim</p><p style="font-size:13px;color:#4d6359">What is happening?</p><div class="lines l3"></div></div>
+          <div><p style="font-weight:600;color:var(--forest)">Evidence</p><p style="font-size:13px;color:#4d6359">What do you know that supports it?</p><div class="lines l3"></div></div>
+          <div><p style="font-weight:600;color:var(--forest)">Reasoning</p><p style="font-size:13px;color:#4d6359">Which science idea connects them?</p><div class="lines l3"></div></div>
+        </div>
+      </div>
+
+      <footer class="sf"><span><b>forth.</b> Go further, together.</span><span>CHEM-GS-01 · Practice · v0.1 draft</span></footer>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 5. Exit ticket ===== -->
+<section class="piece" id="exit">
+  <div class="cap">
+    <span class="k">Alumno · media hoja</span>
+    <h2>Exit ticket</h2>
+    <p>Dos preguntas que comprueban la idea central, una autoevaluación y la confianza del 1 al 4. Lo que el alumno escribe aquí alimenta el registro de la sesión en Airtable y el reporte semanal a padres.</p>
+    <dl><dt>Quién</dt><dd>Alumno; el maestro anota códigos</dd><dt>Cuándo</dt><dd>Bloque 7 (5 min)</dd><dt>Fase</dt><dd>Assess</dd></dl>
+  </div>
+  <div class="stage">
+    <article class="sheet half">
+      <header class="sh">
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <div class="kind">Exit ticket<small>Gas solubility</small></div>
+        <div class="fields"><span>Name</span><span>Date</span></div>
+      </header>
+      <div class="g2" style="flex:1">
+        <div style="display:grid;gap:12px;align-content:start">
+          <div>
+            <h3 class="you">1. You open a cold soda and a warm soda at the same time. Which goes flat faster?</h3>
+            <div class="opt" style="grid-template-columns:repeat(3,auto);justify-content:start;gap:6px 20px"><span><b>A</b>Cold</span><span><b>B</b>Warm</span><span><b>C</b>Same</span></div>
+            <p style="margin:8px 0 2px">Because…</p><div class="lines l3"></div>
+          </div>
+          <div>
+            <h3 class="you">2. If the CO₂ pressure is cut in half, the dissolved CO₂ is…</h3>
+            <div class="opt" style="grid-template-columns:repeat(2,auto);justify-content:start;gap:6px 24px"><span><b>A</b>doubled</span><span><b>B</b>halved</span><span><b>C</b>unchanged</span><span><b>D</b>zero</span></div>
+          </div>
+        </div>
+        <div style="display:grid;gap:12px;align-content:start">
+          <div><h3 class="you">One thing I understand now</h3><div class="lines l3"></div></div>
+          <div><h3 class="you">One thing I'm still unsure about</h3><div class="lines l3"></div></div>
+          <div><h3 class="you">How confident do you feel about today's topic?</h3><div class="conf"><span>1</span><span>2</span><span>3</span><span>4</span></div></div>
+        </div>
+      </div>
+      <footer class="sf"><span>Tutor only · Error codes: ______ · Follow-up: ______</span><span>CHEM-GS-01 · Exit ticket · v0.1 draft</span></footer>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 6. Error log ===== -->
+<section class="piece" id="errors">
+  <div class="cap">
+    <span class="k">Alumno · hoja continua</span>
+    <h2>Student Error Log</h2>
+    <p>Los diez códigos del punto 2.9.8, en inglés claro para el alumno. Cada error se registra con su arreglo para la próxima vez, y la gráfica de patrón le muestra al alumno qué atacar primero. El mensaje es el de la marca: el error es información, no fracaso.</p>
+    <dl><dt>Quién</dt><dd>Alumno con el maestro</dd><dt>Cuándo</dt><dd>Al cerrar cada sesión y al revisar tareas</dd><dt>Fase</dt><dd>Assess</dd></dl>
+  </div>
+  <div class="stage">
+    <article class="sheet">
+      <header class="sh">
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <div class="kind">My Error Log<small>Mistakes are information. Spot your pattern, fix the method.</small></div>
+        <div class="fields"><span>Name</span></div>
+      </header>
+
+      <div>
+        <h3 style="margin-bottom:8px">Error codes</h3>
+        <div class="codes">
+          <div><b>E01</b>Didn't know the concept yet</div>
+          <div><b>E02</b>Had the wrong idea</div>
+          <div><b>E03</b>Math slip</div>
+          <div><b>E04</b>Units</div>
+          <div><b>E05</b>Misread the question</div>
+          <div><b>E06</b>Wrong formula or principle</div>
+          <div><b>E07</b>Misread a graph or table</div>
+          <div><b>E08</b>Skipped steps</div>
+          <div><b>E09</b>Didn't check my answer</div>
+          <div><b>E10</b>Ran out of time</div>
+        </div>
+      </div>
+
+      <table>
+        <thead class="log"><tr><th style="width:62px">Date</th><th style="width:96px">Problem</th><th style="width:52px">Code</th><th>What went wrong</th><th>My fix for next time</th><th style="width:52px">Fixed?</th></tr></thead>
+        <tbody>
+          <tr class="sample"><td>Dec 9</td><td>Practice #2</td><td>E04</td><td>Used 202.6 kPa as if it were atm</td><td>Check the units of the constant first</td><td>✓</td></tr>
+          <tr class="sample"><td>Dec 11</td><td>Quiz Q3</td><td>E03</td><td>0.034 × 2.5: misplaced the decimal</td><td>Estimate first: about 0.03 × 3 ≈ 0.09</td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <p class="sample" style="margin-top:-8px">The first two rows and the chart below are examples.</p>
+
+      <div class="g2" style="align-items:start">
+        <div>
+          <h3 style="margin-bottom:8px">My pattern this month</h3>
+          <div class="bars">
+            <div><span>E03 Math slip</span><i style="width:100%"></i><span>7</span></div>
+            <div><span>E01 Concept</span><i style="width:71%"></i><span>5</span></div>
+            <div><span>E05 Misread</span><i style="width:43%"></i><span>3</span></div>
+            <div><span>E04 Units</span><i style="width:43%"></i><span>3</span></div>
+            <div><span>E10 Time</span><i style="width:29%"></i><span>2</span></div>
+          </div>
+        </div>
+        <div class="box" style="border-color:var(--clay)">
+          <h3 class="you">My focus next week</h3>
+          <p style="font-size:13px;color:#4d6359;margin:2px 0 4px">Your most common code is where practice pays off most.</p>
+          <div class="lines"></div>
+        </div>
+      </div>
+
+      <footer class="sf"><span><b>forth.</b> Progress, not perfection.</span><span>Error log · v0.1 draft</span></footer>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 7. Guía del maestro ===== -->
+<section class="piece" id="guide">
+  <div class="cap">
+    <span class="k">Maestro · en español</span>
+    <h2>Guía del maestro</h2>
+    <p>Todo lo que el maestro necesita en una hoja: objetivo, qué material va en cada bloque de la sesión de 60 minutos (programas A y B), el guion minuto a minuto del hook, las ideas erróneas que conviene provocar y cómo diferenciar.</p>
+    <dl><dt>Quién</dt><dd>Maestro</dd><dt>Cuándo</dt><dd>Antes y durante la sesión</dd><dt>Base</dt><dd>Puntos 2.8.6, 3.4.1 y 3.4.2</dd></dl>
+  </div>
+  <div class="stage">
+    <article class="sheet" lang="es">
+      <header class="sh">
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <div class="kind">Guía del maestro<small>Science Hook · La química de tu refresco favorito</small></div>
+        <div class="fields" style="font-size:13px"><span style="border:0;min-width:0">Química · 9.º–12.º · CHEM-GS-01</span></div>
+      </header>
+
+      <div class="g2">
+        <div class="key" style="padding:14px 16px">
+          <h3>Objetivo de la sesión</h3>
+          <p style="font-size:15px">El alumno explica por qué un refresco pierde el gas usando presión y solubilidad. En B, además calcula concentraciones con la ley de Henry.</p>
+          <p style="font:500 13px var(--b);color:var(--sage);margin-top:8px">Para el alumno: <em>"I can explain why soda goes flat."</em></p>
+        </div>
+        <div class="box">
+          <h3>Antes de la sesión</h3>
+          <ul style="margin:6px 0 0;padding-left:18px;font-size:13px;display:grid;gap:3px">
+            <li>Revisar el diagnóstico: ¿el alumno domina presión y proporciones?</li>
+            <li>Tener lista la diapositiva y un video corto de una lata al abrirse.</li>
+            <li>Opcional: pedir que tenga una bebida con gas cerrada (sin agitarla).</li>
+            <li>Confirmar la notación de su escuela (atm, kPa, cifras significativas).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <h3 style="margin-bottom:6px">Qué material va en cada bloque</h3>
+        <div style="display:grid;gap:6px">
+          <div class="tlrow"><b style="color:var(--forest)">Programa A</b>
+            <div class="tl"><span class="s1" style="flex:2">2</span><span class="s1" style="flex:6">Warm-up</span><span class="s3" style="flex:4">Hook</span><span class="s4" style="flex:15">Concept notes</span><span class="s2" style="flex:21">Practice 1–3</span><span class="s2" style="flex:7">Transfer</span><span class="s3" style="flex:5">Exit</span></div></div>
+          <div class="tlrow"><b style="color:var(--forest)">Programa B</b>
+            <div class="tl"><span class="s1" style="flex:2">2</span><span class="s1" style="flex:6">Warm-up</span><span class="s3" style="flex:4">Hook</span><span class="s4" style="flex:10">Notes</span><span class="s2" style="flex:16">Practice 2–3</span><span class="s2" style="flex:17">Transfer + examen</span><span class="s3" style="flex:5">Exit</span></div></div>
+        </div>
+        <p style="font-size:13px;color:#5b6f65;margin-top:4px">Ancho proporcional a los minutos de la plantilla del punto 3.4.1 (duración sin confirmar).</p>
+      </div>
+
+      <div class="g2" style="grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)">
+        <div>
+          <h3 style="margin-bottom:6px">Guion del hook (4 minutos)</h3>
+          <div class="steps">
+            <div><b>0:00</b><span>Muestra la diapositiva y lee la pregunta. Si hay lata, que la abra cerca del micrófono.</span></div>
+            <div><b>0:40</b><span>Pide una predicción A, B o C y su razón. <span class="say">"What makes you think that?"</span></span></div>
+            <div><b>1:40</b><span>Pide el nivel de confianza (1–4) y que lo anote en la Hook card.</span></div>
+            <div><b>2:30</b><span>No corrijas todavía. Repite su idea con sus palabras: <span class="say">"So your idea is… Let's test it."</span></span></div>
+            <div><b>3:20</b><span>Conecta con el objetivo: <span class="say">"By the end of today, you'll check your own prediction."</span></span></div>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-bottom:6px">Ideas erróneas que conviene provocar</h3>
+          <table>
+            <thead><tr><th>Idea del alumno</th><th>Pregunta para provocar</th></tr></thead>
+            <tbody>
+              <tr><td>«Las burbujas son aire.»</td><td class="say">"If it's air, why does a sealed can stay fizzy for months?"</td></tr>
+              <tr><td>«Al abrir se forma el gas.»</td><td class="say">"Where would the new gas come from?"</td></tr>
+              <tr><td>«Agitar le mete más gas.»</td><td class="say">"Can shaking add anything to a closed can?"</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="g2">
+        <div class="hint">
+          <h3>Programa A</h3>
+          <p style="margin-top:4px;font-size:13px">Reconocer burbujas y distinguir gas disuelto de gas liberado. Comparar bebida fría y caliente. Hacer la Practice 1 juntos y la 2 con la pista. Evaluar con explicaciones en sus propias palabras.</p>
+        </div>
+        <div class="hint" style="background:var(--clay-soft)">
+          <h3>Programa B</h3>
+          <p style="margin-top:4px;font-size:13px">Identificar variables y explicar el equilibrio gas-líquido. Pasar pronto a la Practice 2–3 y al problema de transferencia; añadir una pregunta tipo examen con el SCIENCE Method. En AP, conectar con equilibrio.</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Al cerrar</h3>
+        <p style="margin-top:4px;font-size:13px">Vuelve a la predicción de la Hook card. Registra en Airtable la confianza, el exit ticket y los códigos del Error Log. Más probables en este tema: <span class="tag c">E04</span> kPa usados como atm · <span class="tag c">E02</span> «el gas se crea al abrir» · <span class="tag c">E06</span> usar PV = nRT en lugar de la ley de Henry.</p>
+      </div>
+
+      <footer class="sf"><span><b>forth.</b> Guía docente · uso interno</span><span>CHEM-GS-01 · Guía del maestro · v0.1 borrador</span></footer>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 8. Banco de hooks ===== -->
+<section class="piece" id="bank">
+  <div class="cap">
+    <span class="k">Maestro · fichas</span>
+    <h2>Banco de Science Hooks</h2>
+    <p>Formato de ficha para el banco de 100+ ganchos que propone el punto 2.8.3: pregunta, ilustración, pregunta de predicción y etiquetas para filtrar por materia, tema, curso, interés del alumno y objetivo al que lleva. Cuatro fichas de muestra del banco inicial.</p>
+    <dl><dt>Quién</dt><dd>Maestro al planear</dd><dt>Cuándo</dt><dd>Al elegir el hook de un tema nuevo</dd><dt>Filtros</dt><dd>Los intereses los elige el alumno</dd></dl>
+  </div>
+  <div class="stage">
+    <article class="sheet">
+      <header class="sh">
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <div class="kind">Science Hook bank<small>Card format · 4 sample cards</small></div>
+      </header>
+      <div class="cards">
+        <div class="card">
+          <div class="t"><span class="tag">Physics</span><span class="tag c">Sports</span></div>
+          <h4>Why do basketball players shoot in an arc instead of a straight line?</h4>
+          <div class="art"><svg viewBox="0 0 160 100" aria-hidden="true"><use href="#ball"/></svg></div>
+          <dl><dt>Predict</dt><dd>On flat ground, which launch angle sends a ball farthest: 30°, 45° or 60°?</dd><dt>Topic</dt><dd>Projectile motion, vectors</dd><dt>Course</dt><dd>Physics · AP Physics 1</dd><dt>Leads to</dt><dd><i>x</i>(<i>t</i>) and <i>y</i>(<i>t</i>); time of flight</dd></dl>
+        </div>
+        <div class="card">
+          <div class="t"><span class="tag">Chemistry</span><span class="tag c">Food &amp; drinks</span></div>
+          <h4>Why does soda lose its fizz after you open it?</h4>
+          <div class="art"><svg viewBox="0 0 200 260" aria-hidden="true"><use href="#soda"/></svg></div>
+          <dl><dt>Predict</dt><dd>What is inside the bubbles: air, dissolved gas, or a new gas?</dd><dt>Topic</dt><dd>Gas solubility, pressure, equilibrium</dd><dt>Course</dt><dd>Chemistry · AP Chemistry</dd><dt>Leads to</dt><dd>Henry's law, <i>C</i> = <i>k</i><sub>H</sub><i>P</i></dd></dl>
+        </div>
+        <div class="card">
+          <div class="t"><span class="tag">Chemistry</span><span class="tag c">Everyday</span></div>
+          <h4>Why does ice float in water?</h4>
+          <div class="art"><svg viewBox="0 0 160 100" aria-hidden="true"><use href="#ice"/></svg></div>
+          <dl><dt>Predict</dt><dd>You freeze a full, closed bottle of water. What happens to the bottle?</dd><dt>Topic</dt><dd>Density, hydrogen bonding</dd><dt>Course</dt><dd>Chemistry · Physical Science</dd><dt>Leads to</dt><dd>Density = <i>m</i>/<i>V</i>; structure of ice</dd></dl>
+        </div>
+        <div class="card">
+          <div class="t"><span class="tag">Physics</span><span class="tag c">Everyday</span></div>
+          <h4>Why does metal feel colder than wood in the same room?</h4>
+          <div class="art"><svg viewBox="0 0 160 100" aria-hidden="true"><use href="#spoons"/></svg></div>
+          <dl><dt>Predict</dt><dd>A metal and a wooden spoon sit in a room all night. Which one is colder?</dd><dt>Topic</dt><dd>Heat transfer, thermal conductivity</dd><dt>Course</dt><dd>Physics · Physical Science</dd><dt>Leads to</dt><dd>Temperature vs. rate of heat flow</dd></dl>
+        </div>
+      </div>
+      <footer class="sf"><span><b>forth.</b> From curiosity to competence.</span><span>Hook bank · v0.1 draft</span></footer>
+    </article>
+  </div>
+</section>
+
+</div>
+</main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p><b>Notas.</b> Versión 0.1 del 17 de diciembre de 2026, preparada para revisión con los socios. Los valores de química son reales y redondeados (<i>k</i><sub>H</sub> del CO₂ a 25 °C ≈ 0.034 mol/(L·atm); CO₂ en el aire ≈ 0.0004 atm); la presión de 2.5 atm en la botella es un valor de ejemplo. Las filas del Error Log y su gráfica son ilustrativas.</p>
+    <p>Para imprimir desde el navegador: cada hoja sale en tamaño carta; la diapositiva y el exit ticket, en horizontal. Detalle del sistema y decisiones abiertas en <code>04-operacion/pedagogia/05-diseno-de-materiales.md</code>.</p>
+  </div>
+</footer>
+
+</body>
+</html>

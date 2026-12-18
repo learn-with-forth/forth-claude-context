@@ -606,7 +606,9 @@ Propuesta inicial: evaluación diagnóstica, aprendizaje significativo, andamiaj
 
 Investigar NGSS, variaciones curriculares por escuela y estado, SAT, ACT, AP Chemistry y AP Physics; distinguir estándares, pruebas de admisión y cursos/exámenes avanzados. Verificar especificaciones vigentes y objetivos individuales.
 
-### 5. Diseño de materiales educativos — pendiente de desarrollo
+### 5. Diseño de materiales educativos — en desarrollo
+
+> Versión preliminar en un archivo aparte (v0.1, 17 dic 2026): [`04-operacion/pedagogia/05-diseno-de-materiales.md`](../04-operacion/pedagogia/05-diseno-de-materiales.md), con el prototipo visual del kit CHEM-GS-01 en [`04-operacion/materiales/forth-materiales-v0.1.html`](../04-operacion/materiales/forth-materiales-v0.1.html). El texto siguiente es la nota preliminar original.
 
 Contenidos teóricos, diagnósticos, planes de estudio, secuencias didácticas, bancos de preguntas, simuladores, rúbricas, ejercicios, reportes individuales. Diseñar materiales en inglés estadounidense y planeación docente en español. Considerar capacidades reales de la aplicación, aún no identificadas.
 
