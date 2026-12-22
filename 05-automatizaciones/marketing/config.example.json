@@ -5,6 +5,8 @@
   "reporting_timezone": "America/Chicago",
   "currency": "USD",
   "ad_account_id": null,
+  "business_id": null,
+  "account_timezone": null,
   "launch_date": null,
   "launch_duration_days": 30,
   "approved_budget_usd": null,

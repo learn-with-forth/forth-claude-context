@@ -11,7 +11,7 @@ Estimated additional cost so far: **USD 0** (Claude Pro already budgeted; no ser
 | 1 — Claude environment and official skills | 🟡 Partly done | Claude Code 2.1.354 present. XLSX, PDF and Skill Creator are already available in the operator's sessions (`anthropic-skills:*`), so no install is needed now. Billing/auth method not checked by Claude (operator confirms). |
 | 2 — Repository structure | ✅ Done (local) | Mapped onto existing folders; see `README.md`. `.gitignore` extended. `CLAUDE.md` gained a short marketing-automation section. |
 | 3 — Project skills | 🟡 Core six built and desk-tested | Independent run in a fresh session pending. Remaining three skills not started (by design, after core validation). |
-| 4 — Meta setup | ⛔ Blocked on operator | Needs Meta Business assets checklist and authorization. Fallback (manual export) documented. |
+| 4 — Meta setup | 🟡 Connected, read-only enforced | Meta Ads MCP (`claude_ai_Facebook_MCP`) works from Claude Code; connection test passed 2026-12-21 (see *Meta connection test* below). Write tools denied and Forth account pinned by a hook. Pending: payment method and pixel (operator), plus a timezone decision (conflict 7). |
 | 5 — Config and templates | ✅ Done | `config.example.json`, six templates in `02-marketing/plantillas/`. |
 | 6 — Daily review | 🟡 Built, partly tested | Procedure + calculator ready. Synthetic and missing-data tests pass; live read and rerun tests pending. |
 | 7 — Scheduling | ⏸ Not started | Requires operator approval and verification of cloud scheduled tasks on the Pro plan. |
@@ -32,9 +32,12 @@ Estimated additional cost so far: **USD 0** (Claude Pro already budgeted; no ser
 4. **CPL target.** Handoff sets scaling thresholds (CPL ≤ $25, etc.); marketing doc §8.3 advises against fixing a CPL target without margin data. Reports show them as *proposed internal references* only.
 5. **Language.** Existing repo docs are in Spanish; new official docs are in American English per operator instruction (2026-12-21). Folder names stay in Spanish to match the existing layout.
 6. **Landing / CTA.** Landing in progress; the operator will announce when it is live. Until then every ad CTA is blocked by the brand guardian.
+7. **Reporting timezone.** The assumption below is `America/Chicago` (Dallas), and `meta-connection-check.md` §A prefers it, but the Forth ad account is set to `America/Mexico_City`. Meta reports days in the account timezone, so daily reports must label dates as `America/Mexico_City` until the operator decides. Do not recreate the account to change it.
 
 ### Missing inputs
-Approved budget and dates · ad account ID, timezone, currency · campaign naming · live landing/CTA · confirmed college-prep scope · team process for counting qualified leads and sales.
+Approved budget and dates · campaign naming · live landing/CTA · confirmed college-prep scope · team process for counting qualified leads and sales · ad payment method and pixel/dataset (operator, in Meta) · reporting timezone decision (conflict 7).
+
+Resolved 2026-12-21: ad account ID, currency and timezone (see *Meta connection test*).
 
 ## Operator decisions
 | Date | Decision | By |
@@ -47,10 +50,12 @@ Approved budget and dates · ad account ID, timezone, currency · campaign namin
 | 2026-12-21 | Remove the `git push` allow rule; always ask before pushing anything. | Operator |
 | 2026-12-21 | Landing still in progress; operator will notify when live. | Operator |
 | 2026-12-21 | Phase 4: operator connects the Meta MCP first, then resumes with Claude. | Operator |
+| 2026-12-21 | Deny every write tool of the Meta MCP in `.claude/settings.json` (high-risk and the rest). Temporary, until setup is finished. | Operator |
+| 2026-12-21 | Pin the Forth ad account (`4065764970396785`) and business (`1699564795023088`); block Meta MCP calls that name any other account or business. | Operator |
 
 ## Files created / changed
-- Changed: `.claude/settings.json` (push allow rule removed), `.gitignore` (local config, MCP local files, raw exports, lead files), `CLAUDE.md` (marketing-automation section + folder pointers).
-- Created: `05-automatizaciones/marketing/` (README, source-map, config.example.json, daily-review, weekly-planning, monthly-review, meta-connection-check, implementation-status, `tools/kpi_calc.py`, `tools/tests/`), six `.claude/skills/forth-*/SKILL.md`, six templates in `02-marketing/plantillas/`, READMEs in `02-marketing/{anuncios,aprendizajes,briefs-creativos,contenido/calendario}/`, `08-metricas/marketing/` with README and report folders.
+- Changed: `.claude/settings.json` (push allow rule removed; 56 Meta MCP write tools denied; `PreToolUse` hook for the Meta MCP), `.gitignore` (local config, MCP local files, raw exports, lead files), `CLAUDE.md` (marketing-automation section + folder pointers; Meta account and business IDs under *IDs*). Meta connection results (2026-12-21): `meta-connection-check.md` (§A filled, connector choice in §B, §D results), `README.md` (skill status, run steps), `source-map.md`, `.claude/skills/forth-meta-ads/SKILL.md` (pinned account, denies, timezone, spend omission), `config.example.json` (`business_id`, `account_timezone` placeholders). Local only, git-ignored: `config.local.json` with the Forth account, business, account timezone and `data_source: meta_connector_read_only`.
+- Created: `.claude/hooks/meta-account-guard.py` (Forth account guard), `05-automatizaciones/marketing/` (README, source-map, config.example.json, daily-review, weekly-planning, monthly-review, meta-connection-check, implementation-status, `tools/kpi_calc.py`, `tools/tests/`), six `.claude/skills/forth-*/SKILL.md`, six templates in `02-marketing/plantillas/`, READMEs in `02-marketing/{anuncios,aprendizajes,briefs-creativos,contenido/calendario}/`, `08-metricas/marketing/` with README and report folders.
 
 ## Tests
 
@@ -61,7 +66,32 @@ Approved budget and dates · ad account ID, timezone, currency · campaign namin
 | Mock-data daily run (`fixtures/synthetic-daily.json`, labeled SYNTHETIC) | ✅ Output hand-checked: CTR 1.34 %, CPC 0.47, CPM 6.25, CPL 10.21, cost/conversation 6.81, frequency 1.53; projected 87.50 vs budget 80 → possible-overspend alert |
 | Missing-data run (`fixtures/missing-data.json`) | ✅ All ratios N/A; flags: unavailable fields, spend with zero impressions, tracking gap; pacing not calculated |
 | Rerun / idempotency | ⏳ Pending first real report file |
-| Live read test | ⛔ Blocked (no Meta connection) |
+| Live read test | ✅ Meta read works (2026-12-21); no campaigns or spend yet, so no live numbers to run through the calculator |
+
+### Meta connection test (`meta-connection-check.md` §C) — executed from Claude Code, 2026-12-21
+Read-only tools only; no write tool was executed. All reference values from the earlier check in claude.ai matched.
+| Item | Result |
+|---|---|
+| Connector | Available as `claude_ai_Facebook_MCP` (claude.ai connector inherited by Claude Code); no extra auth. Tools are deferred: they must be loaded with ToolSearch before use. |
+| Accessible ad accounts | 3: Forth ADS Account (business *Forth \| Tutoring & College Prep*) + 2 not owned by Forth (not queried) |
+| Forth ad account | `4065764970396785`, ACTIVE, USD, `America/Mexico_City`, payment method **not** set |
+| Campaigns | None (empty list over the account's whole history) |
+| Spend, last 7 days (2026-12-14 to 2026-12-20, account timezone) | Unavailable: Meta omitted the field (account has no campaigns); not reported as 0 |
+| Facebook Page / Instagram | *Forth Tutoring & College Prep* / `@learnwithforth`, linked to each other. `ads_get_ad_account_pages` returns none until the Page runs ads; `ads_get_user_pages` finds it. |
+| Pixel / dataset | None |
+| Tools exposed | 124: 66 read, 54 write (21 high-risk: spend, activation, deletion), 4 undetermined (2 permission managers, rated high-risk; `log_ui_interaction`; `offer_report`). Classified by name; only the tools used were checked against their descriptions. |
+| Not offered by the connector | Organic publishing/scheduling, reading or replying to messages and comments, lead download (only aggregate `lead` metrics) |
+
+### Meta safeguards — executed 2026-12-21
+| Test | Result |
+|---|---|
+| `deny` list (all 56 write and permission-manager tools) | ✅ Claude Code removed every denied tool from the session right after the change |
+| Hook, synthetic input: Forth account with and without `act_` | ✅ Allowed |
+| Hook, synthetic input: other account; mixed list (Forth + other); other business | ✅ Blocked (exit 2) |
+| Hook, synthetic input: call without account or business (e.g. list accounts) | ✅ Allowed |
+| Hook, live read on the Forth account | ✅ Allowed, data returned |
+| Hook, live call with another account | Not run on purpose, so no non-Forth data is read if the hook failed |
+| Known gap | Tools that take only campaign/ad set/ad IDs (no account ID) cannot be checked by the hook; all such tools left are read-only |
 
 ### Skills — desk-checked (the implementing agent compared each skill's instructions against the case; **not** an independent run)
 | Skill | Representative case | Negative case | Result |
@@ -77,22 +107,24 @@ Approved budget and dates · ad account ID, timezone, currency · campaign namin
 Next validation step: run each case in a fresh Claude Code session (operator) and record the actual outputs here.
 
 ## Blockers
-1. Meta Business assets and read-only connector (Phase 4) — operator is setting up the MCP connection first.
+1. Meta ad payment method and pixel/dataset not set (Phase 4) — operator, in Meta. Reporting timezone decision (conflict 7).
 2. No live landing / CTA — web team / operator.
-3. Budget, launch date, ad account not approved — operator.
+3. Budget and launch date not approved — operator. (Ad account identified 2026-12-21.)
 4. Cloud scheduled tasks availability on Pro plan unverified — Phase 7.
 
 ## Manual operator steps (pending)
 1. Confirm the remaining conflicts (Zapier out of marketing V1; CPL thresholds as proposed reference).
 2. Review this branch; authorize push / PR separately.
 3. Notify when the landing is live.
-4. Complete the Meta checklist in `meta-connection-check.md` §A.
+4. Complete the Meta checklist in `meta-connection-check.md` §A: payment method and pixel/dataset are still missing.
 5. Confirm sign-in uses the Claude Pro account (no API key, no extra usage enabled): run `/status` in Claude Code.
+6. Decide the reporting timezone (conflict 7).
+7. When setup is finished, decide which Meta write tools to re-enable in `.claude/settings.json` (the high-risk ones should stay denied unless explicitly approved).
 
 ## Assumptions
-- `America/Chicago` reporting timezone, USD.
+- `America/Chicago` reporting timezone, USD. ⚠️ Conflicts with the ad account timezone (`America/Mexico_City`); see conflict 7.
 - "Qualified lead" and "sale" counts will be supplied by the team as aggregates.
 - Small-sample thresholds (1,000 impressions, 30 clicks, 10 events) are heuristics, revisable.
 
 ## Next action
-Operator connects the Meta MCP; then run `meta-connection-check.md` §C together. Meanwhile: independent skill tests in a fresh session.
+Operator sets the Meta payment method and decides the reporting timezone. Meanwhile: independent skill tests in a fresh session.

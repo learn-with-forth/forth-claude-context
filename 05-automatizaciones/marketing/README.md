@@ -33,7 +33,7 @@ Status and progress: [`implementation-status.md`](implementation-status.md).
 | `forth-marketing-strategy` | auto or `/forth-marketing-strategy` | built, desk-tested |
 | `forth-brand-guardian` | auto or `/forth-brand-guardian` | built, desk-tested |
 | `forth-copywriting` | auto or `/forth-copywriting` | built, desk-tested |
-| `forth-meta-ads` | explicit only: `/forth-meta-ads` | built; live read untested (no connector yet) |
+| `forth-meta-ads` | explicit only: `/forth-meta-ads` | built; connector verified read-only 2026-12-21 (no campaigns yet, so no metrics pulled) |
 | `forth-content-planner` | auto or `/forth-content-planner` | built, desk-tested |
 | `forth-marketing-analytics` | auto or `/forth-marketing-analytics` | built; calculator unit-tested |
 | `forth-creative-brief`, `forth-competitor-research`, `forth-lead-conversion` | — | planned after core validation |
@@ -41,7 +41,7 @@ Status and progress: [`implementation-status.md`](implementation-status.md).
 ## How to run the daily review manually
 
 1. `cp 05-automatizaciones/marketing/config.example.json 05-automatizaciones/marketing/config.local.json` and fill in non-sensitive values.
-2. Either connect a verified read-only Meta connector (see `meta-connection-check.md`) or place an aggregate Ads Manager export in `08-metricas/marketing/datos-agregados/raw/`.
+2. Either use the verified read-only Meta connector (`claude_ai_Facebook_MCP`, Forth account only; see `meta-connection-check.md`) or place an aggregate Ads Manager export in `08-metricas/marketing/datos-agregados/raw/`.
 3. In Claude Code at the repo root: *"Run the daily marketing review following 05-automatizaciones/marketing/daily-review.md."*
 4. Review the report in `08-metricas/marketing/diario/` and mark it approved or not.
 

@@ -47,3 +47,4 @@ Proyecto de tutorías 1:1 en línea de química y física (incluidas las AP) par
 ## IDs
 - Airtable, base «Newton & Co. Tutors: Gestión»: appMavrUBNPawKt4T
 - Webflow, sitio «Landing Page»: 6af7b803c2731c0f0718251c; página Home: 6af7b804c2731c0f07182525
+- Meta Ads, cuenta «Forth ADS Account»: 4065764970396785; negocio «Forth | Tutoring & College Prep»: 1699564795023088 (USD, America/Mexico_City). Es la única cuenta que se consulta: el usuario conectado ve otras dos cuentas ajenas a Forth, que no se tocan. El hook `.claude/hooks/meta-account-guard.py` bloquea cualquier llamada al MCP de Meta con otra cuenta o negocio, y las herramientas de escritura del MCP están en `deny` en `.claude/settings.json` (temporal, mientras se termina la configuración).
