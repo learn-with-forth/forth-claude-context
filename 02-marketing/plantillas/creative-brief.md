@@ -8,7 +8,7 @@
 | Requested by · Owner | |
 | Objective | awareness / consideration / leads / conversations |
 | Audience | parents / students |
-| Route | A Human Support / B What's Next / C Confidence / D Progress |
+| Route | Dallas pilot: A Aspirational / B Parental · Manual §9.2: Human Support / What's Next / Confidence / Progress |
 | Channel and placements | Feed 1080×1350 · Stories/Reels 1080×1920 · other |
 | CTA (manual §9.3) · Destination live? | |
 | Test hypothesis | |

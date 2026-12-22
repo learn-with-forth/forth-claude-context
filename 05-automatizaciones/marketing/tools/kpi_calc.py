@@ -27,9 +27,19 @@ Input shape:
   "periods": [
     {"label": "Yesterday", "start": "2026-12-20", "end": "2026-12-20",
      "spend": 9.5, "impressions": 1200, "reach": 900, "link_clicks": 14,
-     "leads": 1, "conversations": null}
+     "leads": 1, "conversations": null,
+     # Optional team-supplied aggregates (from the restricted lead tracker,
+     # never lead-level rows). Absent = not supplied, shown as N/A.
+     "qualified_leads": null, "paid_customers": null, "revenue": null,
+     "total_acquisition_cost": null}
   ]
 }
+
+Team-supplied KPIs (campaign doc V1.1 §12):
+- CPQL = spend / qualified_leads
+- Paid CAC = spend / paid_customers
+- Full CAC = total_acquisition_cost / paid_customers
+- Close rate (%) = paid_customers / qualified_leads * 100 (same cohort)
 """
 from __future__ import annotations
 
@@ -46,6 +56,8 @@ MIN_CLICKS_FOR_CPC = 30
 MIN_EVENTS_FOR_COST_PER = 10
 
 BASE_FIELDS = ("spend", "impressions", "reach", "link_clicks", "leads", "conversations")
+# Supplied by the team as aggregates, not by Meta.
+TEAM_FIELDS = ("qualified_leads", "paid_customers", "revenue", "total_acquisition_cost")
 
 
 def _num(value):
@@ -66,6 +78,7 @@ def ratio(numerator, denominator, scale=1.0):
 
 def derive(period: dict) -> dict:
     p = {k: _num(period.get(k)) for k in BASE_FIELDS}
+    t = {k: _num(period.get(k)) for k in TEAM_FIELDS}
     out = {
         "label": period.get("label"),
         "start": period.get("start"),
@@ -77,9 +90,37 @@ def derive(period: dict) -> dict:
         "cpm": ratio(p["spend"], p["impressions"], 1000),
         "cpl": ratio(p["spend"], p["leads"]),
         "cost_per_conversation": ratio(p["spend"], p["conversations"]),
+        **{k: (NA if v is None else v) for k, v in t.items()},
+        "cpql": ratio(p["spend"], t["qualified_leads"]),
+        "paid_cac": ratio(p["spend"], t["paid_customers"]),
+        "full_cac": ratio(t["total_acquisition_cost"], t["paid_customers"]),
+        "close_rate_pct": ratio(t["paid_customers"], t["qualified_leads"], 100),
     }
-    out["flags"] = quality_flags(p)
+    out["flags"] = quality_flags(p) + team_flags(p, t)
     return out
+
+
+def team_flags(p: dict, t: dict) -> list[str]:
+    flags = []
+    if all(v is None for v in t.values()):
+        return ["team data not supplied: qualified leads, paid customers, revenue; CPQL and CAC unavailable"]
+    missing = [k for k, v in t.items() if v is None]
+    if missing:
+        flags.append("team data unavailable: " + ", ".join(missing))
+    for k, v in t.items():
+        if v is not None and v < 0:
+            flags.append(f"anomaly: negative {k}")
+    q, paid = t["qualified_leads"], t["paid_customers"]
+    contacts = [v for v in (p["leads"], p["conversations"]) if v is not None]
+    if q is not None and contacts and q > sum(contacts):
+        flags.append("check: qualified leads exceed Meta leads + conversations (other channels or cohort mismatch?)")
+    if q is not None and paid is not None and paid > q:
+        flags.append("check: paid customers exceed qualified leads (cohort mismatch?)")
+    if q is not None and q < MIN_EVENTS_FOR_COST_PER:
+        flags.append(f"small sample: qualified leads < {MIN_EVENTS_FOR_COST_PER}; CPQL and close rate are directional only")
+    if paid is not None and paid < MIN_EVENTS_FOR_COST_PER:
+        flags.append(f"small sample: paid customers < {MIN_EVENTS_FOR_COST_PER}; CAC is directional only")
+    return flags
 
 
 def quality_flags(p: dict) -> list[str]:
@@ -178,6 +219,13 @@ def to_markdown(res: dict) -> str:
         ("CPL", lambda p: fmt(p["cpl"])),
         ("Messaging conversations", lambda p: fmt(p["conversations"])),
         ("Cost per conversation", lambda p: fmt(p["cost_per_conversation"])),
+        ("Qualified leads (team)", lambda p: fmt(p["qualified_leads"])),
+        ("CPQL", lambda p: fmt(p["cpql"])),
+        ("Paid customers (team)", lambda p: fmt(p["paid_customers"])),
+        ("Close rate (%)", lambda p: fmt(p["close_rate_pct"])),
+        ("Paid CAC", lambda p: fmt(p["paid_cac"])),
+        ("Full CAC", lambda p: fmt(p["full_cac"])),
+        (f"Revenue ({res['currency']}, team)", lambda p: fmt(p["revenue"])),
     ]
     lines = ["| " + " | ".join(c[0] for c in cols) + " |", "|" + "---|" * len(cols)]
     for name, f in rows:

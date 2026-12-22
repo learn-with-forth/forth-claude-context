@@ -11,7 +11,7 @@ Turn aggregate data into honest reports: correct math, explicit gaps, no fabrica
 ## Required inputs
 - Aggregate dataset (from `forth-meta-ads` or a manual export) with extraction timestamp, timezone, currency and attribution.
 - Report type (daily / weekly / monthly) and run date (America/Chicago).
-- Optional: team-supplied aggregate counts of qualified leads and sales (counts only, no names).
+- Optional: team-supplied aggregate counts of qualified leads and sales (counts only, no names). Pass them to the calculator per period as `qualified_leads`, `paid_customers`, `revenue` and `total_acquisition_cost`; it returns CPQL, paid CAC, full CAC and close rate (Dallas pilot V1.1 §12).
 
 ## Sources
 - Calculator: `05-automatizaciones/marketing/tools/kpi_calc.py` (tests in `tools/tests/`).

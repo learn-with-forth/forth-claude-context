@@ -1,6 +1,6 @@
 # Implementation Status — Forth Marketing Automation V1
 
-Branch: `feature/marketing-automation-v1` (local, not pushed) · Last update: 2026-12-21
+Branch: `feature/marketing-automation-v1` merged into `main` (PRs #1, #2); current work on `feature/dallas-pilot-fixes` · Last update: 2026-12-21
 Estimated additional cost so far: **USD 0** (Claude Pro already budgeted; no services contracted, nothing installed).
 
 ## Phase overview
@@ -33,6 +33,9 @@ Estimated additional cost so far: **USD 0** (Claude Pro already budgeted; no ser
 5. **Language.** Existing repo docs are in Spanish; new official docs are in American English per operator instruction (2026-12-21). Folder names stay in Spanish to match the existing layout.
 6. **Landing / CTA.** Landing in progress; the operator will announce when it is live. Until then every ad CTA is blocked by the brand guardian.
 7. **Reporting timezone.** The assumption below is `America/Chicago` (Dallas), and `meta-connection-check.md` §A prefers it, but the Forth ad account is set to `America/Mexico_City`. Meta reports days in the account timezone, so daily reports must label dates as `America/Mexico_City` until the operator decides. Do not recreate the account to change it.
+8. **Pilot duration.** Dallas pilot V1.1 (`02-marketing/estrategia/dallas-pilot-campaign-v1.1-2026-12.md`) says 15 days; `CLAUDE.md` ("first 30 days are an experiment") and `config.example.json` (`launch_duration_days: 30`) say 30. Operator decides.
+9. **Pilot budget split.** Pilot V1.1: USD 85 conversations + 15 website reserve; marketing master doc §8.1: 80 media + 15 production + 5 reserve. Both are unconfirmed references.
+10. **College prep in the pilot.** Pilot V1.1 copy promotes college preparation in both routes; college-prep scope is unconfirmed (`source-map.md`). Simulated brand review 2026-12-21: both ad routes and the §14 offer → BLOCK (scope, CTA to an unstaffed chat, unapproved offer).
 
 ### Missing inputs
 Approved budget and dates · campaign naming · live landing/CTA · confirmed college-prep scope · team process for counting qualified leads and sales · ad payment method and pixel/dataset (operator, in Meta) · reporting timezone decision (conflict 7).
@@ -51,21 +54,23 @@ Resolved 2026-12-21: ad account ID, currency and timezone (see *Meta connection 
 | 2026-12-21 | Landing still in progress; operator will notify when live. | Operator |
 | 2026-12-21 | Phase 4: operator connects the Meta MCP first, then resumes with Claude. | Operator |
 | 2026-12-21 | Deny every write tool of the Meta MCP in `.claude/settings.json` (high-risk and the rest). Temporary, until setup is finished. | Operator |
+| 2026-12-21 | Use the Dallas pilot V1.1 route letters (A Aspirational, B Parental) in `campaign_route_mapping`, reports and skills; the manual's route names are kept as cross-references. Add CPQL, CAC and close rate to the calculator. | Operator |
 | 2026-12-21 | Pin the Forth ad account (`4065764970396785`) and business (`1699564795023088`); block Meta MCP calls that name any other account or business. | Operator |
 
 ## Files created / changed
 - Changed: `.claude/settings.json` (push allow rule removed; 56 Meta MCP write tools denied; `PreToolUse` hook for the Meta MCP), `.gitignore` (local config, MCP local files, raw exports, lead files), `CLAUDE.md` (marketing-automation section + folder pointers; Meta account and business IDs under *IDs*). Meta connection results (2026-12-21): `meta-connection-check.md` (§A filled, connector choice in §B, §D results), `README.md` (skill status, run steps), `source-map.md`, `.claude/skills/forth-meta-ads/SKILL.md` (pinned account, denies, timezone, spend omission), `config.example.json` (`business_id`, `account_timezone` placeholders). Local only, git-ignored: `config.local.json` with the Forth account, business, account timezone and `data_source: meta_connector_read_only`.
-- Created: `.claude/hooks/meta-account-guard.py` (Forth account guard), `05-automatizaciones/marketing/` (README, source-map, config.example.json, daily-review, weekly-planning, monthly-review, meta-connection-check, implementation-status, `tools/kpi_calc.py`, `tools/tests/`), six `.claude/skills/forth-*/SKILL.md`, six templates in `02-marketing/plantillas/`, READMEs in `02-marketing/{anuncios,aprendizajes,briefs-creativos,contenido/calendario}/`, `08-metricas/marketing/` with README and report folders.
+- Created: `02-marketing/estrategia/dallas-pilot-campaign-v1.1-2026-12.md` (operator's pilot plan, proposed), `.claude/hooks/meta-account-guard.py` (Forth account guard), `05-automatizaciones/marketing/` (README, source-map, config.example.json, daily-review, weekly-planning, monthly-review, meta-connection-check, implementation-status, `tools/kpi_calc.py`, `tools/tests/`), six `.claude/skills/forth-*/SKILL.md`, six templates in `02-marketing/plantillas/`, READMEs in `02-marketing/{anuncios,aprendizajes,briefs-creativos,contenido/calendario}/`, `08-metricas/marketing/` with README and report folders.
 
 ## Tests
 
 ### Calculator (`tools/kpi_calc.py`) — executed
 | Test | Result |
 |---|---|
-| Unit tests (8): formulas, zero denominators, missing ≠ zero, anomalies, non-numeric input, pacing without budget, overspend alert, projection estimate | ✅ 8/8 pass (2026-12-21) |
+| Unit tests (12): formulas, zero denominators, missing ≠ zero, anomalies, non-numeric input, pacing without budget, overspend alert, projection estimate; team KPIs (CPQL, paid/full CAC, close rate), team data absent, zero sales ≠ N/A, cohort checks | ✅ 12/12 pass (2026-12-21) |
 | Mock-data daily run (`fixtures/synthetic-daily.json`, labeled SYNTHETIC) | ✅ Output hand-checked: CTR 1.34 %, CPC 0.47, CPM 6.25, CPL 10.21, cost/conversation 6.81, frequency 1.53; projected 87.50 vs budget 80 → possible-overspend alert |
 | Missing-data run (`fixtures/missing-data.json`) | ✅ All ratios N/A; flags: unavailable fields, spend with zero impressions, tracking gap; pacing not calculated |
 | Rerun / idempotency | ⏳ Pending first real report file |
+| Dallas pilot walkthrough (SIMULATED data, day-4 review, not saved in the repo) | ✅ Calculator, flags, pacing and report template behaved as designed; it exposed the missing CPQL/CAC (now added) and the route-letter mismatch (now unified) |
 | Live read test | ✅ Meta read works (2026-12-21); no campaigns or spend yet, so no live numbers to run through the calculator |
 
 ### Meta connection test (`meta-connection-check.md` §C) — executed from Claude Code, 2026-12-21

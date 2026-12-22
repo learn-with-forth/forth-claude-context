@@ -11,7 +11,7 @@ Produce ready-to-review copy variants that sound like Forth (Mentor 70 % / Explo
 ## Required inputs
 - Objective (awareness, consideration, leads, conversations) and channel/placement.
 - Audience: parents, students, or both.
-- Creative route if relevant: A Human Support, B What's Next, C Confidence, D Progress (manual §9.2). Launch priority: A and B for parents.
+- Creative route if relevant. Dallas pilot V1.1: **A Aspirational** (= manual's What's Next) and **B Parental** (= manual's Human Support), both for parents; see `02-marketing/estrategia/dallas-pilot-campaign-v1.1-2026-12.md` §5. Manual §9.2 routes for other work: Human Support, What's Next, Confidence, Progress.
 - Destination and whether it is live (decides the CTA).
 
 ## Sources

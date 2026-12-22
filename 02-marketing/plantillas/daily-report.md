@@ -24,8 +24,8 @@
 - Anomalies:
 - Connector or export failures:
 
-## 3. Route comparison (A Human Support vs B What's Next)
-Only if the naming map supports classification. Otherwise: "Not classified — naming map missing." If samples are small: "Insufficient data to compare."
+## 3. Route comparison (A Aspirational vs B Parental)
+Routes come from `config.local.json` → `campaign_route_mapping` (Dallas pilot V1.1: A Aspirational = manual's What's Next; B Parental = manual's Human Support). Only if the naming map supports classification. Otherwise: "Not classified — naming map missing." If samples are small: "Insufficient data to compare."
 
 ## 4. Observations (facts)
 
