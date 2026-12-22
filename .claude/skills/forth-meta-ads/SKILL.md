@@ -13,9 +13,9 @@ Produce a clean, aggregate performance dataset and findings. This skill **never*
 - No campaign/ad set/ad creation, editing, publishing, activation, pausing, deletion or duplication.
 - No budget or bid changes, no audience edits.
 - No lead-level retrieval (names, emails, phones, form answers) and no customer messaging.
-- No access to any ad account other than the one recorded in `config.local.json` and confirmed by the operator.
+- No access to any ad account other than Forth's: *Forth ADS Account* `4065764970396785` (business `1699564795023088`), confirmed by the operator on 2026-12-21 and recorded in `config.local.json` and `CLAUDE.md`. The connected user also sees two accounts not owned by Forth: never query them. The hook `.claude/hooks/meta-account-guard.py` blocks calls naming another account or business.
 - Never test permissions by attempting a write.
-`disable-model-invocation` only limits auto-triggering; it is not an authorization control. The real control is the read-only scope of the connector or token. If read-only access cannot be confirmed, stop and use a manual aggregate export.
+`disable-model-invocation` only limits auto-triggering; it is not an authorization control. The real control is the read-only scope of the connector or token. The Meta Ads MCP exposes write tools, so in Claude Code they are all in `deny` in `.claude/settings.json`. If those denies are missing or read-only access cannot be confirmed, stop and use a manual aggregate export.
 
 ## Required inputs
 - Data source: `meta_connector_read_only` or `manual_aggregate_export` (CSV/XLSX from Ads Manager, aggregate only). See `05-automatizaciones/marketing/meta-connection-check.md`.
@@ -24,7 +24,7 @@ Produce a clean, aggregate performance dataset and findings. This skill **never*
 
 ## Sources
 - `05-automatizaciones/marketing/config.example.json` / `config.local.json`.
-- `05-automatizaciones/marketing/meta-connection-check.md` — which read tools are verified.
+- `05-automatizaciones/marketing/meta-connection-check.md` — which read tools are verified (§D). Connector: `claude_ai_Facebook_MCP`; main read tool: `ads_get_ad_entities` (load with ToolSearch first).
 - Campaign naming map: `config.*.json` → `campaign_route_mapping`.
 
 ## Workflow
@@ -49,7 +49,9 @@ Gaps / errors:
 ## Limitations
 - Meta data may lag up to ~72 h and is revised; note it.
 - Meta-attributed leads are not qualified leads or sales.
-- If the connector is web-only (claude.ai) it may not be available in local Claude Code sessions.
+- The connector is a claude.ai connector; verified available in local Claude Code on 2026-12-21. The write-tool denies and the account guard only exist in Claude Code, so run this skill there.
+- Account timezone is America/Mexico_City (not America/Chicago): label Meta date windows in the account timezone until the operator decides (conflict 7 in `implementation-status.md`).
+- With no campaigns, Meta omits spend instead of returning 0: report it as unavailable.
 
 ## Validation examples
 - **Representative:** "Pull last 7 complete days for the confirmed account." → Aggregate dataset with spend/impressions/reach/clicks/leads per campaign, attribution noted, file saved, handed to analytics.

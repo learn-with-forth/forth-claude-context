@@ -43,4 +43,4 @@ Every skill and procedure reads its facts from the files below. When two sources
 
 ## External references (verify before each use)
 
-The implementation brief lives outside the repo: `Docs/Docs Contexto/Forth_Marketing_Automation_V1_Implementation.md` in the operator's local drive. Its reference links (Claude Code docs, Meta Ads MCP, GitHub Actions billing) are pointers only; nothing has been tested against them yet.
+The implementation brief lives outside the repo: `Docs/Docs Contexto/Forth_Marketing_Automation_V1_Implementation.md` in the operator's local drive. Its reference links (Claude Code docs, Meta Ads MCP, GitHub Actions billing) are pointers only. The Meta Ads MCP was tested on 2026-12-21 (see `meta-connection-check.md` §D); the other links have not been tested.

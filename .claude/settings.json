@@ -1,5 +1,76 @@
 {
   "permissions": {
-    "allow": []
+    "allow": [],
+    "deny": [
+      "mcp__claude_ai_Facebook_MCP__ads_activate_entity",
+      "mcp__claude_ai_Facebook_MCP__ads_update_entity",
+      "mcp__claude_ai_Facebook_MCP__ads_duplicate_entity",
+      "mcp__claude_ai_Facebook_MCP__ads_apply_recommendation",
+      "mcp__claude_ai_Facebook_MCP__ads_create_campaign",
+      "mcp__claude_ai_Facebook_MCP__ads_create_ad_set",
+      "mcp__claude_ai_Facebook_MCP__ads_create_ads",
+      "mcp__claude_ai_Facebook_MCP__ads_boost_ig_post",
+      "mcp__claude_ai_Facebook_MCP__ads_creative_delete",
+      "mcp__claude_ai_Facebook_MCP__ads_delete_local_ad_image",
+      "mcp__claude_ai_Facebook_MCP__ads_delete_custom_audience",
+      "mcp__claude_ai_Facebook_MCP__ads_pixel_event_delete",
+      "mcp__claude_ai_Facebook_MCP__ads_pixel_parameter_delete",
+      "mcp__claude_ai_Facebook_MCP__ads_experiment_abtest_create_test",
+      "mcp__claude_ai_Facebook_MCP__ads_experiment_lift_create_test",
+      "mcp__claude_ai_Facebook_MCP__ads_permission_set_asset_permissions",
+      "mcp__claude_ai_Facebook_MCP__ads_fb_partner_permission_manager",
+      "mcp__claude_ai_Facebook_MCP__ads_ig_partnership_permission_manager",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_delete_product",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_delete_video_template",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_product_feed_delete",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_product_feed_delete_rule",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_product_set_delete",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_create",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_create_feed_rule",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_create_product_feed",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_create_product_feed_upload_session",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_create_product_set",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_create_video_template",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_event_source_connect",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_event_source_disconnect",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_product_create",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_update_catalog",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_update_feed_rule",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_update_product",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_update_product_feed",
+      "mcp__claude_ai_Facebook_MCP__ads_catalog_update_product_set",
+      "mcp__claude_ai_Facebook_MCP__ads_create_creative",
+      "mcp__claude_ai_Facebook_MCP__ads_create_custom_audience",
+      "mcp__claude_ai_Facebook_MCP__ads_create_upload_url",
+      "mcp__claude_ai_Facebook_MCP__ads_creative_create_image_variations",
+      "mcp__claude_ai_Facebook_MCP__ads_creative_update",
+      "mcp__claude_ai_Facebook_MCP__ads_creative_update_image_elements",
+      "mcp__claude_ai_Facebook_MCP__ads_creative_upload_local_image",
+      "mcp__claude_ai_Facebook_MCP__ads_creative_upload_media",
+      "mcp__claude_ai_Facebook_MCP__ads_dataset_create",
+      "mcp__claude_ai_Facebook_MCP__ads_dataset_send_events",
+      "mcp__claude_ai_Facebook_MCP__ads_dataset_update_automatic_matching",
+      "mcp__claude_ai_Facebook_MCP__ads_experiment_abtest_update_test",
+      "mcp__claude_ai_Facebook_MCP__ads_finalize_local_ad_image_upload",
+      "mcp__claude_ai_Facebook_MCP__ads_finalize_upload",
+      "mcp__claude_ai_Facebook_MCP__ads_pixel_event_create",
+      "mcp__claude_ai_Facebook_MCP__ads_pixel_event_update",
+      "mcp__claude_ai_Facebook_MCP__ads_pixel_parameter_create",
+      "mcp__claude_ai_Facebook_MCP__ads_pixel_parameter_update",
+      "mcp__claude_ai_Facebook_MCP__ads_update_custom_audience"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__claude_ai_Facebook_MCP__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/meta-account-guard.py\""
+          }
+        ]
+      }
+    ]
   }
 }
