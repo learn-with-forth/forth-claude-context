@@ -1,0 +1,14 @@
+{
+  "_label": "SYNTHETIC TEST DATA — not Forth results",
+  "currency": "USD",
+  "timezone": "America/Chicago",
+  "approved_budget_usd": 80,
+  "launch_date": "2026-12-14",
+  "run_date": "2026-12-21",
+  "launch_duration_days": 10,
+  "periods": [
+    {"label": "Yesterday", "start": "2026-12-20", "end": "2026-12-20", "spend": 8.4, "impressions": 1450, "reach": 1210, "link_clicks": 19, "leads": 1, "conversations": 2},
+    {"label": "Last 7 days", "start": "2026-12-14", "end": "2026-12-20", "spend": 61.25, "impressions": 9800, "reach": 6400, "link_clicks": 131, "leads": 6, "conversations": 9},
+    {"label": "Launch-to-date", "start": "2026-12-14", "end": "2026-12-20", "spend": 61.25, "impressions": 9800, "reach": 6400, "link_clicks": 131, "leads": 6, "conversations": 9}
+  ]
+}

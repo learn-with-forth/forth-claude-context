@@ -1,0 +1,11 @@
+{
+  "_label": "SYNTHETIC TEST DATA — missing-data case",
+  "currency": "USD",
+  "timezone": "America/Chicago",
+  "approved_budget_usd": null,
+  "launch_date": null,
+  "run_date": "2026-12-21",
+  "periods": [
+    {"label": "Yesterday", "start": "2026-12-20", "end": "2026-12-20", "spend": 7.1, "impressions": 0, "reach": null, "link_clicks": 0, "leads": null, "conversations": null}
+  ]
+}
