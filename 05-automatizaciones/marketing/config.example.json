@@ -1,0 +1,26 @@
+{
+  "_comment": "Safe placeholder configuration. Copy to config.local.json (git-ignored) for real values. Never put tokens or personal data here.",
+  "market": "Dallas, Texas, USA",
+  "market_status": "confirmed_pilot_city_2026-12-21",
+  "reporting_timezone": "America/Chicago",
+  "currency": "USD",
+  "ad_account_id": null,
+  "launch_date": null,
+  "launch_duration_days": 30,
+  "approved_budget_usd": null,
+  "proposed_budget_usd": 100,
+  "attribution_setting": null,
+  "meta_access_mode": "read_only",
+  "data_source": "unavailable",
+  "data_source_options": ["meta_connector_read_only", "manual_aggregate_export", "unavailable"],
+  "campaign_route_mapping": {
+    "human_support": { "route": "A", "name_contains": null },
+    "whats_next": { "route": "B", "name_contains": null }
+  },
+  "public_language": "en-US",
+  "official_document_language": "en-US",
+  "operator_language": "es-MX",
+  "schedule_enabled": false,
+  "weekly_schedule_enabled": false,
+  "monthly_schedule_enabled": false
+}

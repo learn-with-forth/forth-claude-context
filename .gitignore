@@ -20,3 +20,14 @@ desktop.ini
 *.bak
 .vscode/
 .idea/
+
+# Automatización de marketing (credenciales locales, MCP y datos crudos)
+config.local.json
+*.local.json
+.mcp.local.json
+08-metricas/marketing/datos-agregados/raw/
+**/raw-exports/
+*-leads*.csv
+*-leads*.xlsx
+__pycache__/
+*.pyc
