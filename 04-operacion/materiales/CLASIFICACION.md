@@ -47,7 +47,7 @@ El código puede acortarse: `CHEM-02.03` es el tema y `CHEM-02.03-K1` es el kit 
 4. **Al enviar un archivo suelto,** nómbralo con el código y la versión: `CHEM-02.03-K1-PR_v1.0.pdf`.
 5. **Las piezas `TG` y `AK` son internas.** No se envían al alumno ni a la familia.
 
-El kit de la v0.1, `CHEM-GS-01`, corresponde a `CHEM-11.03-K1`. Tomará ese código cuando se pase al formato v1.0.
+El kit de la v0.1, `CHEM-GS-01`, ya se pasó al formato v1.0 como `CHEM-11.03-K1`. El prototipo se conserva como referencia de diseño.
 
 ## 4. Con qué se clasifica cada material
 

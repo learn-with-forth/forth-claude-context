@@ -121,33 +121,33 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-11.01-K1` | What is a solution? | Regular | 0.5 | Planeado | — |
-| `CHEM-11.02-K1` | The dissolving process | Regular | 1 | Planeado | — |
-| `CHEM-11.03-K1` | Factors affecting solubility | Regular | 1.5 | Planeado | — |
-| `CHEM-11.04-K1` | Concentration | Regular | 1.5 | Planeado | — |
-| `CHEM-11.05-K1` | Dilutions and preparing solutions | Regular | 1 | Planeado | — |
-| `CHEM-11.06-K1` | Colligative properties | Honors | 1 | Planeado | — |
+| `CHEM-11.01-K1` | What is a solution? | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-11.02-K1` | The dissolving process | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-11.03-K1` | Factors affecting solubility | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-11.04-K1` | Concentration | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-11.05-K1` | Dilutions and preparing solutions | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-11.06-K1` | Colligative properties | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-12 · Stoichiometry
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-12.01-K1` | Mole ratios | Regular | 1 | Planeado | — |
-| `CHEM-12.02-K1` | Mass–mass stoichiometry | Regular | 1.5 | Planeado | — |
-| `CHEM-12.03-K1` | Limiting and excess reactants | Regular | 1.5 | Planeado | — |
-| `CHEM-12.04-K1` | Theoretical, actual and percent yield | Regular | 1 | Planeado | — |
-| `CHEM-12.05-K1` | Solution and gas stoichiometry | Honors | 1 | Planeado | — |
+| `CHEM-12.01-K1` | Mole ratios | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-12.02-K1` | Mass–mass stoichiometry | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-12.03-K1` | Limiting and excess reactants | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-12.04-K1` | Theoretical, actual and percent yield | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-12.05-K1` | Solution and gas stoichiometry | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-13 · Gases
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-13.01-K1` | Kinetic molecular theory and pressure | Regular | 1 | Planeado | — |
-| `CHEM-13.02-K1` | Boyle’s, Charles’s and Gay-Lussac’s laws | Regular | 1.5 | Planeado | — |
-| `CHEM-13.03-K1` | Combined gas law and Avogadro’s law | Regular | 1 | Planeado | — |
-| `CHEM-13.04-K1` | Ideal gas law | Regular | 1.5 | Planeado | — |
-| `CHEM-13.05-K1` | Dalton’s law of partial pressures | Regular | 0.5 | Planeado | — |
-| `CHEM-13.06-K1` | Graham’s law and real gases | Honors | 0.5 | Planeado | — |
+| `CHEM-13.01-K1` | Kinetic molecular theory and pressure | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-13.02-K1` | Boyle’s, Charles’s and Gay-Lussac’s laws | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-13.03-K1` | Combined gas law and Avogadro’s law | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-13.04-K1` | Ideal gas law | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-13.05-K1` | Dalton’s law of partial pressures | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-13.06-K1` | Graham’s law and real gases | Honors | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-14 · Thermochemistry
 
@@ -200,4 +200,4 @@
 
 ---
 
-**Avance:** 59 de 100 temas con kit.
+**Avance:** 76 de 100 temas con kit.

@@ -13,7 +13,7 @@ window.revisar = async (unidad = '') => {
   for (const h of [...codes, ...hb]) {
     location.hash = h; await espera();
     const main = document.getElementById('kit');
-    if (/undefined|NaN(?!O)|\$\{|\[object/.test(main.innerHTML)) add(h, 'dato sin definir');
+    if (/undefined|NaN(?!O|<su)|\$\{|\[object/.test(main.innerHTML)) add(h, 'dato sin definir');
     if (/[⁰¹²³⁴-⁹⁺⁻₀-₉]/.test(main.textContent)) add(h, 'superíndice sin convertir');
     main.querySelectorAll('sup.x,sub.x').forEach(e => { if (/flex|grid/.test(getComputedStyle(e.parentNode).display)) add(h, 'superíndice separado de su texto: ' + e.parentNode.textContent.slice(0, 30)); });
     main.querySelectorAll('.sheet').forEach(s => {
