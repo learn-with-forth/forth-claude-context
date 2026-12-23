@@ -153,22 +153,22 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-14.01-K1` | Energy, heat and temperature | Regular | 0.5 | Planeado | — |
-| `CHEM-14.02-K1` | Specific heat and calorimetry | Regular | 1.5 | Planeado | — |
-| `CHEM-14.03-K1` | Heating curves and phase-change energy | Regular | 1 | Planeado | — |
-| `CHEM-14.04-K1` | Enthalpy and thermochemical equations | Regular | 1 | Planeado | — |
-| `CHEM-14.05-K1` | Bond energies | Regular | 1 | Planeado | — |
-| `CHEM-14.06-K1` | Hess’s law and enthalpies of formation | Honors | 1 | Planeado | — |
+| `CHEM-14.01-K1` | Energy, heat and temperature | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-14.02-K1` | Specific heat and calorimetry | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-14.03-K1` | Heating curves and phase-change energy | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-14.04-K1` | Enthalpy and thermochemical equations | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-14.05-K1` | Bond energies | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-14.06-K1` | Hess’s law and enthalpies of formation | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-15 · Reaction Rates and Equilibrium
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-15.01-K1` | Collision theory | Regular | 1 | Planeado | — |
-| `CHEM-15.02-K1` | Factors affecting reaction rate | Regular | 1 | Planeado | — |
-| `CHEM-15.03-K1` | Reversible reactions and dynamic equilibrium | Regular | 1 | Planeado | — |
-| `CHEM-15.04-K1` | Le Châtelier’s principle | Regular | 1.5 | Planeado | — |
-| `CHEM-15.05-K1` | The equilibrium constant | Honors | 1 | Planeado | — |
+| `CHEM-15.01-K1` | Collision theory | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-15.02-K1` | Factors affecting reaction rate | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-15.03-K1` | Reversible reactions and dynamic equilibrium | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-15.04-K1` | Le Châtelier’s principle | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-15.05-K1` | The equilibrium constant | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-16 · Acids and Bases
 
@@ -200,4 +200,4 @@
 
 ---
 
-**Avance:** 76 de 100 temas con kit.
+**Avance:** 87 de 100 temas con kit.

@@ -1,12 +1,12 @@
 # Forth — Punto 5. Diseño de materiales educativos
 
-**Planeación académica y pedagógica | Versión 0.6 | 22 de diciembre de 2026 | Documento interno de trabajo**
+**Planeación académica y pedagógica | Versión 0.7 | 23 de diciembre de 2026 | Documento interno de trabajo**
 
 Desarrolla el punto 5 del [documento maestro](../../00-contexto/documento-maestro-2026-12-07.md) («Diseño de materiales educativos — pendiente de desarrollo»). Se apoya en el pilar 6 (Science Hooks y secuencia Engage → Assess, puntos 2.8.3–2.8.6), el pilar 7 (SCIENCE Method y Student Error Log, puntos 2.9.4 y 2.9.8), el [punto 3](03-enfoque-pedagogico.md) (plantilla de sesión 3.4.1, pistas graduadas 3.4.2, UDL 3.9, retroalimentación 3.8) y el manual de marca V1.0.
 
 **Prototipo visual (v0.1):** [`04-operacion/materiales/forth-materiales-v0.1.html`](../materiales/forth-materiales-v0.1.html). Se abre en el navegador; cada hoja se imprime en tamaño carta (la diapositiva y el exit ticket, en horizontal).
 
-**Materiales v1.0 de química:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html), con buscador. Unidades `CHEM-00` a `CHEM-13` (76 de 100 temas); detalle en las secciones 5.9 y 5.10. **Códigos y clasificación:** [`04-operacion/materiales/CLASIFICACION.md`](../materiales/CLASIFICACION.md).
+**Materiales v1.0 de química:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html), con buscador. Unidades `CHEM-00` a `CHEM-15` (87 de 100 temas); detalle en las secciones 5.9 y 5.10. **Códigos y clasificación:** [`04-operacion/materiales/CLASIFICACION.md`](../materiales/CLASIFICACION.md).
 
 **Estado.** Todo lo que sigue es **propuesta por aprobar**. El contenido científico del kit de ejemplo es real y está redondeado, pero no ha sido revisado por un maestro de química de Forth; los datos del Error Log son ilustrativos.
 
@@ -145,10 +145,10 @@ Antes de usar el kit con alumnos: revisión por un maestro de química de Forth,
 
 El documento maestro enumera los materiales del punto 5. Estado tras esta versión:
 
-| Material | Estado (v0.6) |
+| Material | Estado (v0.7) |
 |---|---|
-| Contenidos teóricos | Formato definido (Concept notes); en v0.6, 76 temas de química (unidades `CHEM-00` a `CHEM-13`, con el kit de la soda como `CHEM-11.03`) |
-| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.6, 76 kits |
+| Contenidos teóricos | Formato definido (Concept notes); en v0.7, 87 temas de química (unidades `CHEM-00` a `CHEM-15`, con el kit de la soda como `CHEM-11.03`) |
+| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.7, 87 kits |
 | Ejercicios | Formato definido (Practice con apoyos que se retiran) |
 | Bancos de preguntas | Ficha del banco de hooks definida; banco de preguntas tipo examen pendiente (ficha técnica del punto 2.9.3) |
 | Rúbricas | Rúbrica de 4 puntos para el transfer (marco CER) en cada clave v1.0; pendientes las rúbricas de FRQ (punto 2.9.7) |
@@ -262,7 +262,8 @@ La directiva dio luz verde el 22 de diciembre de 2026. Se produce por unidades, 
 | 3 | CHEM-05 The Periodic Table, CHEM-06 Ionic and Metallic Bonding, CHEM-07 Covalent Bonding and Molecular Structure | 16 | Borrador v1.0 |
 | 4 | CHEM-08 Intermolecular Forces and States of Matter, CHEM-09 The Mole, CHEM-10 Chemical Reactions | 18 | Borrador v1.0 |
 | 5 | CHEM-11 Solutions, CHEM-12 Stoichiometry, CHEM-13 Gases | 17 | Borrador v1.0 |
-| Siguientes | CHEM-14 a CHEM-18 | 24 | Planeado, con código asignado |
+| 6 | CHEM-14 Thermochemistry, CHEM-15 Reaction Rates and Equilibrium | 11 | Borrador v1.0 |
+| Siguientes | CHEM-16 a CHEM-18 | 13 | Planeado, con código asignado |
 
 El detalle por tema está en [CATALOGO.md](../materiales/chem-v1.0/CATALOGO.md).
 
@@ -281,9 +282,13 @@ Dos cambios respecto a lo planeado:
 - **`CHEM-11.03` (soda).** Conserva la pregunta, las opciones, el ejemplo y el transfer del prototipo. La Practice 3, que pedía hallar el patrón de la ley de Henry, ahora usa datos de solubilidad de KNO₃ y CO₂ contra temperatura, porque el objetivo del temario pide leer curvas de solubilidad. También se ajustaron el vocabulario y la nota de la ley.
 - **`CHEM-13.04` (gas ideal).** El temario sugería las palomitas, pero ese hook ya se usa en `CHEM-01.04`. Se cambió por el peso del aire del cuarto, y las palomitas quedaron como transfer con cálculo.
 
+**Tanda 6** (`CHEM-14` y `CHEM-15`). Uno viene del banco 2.8.3 (el metal que se siente más frío que la madera) y dos del temario (la compresa fría instantánea y la comida en el refrigerador). Los ocho restantes son nuevos: la salsa de la pizza que quema, el hielo contra el agua helada, la gasolina que arde y el agua que no, el azúcar en el cuerpo y en el fuego, el cerillo que no se enciende solo, la botella cerrada durante un año, los huevos de cáscara delgada en verano y el aire que no se vuelve tóxico.
+
+No se repitieron dos hooks que sugería el temario porque ya tienen kit: el calentador de manos (`CHEM-10.07`) y la soda en su versión de equilibrio (`CHEM-11.03`). La Practice 2 de `CHEM-14.03` y la Practice 3 de `CHEM-15.02` usan los datos simulados de los puntos 2.6 y 2.9.6 del documento maestro.
+
 ### 5.10.3. Datos para la revisión científica
 
-Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron con búsquedas en la web la dureza del oro (06.05), los radios atómicos del periodo 3 y los iónicos de Na⁺, K⁺ y Cl⁻ (05.03), los puntos de fusión de las sales (06.02) y las energías de enlace (07.01). De la tanda 4 se cotejaron del mismo modo la adhesión del geco (08.01), los puntos de ebullición del propano, el éter dimetílico y el etanol (08.02), la ebullición en Denver y el Everest (08.05), las estimaciones de arena y estrellas (09.01) y las energías de enlace (10.07). De la tanda 5 se cotejaron la solubilidad del CO₂ (11.03), las temperaturas de las sales para carretera (11.06), el CO₂ por galón y por persona (12.02), la bolsa de aire (12.05), los globos meteorológicos (13.03) y las palomitas (13.04). Los demás no se cotejaron: el revisor debe confirmarlos todos.
+Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron con búsquedas en la web la dureza del oro (06.05), los radios atómicos del periodo 3 y los iónicos de Na⁺, K⁺ y Cl⁻ (05.03), los puntos de fusión de las sales (06.02) y las energías de enlace (07.01). De la tanda 4 se cotejaron del mismo modo la adhesión del geco (08.01), los puntos de ebullición del propano, el éter dimetílico y el etanol (08.02), la ebullición en Denver y el Everest (08.05), las estimaciones de arena y estrellas (09.01) y las energías de enlace (10.07). De la tanda 5 se cotejaron la solubilidad del CO₂ (11.03), las temperaturas de las sales para carretera (11.06), el CO₂ por galón y por persona (12.02), la bolsa de aire (12.05), los globos meteorológicos (13.03) y las palomitas (13.04). De la tanda 6 se cotejaron las cáscaras de huevo (15.04) y el clima de Sacramento (14.02); se buscaron, sin encontrar fuente, los porcentajes de amoniaco (15.04) y las constantes del NO (15.05). Los demás no se cotejaron: el revisor debe confirmarlos todos.
 
 | Tema | Dato | Nota |
 |---|---|---|
@@ -336,6 +341,15 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 | 13.04 | Aire de un cuarto de 30 m³: cerca de 36 kg. Palomita: 0.020 g de agua, revienta hacia 180 °C y unas 9 atm | Aire a 29 g/mol. El transfer supone que toda el agua se vuelve vapor; en realidad es una parte |
 | 13.05 | Everest 0.33 atm; exterior a 10,700 m, 0.24 atm; vapor de agua 17.5, 23.8 y 31.8 mmHg a 20, 25 y 30 °C | Sin cotejar, salvo el Everest (08.05) |
 | 13.06 | El anillo de NH₄Cl se forma más cerca del extremo del HCl | La razón 1.46 es una aproximación: en el tubo hay difusión en aire, no efusión |
+| 14.02 | Calor específico en J/(g·°C): agua 4.18, aluminio 0.897, hierro 0.449, cobre 0.385. Sacramento es mucho más caluroso en verano que San Francisco | Calores específicos sin cotejar. En julio, Sacramento va de unos 34 a 16 °C; de San Francisco solo se halló un resumen de julio de 2012, de unos 19 a 12 °C |
+| 14.03 | Agua: 334 J/g al fundirse y 2,260 J/g al hervir | Sin cotejar; valores usuales de libro |
+| 14.04 | Δ*H*: metano −890 kJ/mol, nitrato de amonio +25.7 kJ/mol, H₂O(l) −572 kJ por 2 mol, CaCO₃ +178, NH₃ −92 | Sin cotejar. El enfriamiento de 22 °C supone que no entra calor de afuera |
+| 14.05 | Energías de enlace en kJ/mol: Br–Br 193, H–Br 366, C–Cl 339, N=O 607 (en NO), más las de 10.07 | Promedios sin cotejar. Medidos: C₂H₄ + H₂ −137 kJ, 2 NO +181 kJ |
+| 14.06 | Δ*H*f° en kJ/mol: CO₂ −393.5, CO −110.5, H₂O(l) −285.8, CH₄ −74.8, C₃H₈ −103.8, glucosa −1,273.3; combustión del diamante −395.4 | Sin cotejar; cambian un poco entre tablas |
+| 15.03 | N₂O₄ ⇌ 2 NO₂ a 100 °C con *K* = 0.36; H₂ + I₂ ⇌ 2 HI con *K* = 50 | Concentraciones simuladas, coherentes con esas constantes |
+| 15.04 | Porcentaje de NH₃: 25 y 47 % a 400 °C, 11 y 26 % a 500 °C (100 y 300 atm) | No se encontró fuente para los valores; la tendencia sí se confirmó |
+| 15.04 | Con calor, las gallinas jadean, pierden CO₂ y ponen huevos de cáscara más delgada; el agua carbonatada ayuda | La tesis de Odom (Universidad de Illinois, 1982) halló menos deterioro con agua carbonatada; un estudio de 1993 no halló beneficio. El mecanismo está simplificado |
+| 15.05 | N₂ + O₂ ⇌ 2 NO: *K* de 5 × 10⁻³¹ a 25 °C y 4 × 10⁻⁴ a unos 1,700 °C | No se encontró fuente; confirmar |
 
 ### 5.10.4. Cómo se comprobó
 
@@ -346,6 +360,8 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 **Tanda 4.** Las 112 hojas y las 18 diapositivas se midieron en el navegador, en computadora y en celular, y ninguna se desborda. Se vieron las 36 ilustraciones, al menos una hoja de cada tipo por unidad y la impresión a PDF de tres kits (`CHEM-08.04`, `CHEM-09.05` y `CHEM-10.03`). Se comprobaron las 54 claves de hooks y exit tickets contra sus opciones, el balance de las ecuaciones y las masas molares, conversiones, porcentajes y fórmulas de `CHEM-09`, recalculadas aparte.
 
 **Tanda 5.** Las 105 hojas y las 17 diapositivas se midieron en el navegador, en computadora y en celular, y ninguna se desborda. Se vieron las 34 ilustraciones, al menos una hoja de cada tipo por unidad y la impresión a PDF de tres kits (`CHEM-11.03`, `CHEM-12.02` y `CHEM-13.04`). Se comprobaron las 51 claves de hooks y exit tickets contra sus opciones, el balance de las ecuaciones y los cálculos de concentración, estequiometría y gases, recalculados aparte.
+
+**Tanda 6.** Las 68 hojas y las 11 diapositivas se midieron en el navegador, en computadora y en celular, y ninguna se desborda. Se vieron las 22 ilustraciones, las Concept notes y las hojas de Practice de los once kits, y la impresión a PDF de dos (`CHEM-14.03` y `CHEM-15.04`). Se comprobaron las 33 claves de hooks y exit tickets contra sus opciones, el balance de las ecuaciones y los cálculos de calor, entalpía y equilibrio, recalculados aparte.
 
 **Nada de esto sustituye la revisión de un maestro de química.**
 
@@ -360,3 +376,4 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 - **v0.4 (22 dic 2026):** tercera tanda de química en la sección 5.10: 16 kits más (`CHEM-05` a `CHEM-07`), 41 de 100 temas, con sus Science Hooks, sus datos para la revisión científica y lo que se comprobó.
 - **v0.5 (22 dic 2026):** cuarta tanda de química en la sección 5.10: 18 kits más (`CHEM-08` a `CHEM-10`), 59 de 100 temas, con sus Science Hooks, sus datos para la revisión científica y lo que se comprobó.
 - **v0.6 (22 dic 2026):** quinta tanda de química en la sección 5.10: 17 kits más (`CHEM-11` a `CHEM-13`), 76 de 100 temas. El kit de la soda pasa al formato v1.0 como `CHEM-11.03-K1`, con otra Practice 3; el conteo de 5.7 ya no lo suma aparte.
+- **v0.7 (23 dic 2026):** sexta tanda de química en la sección 5.10: 11 kits más (`CHEM-14` y `CHEM-15`), 87 de 100 temas.
