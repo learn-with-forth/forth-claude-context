@@ -133,22 +133,22 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-12.01-K1` | Temperature and thermal energy | Regular | 0.5 | Planeado | — |
-| `PHYS-12.02-K1` | Heat transfer | Regular | 1 | Planeado | — |
-| `PHYS-12.03-K1` | Specific heat and calorimetry | Regular | 1 | Planeado | — |
-| `PHYS-12.04-K1` | Phase changes and latent heat | Regular | 1 | Planeado | — |
-| `PHYS-12.05-K1` | Thermal expansion | Regular | 0.5 | Planeado | — |
-| `PHYS-12.06-K1` | Laws of thermodynamics and heat engines | Regular | 1 | Planeado | — |
+| `PHYS-12.01-K1` | Temperature and thermal energy | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-12.02-K1` | Heat transfer | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-12.03-K1` | Specific heat and calorimetry | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-12.04-K1` | Phase changes and latent heat | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-12.05-K1` | Thermal expansion | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-12.06-K1` | Laws of thermodynamics and heat engines | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-13 · Electrostatics
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-13.01-K1` | Electric charge and charging | Regular | 1 | Planeado | — |
-| `PHYS-13.02-K1` | Coulomb’s law | Regular | 1 | Planeado | — |
-| `PHYS-13.03-K1` | Electric field | Regular | 1 | Planeado | — |
-| `PHYS-13.04-K1` | Electric potential and potential difference | Regular | 1 | Planeado | — |
-| `PHYS-13.05-K1` | Capacitors | Honors | 0.5 | Planeado | — |
+| `PHYS-13.01-K1` | Electric charge and charging | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-13.02-K1` | Coulomb’s law | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-13.03-K1` | Electric field | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-13.04-K1` | Electric potential and potential difference | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-13.05-K1` | Capacitors | Honors | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-14 · Electric Circuits
 
@@ -184,4 +184,4 @@
 
 ---
 
-**Avance:** 66 de 94 temas con kit.
+**Avance:** 77 de 94 temas con kit.

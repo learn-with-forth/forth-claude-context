@@ -65,9 +65,22 @@ En todo el curso, *g* = 9.8 m/s².
 | 11.06 | Fibra óptica: núcleo 1.48 y revestimiento 1.46 | Valores típicos |
 | 11.07 | Cámara de teléfono con *f* = 5.0 mm | Valor típico |
 | 11.08 | Pistas de un CD a 1.6 μm | Valor usual, sin cotejar |
+| 12.03 | Calor específico en J/(kg·°C): agua 4,180, arena seca unos 800, aluminio 897, hierro 449 | Valores usuales; el de la arena es aproximado |
+| 12.03 | Regadera de 10 minutos: 75 kg de agua, de 15 a 40 °C; electricidad a $0.18 por kWh | Precio cotejado: 18.1 centavos en promedio residencial en 2026 (EIA). Lo demás, valores de ejemplo |
+| 12.04 | Agua: 3.34 × 10⁵ J/kg al fundirse y 2.26 × 10⁶ J/kg al hervir | Valores usuales. A la temperatura de la piel es un poco más |
+| 12.04 | Los enfriadores evaporativos son comunes en El Paso y no en Houston | Cotejado: funcionan bien en aire seco y poco en la costa. Dicho «casi nadie» en Houston, sin dato exacto |
+| 12.05 | Coeficientes α (10⁻⁶ por °C): vidrio 9, acero y concreto 12, latón 19, aluminio 24 | Valores usuales |
+| 12.06 | Eficiencias: tren de vapor 8 %, auto 25 %, planta eléctrica 40 % | Valores típicos |
+| 13.02 | Globos con 0.10 μC; átomo de hidrógeno, 8.2 × 10⁻⁸ N contra 3.6 × 10⁻⁴⁷ N | Orden de magnitud; las fuerzas se calcularon |
+| 13.03 | Dentro de un auto con techo de metal, el rayo rodea a los pasajeros | Explicación usual (jaula de Faraday). La clave aclara que las llantas no protegen |
+| 13.04 | Chispa de la perilla: campo de 3 × 10⁶ V/m, 2 mm, 6,000 V y unos 10⁻⁷ C | Órdenes de magnitud |
+| 13.05 | Desfibrilador: 150 J, 0.010 s y 1.0 × 10⁻⁴ F; flash de cámara: 100 μF y 300 V | Valores típicos redondeados |
 
 ## Cambios respecto al temario
 
+- **`PHYS-12.02`:** el temario sugería el metal que se siente más frío que la madera, que ya se usa en química (`CHEM-14.01`). El hook es ahora el termo; el metal quedó en las notas y en el exit ticket.
+- **`PHYS-13.01`:** el globo que levanta el pelo se parece mucho al hook de `CHEM-05.04` (el gorro), así que se usó el otro que sugiere el temario, la perilla en invierno.
+- **`PHYS-11.01`:** el protector solar se parece al hook de `CHEM-04.01`; se cambió por el Wi-Fi que atraviesa la pared.
 - **`PHYS-05.02`:** el temario sugería las bolsas de aire, que ya se usan en química (`CHEM-12.05`). El hook es la funda del teléfono, y las bolsas de aire quedaron como transfer.
 - **Tres hooks que el temario marca como «banco»** (el loop, el cohete en el vacío y los audífonos) no están en la tabla 2.8.3, así que se marcaron como nuevos.
 - **`PHYS-00.03`:** el temario sugería el Mars Climate Orbiter, que ya se usa en química (`CHEM-00.04`). El hook es ahora el letrero de 100 al cruzar a México.
