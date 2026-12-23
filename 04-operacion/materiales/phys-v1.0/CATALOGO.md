@@ -110,24 +110,24 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-10.01-K1` | Nature and speed of sound | Regular | 0.5 | Planeado | — |
-| `PHYS-10.02-K1` | Pitch, loudness and decibels | Regular | 1 | Planeado | — |
-| `PHYS-10.03-K1` | The Doppler effect | Regular | 1 | Planeado | — |
-| `PHYS-10.04-K1` | Resonance, strings and air columns | Regular | 1 | Planeado | — |
-| `PHYS-10.05-K1` | Beats and noise cancellation | Regular | 0.5 | Planeado | — |
+| `PHYS-10.01-K1` | Nature and speed of sound | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-10.02-K1` | Pitch, loudness and decibels | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-10.03-K1` | The Doppler effect | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-10.04-K1` | Resonance, strings and air columns | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-10.05-K1` | Beats and noise cancellation | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-11 · Light and Optics
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-11.01-K1` | The electromagnetic spectrum and the nature of light | Regular | 1 | Planeado | — |
-| `PHYS-11.02-K1` | Color and scattering | Regular | 0.5 | Planeado | — |
-| `PHYS-11.03-K1` | Reflection and plane mirrors | Regular | 0.5 | Planeado | — |
-| `PHYS-11.04-K1` | Curved mirrors | Regular | 1.5 | Planeado | — |
-| `PHYS-11.05-K1` | Refraction and Snell’s law | Regular | 1 | Planeado | — |
-| `PHYS-11.06-K1` | Total internal reflection | Regular | 0.5 | Planeado | — |
-| `PHYS-11.07-K1` | Lenses | Regular | 1.5 | Planeado | — |
-| `PHYS-11.08-K1` | Diffraction and interference of light | Honors | 1 | Planeado | — |
+| `PHYS-11.01-K1` | The electromagnetic spectrum and the nature of light | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-11.02-K1` | Color and scattering | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-11.03-K1` | Reflection and plane mirrors | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-11.04-K1` | Curved mirrors | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-11.05-K1` | Refraction and Snell’s law | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-11.06-K1` | Total internal reflection | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-11.07-K1` | Lenses | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-11.08-K1` | Diffraction and interference of light | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-12 · Thermal Physics
 
@@ -184,4 +184,4 @@
 
 ---
 
-**Avance:** 53 de 94 temas con kit.
+**Avance:** 66 de 94 temas con kit.

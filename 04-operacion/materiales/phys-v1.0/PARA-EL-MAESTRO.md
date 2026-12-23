@@ -53,6 +53,18 @@ En todo el curso, *g* = 9.8 m/s².
 | 09.02 | Tsunami: 200 m/s en mar profundo y 10 m/s cerca de la costa | Orden de magnitud, sin cotejar |
 | 09.03 | Más de 99 % de la energía del sonido rebota en la superficie del agua | Cotejado: cerca de 99.9 %, por la diferencia de impedancia. Con sonidos graves puede ser menos |
 | 09.05 | Cuerda *mi* aguda de guitarra: 0.650 m y 330 Hz | 429 m/s sale de *v* = 2*Lf* |
+| 10.01 | Rapidez del sonido en aire: 331 + 0.6 *T*; 5 segundos por milla | Aproximaciones usuales |
+| 10.02 | Tiempo seguro: 85 dB 8 h, 88 dB 4 h, 91 dB 2 h, 94 dB 1 h | Cotejado con el NIOSH, que también da 100 dB por 15 min. Es un límite para el trabajo |
+| 10.02 | Susurro 30 dB, plática 60, concierto 110 | Valores típicos |
+| 10.04 | Botella tratada como tubo cerrado en un extremo (*L* = λ/4) | Simplificado: con cuello angosto se parece más a un resonador de Helmholtz |
+| 10.04 | Un puente cayó bajo soldados que marchaban al paso | Cotejado: puente de Broughton, 1831. La investigación también halló un perno defectuoso |
+| 11.01 | Estrella más cercana después del Sol: 4.0 × 10¹⁶ m, 4.2 años luz | Valor usual, sin cotejar |
+| 11.02 | Al atardecer, la luz cruza unas 40 veces más aire que al mediodía | Aproximado, sin cotejar |
+| 11.04 | Espejo convexo del auto: *f* = −2.0 m | Valor de ejemplo |
+| 11.05 | Índices: agua 1.33, vidrio 1.50, diamante 2.42 | Valores usuales |
+| 11.06 | Fibra óptica: núcleo 1.48 y revestimiento 1.46 | Valores típicos |
+| 11.07 | Cámara de teléfono con *f* = 5.0 mm | Valor típico |
+| 11.08 | Pistas de un CD a 1.6 μm | Valor usual, sin cotejar |
 
 ## Cambios respecto al temario
 
