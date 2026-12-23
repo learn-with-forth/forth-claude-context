@@ -28,24 +28,24 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-02.01-K1` | Vector addition and components | Regular | 1 | Planeado | — |
-| `PHYS-02.02-K1` | Relative velocity | Honors | 0.5 | Planeado | — |
-| `PHYS-02.03-K1` | Projectile motion | Regular | 2 | Planeado | — |
-| `PHYS-02.04-K1` | Launch angle, range and maximum height | Honors | 1 | Planeado | — |
+| `PHYS-02.01-K1` | Vector addition and components | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-02.02-K1` | Relative velocity | Honors | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-02.03-K1` | Projectile motion | Regular | 2 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-02.04-K1` | Launch angle, range and maximum height | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-03 · Forces and Newton’s Laws
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-03.01-K1` | Forces and interactions | Regular | 0.5 | Planeado | — |
-| `PHYS-03.02-K1` | Free-body diagrams | Regular | 1 | Planeado | — |
-| `PHYS-03.03-K1` | Newton’s first law and equilibrium | Regular | 1 | Planeado | — |
-| `PHYS-03.04-K1` | Newton’s second law | Regular | 1.5 | Planeado | — |
-| `PHYS-03.05-K1` | Newton’s third law | Regular | 0.5 | Planeado | — |
-| `PHYS-03.06-K1` | Weight, normal force and apparent weight | Regular | 1 | Planeado | — |
-| `PHYS-03.07-K1` | Friction | Regular | 1 | Planeado | — |
-| `PHYS-03.08-K1` | Inclined planes | Regular | 1.5 | Planeado | — |
-| `PHYS-03.09-K1` | Tension and connected objects | Honors | 1.5 | Planeado | — |
+| `PHYS-03.01-K1` | Forces and interactions | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-03.02-K1` | Free-body diagrams | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-03.03-K1` | Newton’s first law and equilibrium | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-03.04-K1` | Newton’s second law | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-03.05-K1` | Newton’s third law | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-03.06-K1` | Weight, normal force and apparent weight | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-03.07-K1` | Friction | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-03.08-K1` | Inclined planes | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-03.09-K1` | Tension and connected objects | Honors | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-04 · Circular Motion and Gravitation
 
@@ -184,4 +184,4 @@
 
 ---
 
-**Avance:** 11 de 94 temas con kit.
+**Avance:** 24 de 94 temas con kit.

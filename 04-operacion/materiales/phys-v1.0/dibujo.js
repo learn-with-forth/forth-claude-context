@@ -38,6 +38,12 @@ window.DIB = (() => {
   };
   /* Auto visto de lado, mirando a la derecha (dir = -1: a la izquierda). (x, y) = extremo izquierdo sobre el piso; mide 106·k. */
   const car = (x, y, k = 1, c = C, dir = 1) => `<g transform="translate(${dir > 0 ? x : x + 106 * k} ${y}) scale(${k * dir} ${k})"><path d="M3-11V-26q0-6 9-8l14-2 15-15h30l15 16q14 2 16 9V-11Z" fill="${c}" stroke="${F}" stroke-width="3" stroke-linejoin="round"/><path d="M33-36L44-46H54V-36ZM60-46H69L78-36H60Z" fill="${W}" stroke="${F}" stroke-width="2" stroke-linejoin="round"/><circle cx="25" cy="-10" r="10" fill="${D}"/><circle cx="25" cy="-10" r="4" fill="${S}"/><circle cx="81" cy="-10" r="10" fill="${D}"/><circle cx="81" cy="-10" r="4" fill="${S}"/></g>`;
+  /* Avión de pasajeros visto de lado, mirando a la derecha; (x, y) = centro; mide unos 180·k de largo. */
+  const jet = (x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">${path('M-10 6L-34 34H-20L18 6Z', S, 2.8)}${path('M-86-8q-2-6 4-6h112q34 2 44 14 0 10-20 12H-60q-20-4-26-20Z', W, 3)}${path('M-84-12L-98-36H-84L-62-14Z', RD, 2.8)}${[-44, -28, -12, 4, 20].map(q => `<rect x="${q}" y="-6" width="8" height="7" rx="2" fill="${SKY}" stroke="${F}" stroke-width="1.6"/>`).join('')}${path('M52-8h12q6 4 8 7H54Z', SKY, 1.8)}</g>`;
+  /* Trazo grueso con contorno: brazos, cuerdas, mangueras. */
+  const limb = (d, w = 13, c = SK) => `<path d="${d}" fill="none" stroke="${F}" stroke-width="${w + 5}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  /* Bloque con etiqueta centrada. */
+  const block = (x, y, w, h, s = '', f = C, z = 14) => rect(x, y, w, h, f, 3, 2.8) + (s ? tt(x + w / 2, y + h / 2 + z * .36, s, z, 'm', 800) : '');
   /* Resorte entre dos puntos: m vueltas y amplitud a. */
   const spring = (x1, y1, x2, y2, m = 8, a = 8, c = F, w = 2.8) => {
     const L = Math.hypot(x2 - x1, y2 - y1), u = [(x2 - x1) / L, (y2 - y1) / L], e = Math.min(8, L * .1), p = [[x1, y1], [x1 + u[0] * e, y1 + u[1] * e]];
@@ -56,5 +62,5 @@ window.DIB = (() => {
   /* Encabezado con ancho mínimo, para columnas que llena el alumno. */
   const hw = (s, w) => `<span style="display:inline-block;min-width:min(${w}px,15vw)">${s}</span>`;
   const tab = (head, rows) => `<table>${head ? `<thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
-  return { F, C, S, I, D, W, SS, CR, SK, GR, RD, BL, SKY, YE, BR, T, tt, sb, svg, arr, dim, line, dash, path, plot, rect, circ, dot, axes, ground, fig, car, spring, wave, ang, pill, LAW, sm, fr, hw, tab };
+  return { F, C, S, I, D, W, SS, CR, SK, GR, RD, BL, SKY, YE, BR, T, tt, sb, svg, arr, dim, line, dash, path, plot, rect, circ, dot, axes, ground, fig, car, jet, limb, block, spring, wave, ang, pill, LAW, sm, fr, hw, tab };
 })();
