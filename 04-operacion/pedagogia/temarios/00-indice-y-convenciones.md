@@ -75,16 +75,15 @@ Un **tema** equivale, en promedio, a una o dos sesiones. Un tema puede trabajars
 ## 4. Códigos y relación con los kits
 
 - **Código de tema:** `CURSO-UU.TT`. Unidad y tema con dos dígitos en los cursos regulares (`CHEM-02.04`); numeración CED en los AP (`APCHEM-3.4`, `AP1-2.5`).
-- **Código de kit (punto 5.4):** `MATERIA-TEMA-NN`, por ejemplo `CHEM-GS-01`. Se mantiene. Cada kit declara además el código de tema al que pertenece, en su pie y en la guía del maestro.
-- **Propuesta para la v1.0 de materiales:** que los kits nuevos usen directamente el código de tema más un número de kit (`CHEM-11.03-K1`). Así el kit, el temario y el registro de dominio comparten clave. Decisión abierta (sección 7).
+- **Código de kit y de pieza:** código de tema, número de kit y pieza, por ejemplo `CHEM-11.03-K1-PR`. Reglas en [CLASIFICACION.md](../../materiales/CLASIFICACION.md).
 
 **Kits existentes y su tema:**
 
 | Kit | Tema | Observación |
 |---|---|---|
-| CHEM-GS-01 (soda, solubilidad de gases) | `CHEM-11.03` Factors affecting solubility | Conexión AP: `APCHEM-7.1`, `APCHEM-7.9` (equilibrio y Le Châtelier) |
+| CHEM-GS-01 (soda, solubilidad de gases; será `CHEM-11.03-K1`) | `CHEM-11.03` Factors affecting solubility | Conexión AP: `APCHEM-7.1`, `APCHEM-7.9` (equilibrio y Le Châtelier) |
 | PHYS-PM-01 (baloncesto, previsto) | `PHYS-02.03` Projectile motion | Conexión AP: `AP1-1.5` |
-| `CHEM-00.01-K1` a `CHEM-01.05-K1` (v1.0, 17 dic 2026) | `CHEM-00.01`–`CHEM-00.05` y `CHEM-01.01`–`CHEM-01.05` | Primeros 10 temas de química, en [`materiales/chem-v1.0/`](../../materiales/chem-v1.0/index.html); usan provisionalmente el código `CURSO-UU.TT-K1` |
+| `CHEM-00.01-K1` a `CHEM-04.06-K1` (v1.0) | Unidades `CHEM-00` a `CHEM-04` | 25 temas, en [`materiales/chem-v1.0/`](../../materiales/chem-v1.0/CATALOGO.md) |
 
 ---
 
@@ -110,7 +109,7 @@ Un **tema** equivale, en promedio, a una o dos sesiones. Un tema puede trabajars
 
 | Decisión | Quién |
 |---|---|
-| Aprobar la convención de códigos de tema y la propuesta de código de kit `CURSO-UU.TT-Kn` | Rafael y Luis |
+| ~~Convención de códigos de kit~~ Resuelta el 22 dic 2026: [CLASIFICACION.md](../../materiales/CLASIFICACION.md) | |
 | Revisión científica de cada temario por un maestro de la materia | Luis |
 | Verificación de los temarios AP contra las CED vigentes (y fecha de verificación en cada archivo) | Luis |
 | Orden de producción de kits (la sección «Kits prioritarios» de cada temario es una propuesta) | Luis |

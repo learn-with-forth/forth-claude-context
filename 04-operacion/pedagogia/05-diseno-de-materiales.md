@@ -1,12 +1,12 @@
 # Forth — Punto 5. Diseño de materiales educativos
 
-**Planeación académica y pedagógica | Versión 0.2 | 17 de diciembre de 2026 | Documento interno de trabajo**
+**Planeación académica y pedagógica | Versión 0.3 | 22 de diciembre de 2026 | Documento interno de trabajo**
 
 Desarrolla el punto 5 del [documento maestro](../../00-contexto/documento-maestro-2026-12-07.md) («Diseño de materiales educativos — pendiente de desarrollo»). Se apoya en el pilar 6 (Science Hooks y secuencia Engage → Assess, puntos 2.8.3–2.8.6), el pilar 7 (SCIENCE Method y Student Error Log, puntos 2.9.4 y 2.9.8), el [punto 3](03-enfoque-pedagogico.md) (plantilla de sesión 3.4.1, pistas graduadas 3.4.2, UDL 3.9, retroalimentación 3.8) y el manual de marca V1.0.
 
 **Prototipo visual (v0.1):** [`04-operacion/materiales/forth-materiales-v0.1.html`](../materiales/forth-materiales-v0.1.html). Se abre en el navegador; cada hoja se imprime en tamaño carta (la diapositiva y el exit ticket, en horizontal).
 
-**Materiales v1.0 de química, temas 1–10:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html). Kits completos de `CHEM-00.01` a `CHEM-01.05`; detalle en la sección 5.9.
+**Materiales v1.0 de química:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html), con buscador. Unidades `CHEM-00` a `CHEM-04` (25 de 100 temas); detalle en las secciones 5.9 y 5.10. **Códigos y clasificación:** [`04-operacion/materiales/CLASIFICACION.md`](../materiales/CLASIFICACION.md).
 
 **Estado.** Todo lo que sigue es **propuesta por aprobar**. El contenido científico del kit de ejemplo es real y está redondeado, pero no ha sido revisado por un maestro de química de Forth; los datos del Error Log son ilustrativos.
 
@@ -97,10 +97,10 @@ El prototipo desarrolla un kit completo para el hook de química **«Why does so
 
 ## 5.4. Nomenclatura y versiones
 
-- **Código de kit:** `MATERIA-TEMA-NN`, por ejemplo `CHEM-GS-01` (Chemistry, Gas Solubility, kit 1) o `PHYS-PM-01` (Physics, Projectile Motion). Propuesta.
-- **Código de tema:** cada kit se ancla a un tema de los [temarios de clase](temarios/00-indice-y-convenciones.md) (por ejemplo, CHEM-GS-01 → `CHEM-11.03`; PHYS-PM-01 → `PHYS-02.03`). Los temarios proponen que los kits de la v1.0 usen el código de tema más un número de kit (`CHEM-11.03-K1`); decisión abierta.
-- **Pie de cada hoja:** código, tipo de pieza y versión (`v0.1 draft`). La guía del maestro lleva «uso interno».
-- **Archivos:** un HTML por kit en `04-operacion/materiales/`, con los tokens de marca. Las versiones se registran al final de este documento.
+- **Código:** `CURSO-UU.TT-K#-PIEZA`, por ejemplo `CHEM-02.03-K1-PR`. Sustituye al formato `MATERIA-TEMA-NN` de la v0.1. Reglas completas en [CLASIFICACION.md](../materiales/CLASIFICACION.md).
+- **Código de tema:** cada kit se ancla a un tema de los [temarios de clase](temarios/00-indice-y-convenciones.md). El kit de la soda, `CHEM-GS-01`, corresponde a `CHEM-11.03-K1`.
+- **Pie de cada hoja:** código completo, tipo de pieza y versión (`v1.0 draft`). La guía y la clave llevan «uso interno».
+- **Archivos:** una carpeta por curso en `04-operacion/materiales/`, con un archivo de contenido por unidad y el diseño común aparte (5.9.2).
 
 ---
 
@@ -145,10 +145,10 @@ Antes de usar el kit con alumnos: revisión por un maestro de química de Forth,
 
 El documento maestro enumera los materiales del punto 5. Estado tras esta versión:
 
-| Material | Estado (v0.2) |
+| Material | Estado (v0.3) |
 |---|---|
-| Contenidos teóricos | Formato definido (Concept notes); en v0.2, once temas de química (kit de la soda y `CHEM-00.01`–`CHEM-01.05`) |
-| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.2, once kits |
+| Contenidos teóricos | Formato definido (Concept notes); en v0.3, 26 temas de química (kit de la soda y unidades `CHEM-00` a `CHEM-04`) |
+| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.3, 26 kits |
 | Ejercicios | Formato definido (Practice con apoyos que se retiran) |
 | Bancos de preguntas | Ficha del banco de hooks definida; banco de preguntas tipo examen pendiente (ficha técnica del punto 2.9.3) |
 | Rúbricas | Rúbrica de 4 puntos para el transfer (marco CER) en cada clave v1.0; pendientes las rúbricas de FRQ (punto 2.9.7) |
@@ -199,10 +199,10 @@ Más tres hojas del curso: el Student Error Log (con ejemplos de esta unidad) y 
 
 ### 5.9.2. Cómo están hechos
 
-- **Contenido separado del diseño.** Los textos de los diez temas están en [`chem-v1.0/temas-01-10.js`](../materiales/chem-v1.0/temas-01-10.js); el diseño común, en `kit.css` y `kit.js`. Corregir un texto se hace en un solo lugar, y un cambio de diseño se aplica a todas las hojas.
-- **Visor:** `index.html` muestra un tema a la vez (enlaces con `#CHEM-00-05`, por ejemplo) y la vista `#curso`. Al imprimir desde el navegador salen solo las hojas del tema abierto, en tamaño carta.
+- **Contenido separado del diseño.** Los textos están en `chem-v1.0/unidades/`, un archivo por unidad; el diseño común, en `kit.css` y `kit.js`. Corregir un texto se hace en un solo lugar, y un cambio de diseño se aplica a todas las hojas.
+- **Visor:** `index.html` abre en el catálogo con buscador; cada tema y cada hoja tienen su enlace. Al imprimir desde el navegador salen solo las hojas del tema abierto, en tamaño carta.
 - **Se abre** con doble clic en cualquier navegador. Requiere conexión para las fuentes Manrope e Inter; sin ella, usa fuentes del sistema y las hojas pueden quedar más largas.
-- **Código de kit:** se adoptó de forma provisional la propuesta de los temarios, `CURSO-UU.TT-K1` (por ejemplo, `CHEM-00.05-K1`), para que kit, temario y registro de dominio compartan clave. Sigue como decisión abierta.
+- **Código de kit:** el de [CLASIFICACION.md](../materiales/CLASIFICACION.md), igual para kit, temario y registro de dominio.
 - **Comprobación:** las 73 piezas se midieron en el navegador: todas caben en su página, con al menos 9 px de margen, y la vista de celular no se desborda a lo ancho.
 
 ### 5.9.3. Temas y Science Hooks
@@ -244,8 +244,47 @@ Los datos de las tablas de práctica y del Error Log son de ejemplo y van marcad
 ### 5.9.5. Pendiente para la siguiente versión
 
 - Revisión científica de los diez kits por un maestro de química y prueba con uno o dos alumnos piloto.
-- Confirmar con la directiva si se mantiene este formato antes de producir el resto del temario CHEM (unidades 02–18).
+- ~~Confirmar el formato con la directiva.~~ Luz verde el 22 de diciembre de 2026 (5.10).
 - Versión en PDF por tema, si las sesiones lo necesitan (depende del formato de trabajo del alumno, 5.8).
+
+---
+
+## 5.10. Producción del temario completo de química
+
+La directiva dio luz verde el 22 de diciembre de 2026. Se produce por unidades, en el orden del temario.
+
+### 5.10.1. Avance
+
+| Tanda | Unidades | Temas | Estado |
+|---|---|---:|---|
+| 1 | CHEM-00 Foundations, CHEM-01 Matter and Change | 10 | Borrador v1.0 |
+| 2 | CHEM-02 Atomic Structure, CHEM-03 Nuclear Chemistry, CHEM-04 Electrons in Atoms | 15 | Borrador v1.0 |
+| Siguientes | CHEM-05 a CHEM-18 | 75 | Planeado, con código asignado |
+
+El detalle por tema está en [CATALOGO.md](../materiales/chem-v1.0/CATALOGO.md).
+
+### 5.10.2. Science Hooks de la tanda 2
+
+Uno viene del banco 2.8.3 (los fuegos artificiales) y tres del temario (la pared, los plátanos y la momia). Los once restantes son nuevos: plomo en oro, el ion de la batería, la masa 35.45 del cloro, el control antidopaje, el detector de humo, el Sol, la quemadura con luz invisible, el dibujo clásico del átomo, los asientos del concierto, el imán y la moneda, y los globos de helio.
+
+### 5.10.3. Datos para la revisión científica
+
+| Tema | Dato | Nota |
+|---|---|---|
+| 02.01 | La repulsión entre electrones impide atravesar la pared | Simplificado; la clave menciona el principio de exclusión sin nombrarlo |
+| 02.02 | Se ha obtenido oro de otros elementos en aceleradores | Cantidades ínfimas |
+| 02.04 | Cl-35 75.76 % (34.969 u), Cl-37 24.24 % (36.966 u) | Da 35.45 u |
+| 02.05 | En Marte el argón ligero escasea más que en la Tierra | Medido por el rover Curiosity |
+| 03.01 | K-40 es cerca del 0.01 % del potasio natural | La alarma se activa con cargamentos, no con un plátano |
+| 03.03 | Vida media del C-14: 5,730 años; límite práctico, unos 50,000 | Redondeado |
+| 03.04 | Carbón 30 kJ/g; fisión 8 × 10⁷; fusión 3 × 10⁸ | Órdenes de magnitud |
+| 04.02 | Hidrógeno: 410, 434, 486 y 656 nm; sodio 589; litio 671 | Líneas visibles principales |
+| 04.05 | Centavos desde 1982: 97.5 % zinc | La demostración falla con centavos de acero de 1943 |
+| 04.06 | El hidrógeno del Hindenburg ardió en 1937 | Solo en la clave |
+
+### 5.10.4. Cómo se comprobó
+
+Las 156 hojas y las 25 diapositivas se midieron en el navegador y ninguna se sale de su página. Se revisaron además las etiquetas de todas las ilustraciones, la vista de celular y la impresión a PDF de dos kits (`CHEM-03.02` y `CHEM-04.04`). Los resultados numéricos se recalcularon aparte. **Nada de esto sustituye la revisión de un maestro de química.**
 
 ---
 
@@ -254,3 +293,4 @@ Los datos de las tablas de práctica y del Error Log son de ejemplo y van marcad
 - **v0.1 (17 dic 2026):** versión preliminar. Principios de diseño, sistema visual (roles de color, tipografía, componentes), catálogo y prototipo HTML del kit CHEM-GS-01 (diapositiva, Hook card, Concept notes, Practice, exit ticket, Error Log, guía del maestro) y ficha del banco de Science Hooks con cuatro ejemplos. Estado del resto del alcance y decisiones abiertas.
 - **v0.1, actualización (17 dic 2026):** enlaza los temarios de clase (`temarios/`): código de tema en 5.4 y estado de «Planes de estudio» en 5.7.
 - **v0.2 (17 dic 2026):** nueva sección 5.9 con los materiales v1.0 de química para los temas `CHEM-00.01` a `CHEM-01.05` (`materiales/chem-v1.0/`): siete piezas por tema, nueva clave de respuestas, ajustes de la plantilla de Practice, Error Log y banco de hooks del curso, siete Science Hooks nuevos y tabla de datos para la revisión científica.
+- **v0.3 (22 dic 2026):** códigos definitivos y catálogo con buscador ([CLASIFICACION.md](../materiales/CLASIFICACION.md)); nueva sección 5.10 con la producción del temario completo de química: 15 kits más (`CHEM-02` a `CHEM-04`), 25 de 100 temas.

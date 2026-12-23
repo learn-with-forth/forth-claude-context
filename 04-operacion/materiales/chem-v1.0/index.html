@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Química temas 1–10</title>
-<meta name="claude:search" content="Forth's first chemistry lesson kits for high school tutoring: ten topics from Foundations of Chemistry and Matter and Change, each with a Science Hook slide, hook card, concept notes, scaffolded practice, exit ticket, Spanish teacher guide and answer key. Pick a topic to see its printable letter-size sheets; a course view holds the error log and hook bank cards. Forest green, ivory, sage and terracotta design.">
+<title>Materiales de química</title>
+<meta name="claude:search" content="Searchable catalog of Forth chemistry lesson materials for high school tutoring. Search by code, topic, keyword or student error, in English or Spanish, and open printable kits: hook slide, hook card, concept notes, practice, exit ticket, Spanish teacher guide and answer key. Forest green, ivory, sage and terracotta design.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -24,24 +24,45 @@
 
 <header class="top band">
   <div class="wrap">
-    <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
-    <h1>Química: materiales de los primeros 10 temas</h1>
-    <p class="lead">Versión 1.0 de los kits de clase, sobre el sistema aprobado en la v0.1. Cada tema del temario CHEM trae siete piezas: diapositiva del hook, Hook card, Concept notes, Practice, exit ticket, guía del maestro y clave de respuestas. Elige un tema; para imprimir, usa la impresión del navegador: salen solo las hojas del tema abierto.</p>
-    <span class="draft">Borrador v1.0 · pendiente de revisión científica por un maestro de química</span>
-    <nav id="topics" class="units" aria-label="Temas"></nav>
+    <div class="head">
+      <div>
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <h1>Materiales de química</h1>
+        <p class="lead">Busca por código, tema, palabra clave o error del alumno, en inglés o en español. Cada tema con kit trae siete piezas listas para imprimir.</p>
+        <span class="draft">Borrador v1.0: falta la revisión científica de un maestro de química</span>
+      </div>
+      <div class="anat" role="img" aria-label="Cómo leer el código CHEM-02.03-K1-PR: curso, unidad, tema, kit y pieza">
+        <div><b>CHEM</b><small>curso</small></div><div><b>02</b><small>unidad</small></div><div><b>03</b><small>tema</small></div><div><b>K1</b><small>kit</small></div><div><b class="pz">PR</b><small>pieza</small></div>
+      </div>
+    </div>
+    <form id="buscar" role="search">
+      <label for="q">Buscar<input id="q" type="search" autocomplete="off" placeholder="densidad, isotopes, E04, CHEM-02.03-K1-PR"></label>
+      <div class="filters">
+        <label for="f-unidad">Unidad<select id="f-unidad"></select></label>
+        <label for="f-pieza">Pieza<select id="f-pieza"></select></label>
+        <label for="f-error">Error que trabaja<select id="f-error"></select></label>
+        <label for="f-estado">Estado<select id="f-estado"></select></label>
+        <button type="button" id="limpiar">Limpiar</button>
+      </div>
+    </form>
   </div>
 </header>
 
-<main class="band" id="kit" aria-live="polite"></main>
+<main class="band" id="kit"></main>
 
 <footer class="band foot">
   <div class="wrap">
-    <p><b>Notas.</b> Temas CHEM-00.01 a CHEM-01.05 del temario <code>04-operacion/pedagogia/temarios/02-chemistry.md</code>. Los datos marcados como ejemplo (tablas de práctica, filas del Error Log) son ilustrativos. Los hooks marcados como nuevos amplían el banco del punto 2.8.3.</p>
-    <p>Para corregir un texto, edita <code>temas-01-10.js</code>; el diseño común está en <code>kit.css</code> y <code>kit.js</code>. Detalle en <code>04-operacion/pedagogia/05-diseno-de-materiales.md</code>.</p>
+    <p><b>Piezas.</b> SL diapositiva del hook, HC Hook card, CN Concept notes, PR Practice, XT exit ticket, TG guía del maestro, AK clave de respuestas. Hojas compartidas: <a href="#CHEM-EL" style="color:inherit">CHEM-EL</a> (Error Log del curso) y CHEM-UU-HB (fichas de hooks de cada unidad).</p>
+    <p>Al imprimir desde el navegador salen solo las hojas del tema abierto, en tamaño carta. Los datos de experimentos en Practice son ilustrativos.</p>
   </div>
 </footer>
 
-<script src="temas-01-10.js"></script>
+<script src="catalogo.js"></script>
+<script src="unidades/CHEM-00.js"></script>
+<script src="unidades/CHEM-01.js"></script>
+<script src="unidades/CHEM-02.js"></script>
+<script src="unidades/CHEM-03.js"></script>
+<script src="unidades/CHEM-04.js"></script>
 <script src="kit.js"></script>
 </body>
 </html>
