@@ -11,7 +11,7 @@ El formato, las reglas de contenido y los límites de texto son los mismos que e
 - **Modelos para copiar:** `unidades/PHYS-01.js` (gráficas y ecuaciones) y `unidades/PHYS-00.js`.
 - **Signos y ángulos:** di siempre qué sentido es positivo. En SVG, la *y* crece hacia abajo.
 - **g = 9.8 m/s²** en todo el curso.
-- **Columnas para llenar:** `hw(texto, ancho)` ya limita el ancho a `min(Npx, 15vw)`.
+- **Columnas para llenar:** `hw(texto, ancho)` ya limita el ancho a `min(Npx, 16vw − 24px)`.
 - **Seguridad:** electricidad de la red, láseres, alturas, proyectiles y mirar al Sol, solo en video, dibujo o simulación.
 
 ## Orden de trabajo

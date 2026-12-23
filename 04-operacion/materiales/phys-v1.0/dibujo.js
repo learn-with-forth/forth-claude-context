@@ -60,7 +60,7 @@ window.DIB = (() => {
   const sm = (s, o = '') => `<p style="font-size:13px;margin-top:5px;${o}">${s}</p>`;
   const fr = (a, b) => `<span style="display:inline-block;vertical-align:middle;text-align:center;line-height:1.2;margin:0 2px"><span style="display:block;border-bottom:1.6px solid;padding:0 4px 1px">${a}</span><span style="display:block;padding:1px 4px 0">${b}</span></span>`;
   /* Encabezado con ancho mínimo, para columnas que llena el alumno. */
-  const hw = (s, w) => `<span style="display:inline-block;min-width:min(${w}px,15vw)">${s}</span>`;
+  const hw = (s, w) => `<span style="display:inline-block;min-width:min(${w}px,calc(16vw - 24px))">${s}</span>`;
   const tab = (head, rows) => `<table>${head ? `<thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead>` : ''}<tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   return { F, C, S, I, D, W, SS, CR, SK, GR, RD, BL, SKY, YE, BR, T, tt, sb, svg, arr, dim, line, dash, path, plot, rect, circ, dot, axes, ground, fig, car, jet, limb, block, spring, wave, ang, pill, LAW, sm, fr, hw, tab };
 })();

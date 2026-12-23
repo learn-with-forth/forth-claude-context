@@ -34,7 +34,19 @@ En todo el curso, *g* = 9.8 m/s².
 | 03.04 | Frenos de camión: 72,000 N; 12,000 kg vacío y 36,000 kg cargado | Valores de ejemplo |
 | 03.07 | μ: hule en concreto seco 1.0 y 0.7, mojado 0.7 y 0.5; madera 0.5 y 0.3; hielo 0.1 | Cotejado con OpenStax *College Physics*, salvo el hielo; cambian entre tablas |
 | 03.08 | En EE. UU., al menos 12 pulgadas de rampa por cada pulgada de altura | Cotejado: pendiente máxima de 1:12 (ADA) |
+| 04.02 | Loop de 10 m de radio a 14 m/s; μ de 1.0 en seco y 0.10 en hielo | Valores de ejemplo. Los loops reales no son circulares |
+| 04.04 | *g* a 400 km: 8.7 m/s². *g* en Marte 3.7, Luna 1.6, Júpiter 24.8 | Calculado con masas y radios de uso común |
+| 04.05 | Órbitas: Estación Espacial 400 km, 7.7 km/s y 92 min; GPS 20,200 km, 3.9 km/s y 12 h; TV 35,800 km, 3.1 km/s y 24 h | Rapideces calculadas; alturas sin cotejar |
+| 04.05 | Cometa Halley: último paso en 1986 y próximo cerca de 2061 | Sin cotejar |
+| 05.02 | Choque de un teléfono: 0.0010 s sin funda y 0.0050 s con funda; tablero 0.010 s y bolsa de aire 0.15 s | Tiempos de ejemplo |
+| 05.03 | Un periódico dijo en 1920 que un cohete no funcionaría en el vacío y se corrigió en 1969 | Cotejado. Es el *New York Times*; el kit no lo nombra |
+| 05.04 | La bola blanca se detiene en un choque frontal | Vale si llega deslizándose; si rueda, avanza un poco |
+| 06.04 | Récord mundial de salto con garrocha: poco más de 6 m; carrera a 9.5 m/s | Récord cotejado: 6.31 m (12 mar 2026). La rapidez de carrera, sin fuente |
+| 06.05 | El balón conserva 70 % de su energía en cada rebote | Dato de ejemplo |
+| 06.06 | Potencias: laptop 60 W, persona pedaleando 100 W, microondas 1,100 W, aire acondicionado 3,500 W; LED con 40 % de eficiencia | Valores típicos |
 
 ## Cambios respecto al temario
 
+- **`PHYS-05.02`:** el temario sugería las bolsas de aire, que ya se usan en química (`CHEM-12.05`). El hook es la funda del teléfono, y las bolsas de aire quedaron como transfer.
+- **Tres hooks que el temario marca como «banco»** (el loop, el cohete en el vacío y los audífonos) no están en la tabla 2.8.3, así que se marcaron como nuevos.
 - **`PHYS-00.03`:** el temario sugería el Mars Climate Orbiter, que ya se usa en química (`CHEM-00.04`). El hook es ahora el letrero de 100 al cruzar a México.

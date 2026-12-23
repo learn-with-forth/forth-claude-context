@@ -254,3 +254,4 @@ sup.x,sub.x{font-size:.72em;line-height:0;font-weight:600}
 sup.x{vertical-align:.42em}sub.x{vertical-align:-.2em}
 .fillin td{height:32px;vertical-align:middle}
 .opt em,.slide .ch em{font-style:normal}
+@media(max-width:700px){.log th{width:auto!important}.sheet .log td,.sheet .log th{padding:4px 3px;font-size:12px;overflow-wrap:anywhere}}

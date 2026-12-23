@@ -51,32 +51,32 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-04.01-K1` | Uniform circular motion | Regular | 1 | Planeado | — |
-| `PHYS-04.02-K1` | Centripetal force | Regular | 1 | Planeado | — |
-| `PHYS-04.03-K1` | Universal gravitation | Regular | 1 | Planeado | — |
-| `PHYS-04.04-K1` | Gravitational field and weight on other planets | Regular | 0.5 | Planeado | — |
-| `PHYS-04.05-K1` | Orbits and Kepler’s laws | Honors | 1 | Planeado | — |
+| `PHYS-04.01-K1` | Uniform circular motion | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-04.02-K1` | Centripetal force | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-04.03-K1` | Universal gravitation | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-04.04-K1` | Gravitational field and weight on other planets | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-04.05-K1` | Orbits and Kepler’s laws | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-05 · Momentum and Collisions
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-05.01-K1` | Momentum | Regular | 0.5 | Planeado | — |
-| `PHYS-05.02-K1` | Impulse | Regular | 1 | Planeado | — |
-| `PHYS-05.03-K1` | Conservation of momentum | Regular | 1 | Planeado | — |
-| `PHYS-05.04-K1` | Elastic and inelastic collisions | Regular | 1.5 | Planeado | — |
-| `PHYS-05.05-K1` | Collisions in two dimensions | Honors | 1 | Planeado | — |
+| `PHYS-05.01-K1` | Momentum | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-05.02-K1` | Impulse | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-05.03-K1` | Conservation of momentum | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-05.04-K1` | Elastic and inelastic collisions | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-05.05-K1` | Collisions in two dimensions | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-06 · Work, Energy, and Power
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-06.01-K1` | Work | Regular | 1 | Planeado | — |
-| `PHYS-06.02-K1` | Kinetic energy and the work–energy theorem | Regular | 1 | Planeado | — |
-| `PHYS-06.03-K1` | Potential energy | Regular | 1 | Planeado | — |
-| `PHYS-06.04-K1` | Conservation of mechanical energy | Regular | 1.5 | Planeado | — |
-| `PHYS-06.05-K1` | Energy with friction | Regular | 1 | Planeado | — |
-| `PHYS-06.06-K1` | Power and efficiency | Regular | 1 | Planeado | — |
+| `PHYS-06.01-K1` | Work | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-06.02-K1` | Kinetic energy and the work–energy theorem | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-06.03-K1` | Potential energy | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-06.04-K1` | Conservation of mechanical energy | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-06.05-K1` | Energy with friction | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-06.06-K1` | Power and efficiency | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-07 · Rotational Motion (honors)
 
@@ -184,4 +184,4 @@
 
 ---
 
-**Avance:** 24 de 94 temas con kit.
+**Avance:** 40 de 94 temas con kit.
