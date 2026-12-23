@@ -57,32 +57,32 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-05.01-K1` | Organization of the periodic table | Regular | 0.5 | Planeado | — |
-| `CHEM-05.02-K1` | Groups and their properties | Regular | 1 | Planeado | — |
-| `CHEM-05.03-K1` | Atomic radius and ionic radius | Regular | 1 | Planeado | — |
-| `CHEM-05.04-K1` | Ionization energy and electronegativity | Regular | 1 | Planeado | — |
-| `CHEM-05.05-K1` | Using trends to predict reactivity | Regular | 1 | Planeado | — |
+| `CHEM-05.01-K1` | Organization of the periodic table | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-05.02-K1` | Groups and their properties | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-05.03-K1` | Atomic radius and ionic radius | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-05.04-K1` | Ionization energy and electronegativity | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-05.05-K1` | Using trends to predict reactivity | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-06 · Ionic and Metallic Bonding
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-06.01-K1` | Ions and the octet rule | Regular | 0.5 | Planeado | — |
-| `CHEM-06.02-K1` | Ionic bonds and ionic compounds | Regular | 1 | Planeado | — |
-| `CHEM-06.03-K1` | Writing ionic formulas | Regular | 1.5 | Planeado | — |
-| `CHEM-06.04-K1` | Naming ionic compounds | Regular | 1.5 | Planeado | — |
-| `CHEM-06.05-K1` | Metallic bonding and alloys | Regular | 0.5 | Planeado | — |
+| `CHEM-06.01-K1` | Ions and the octet rule | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-06.02-K1` | Ionic bonds and ionic compounds | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-06.03-K1` | Writing ionic formulas | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-06.04-K1` | Naming ionic compounds | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-06.05-K1` | Metallic bonding and alloys | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-07 · Covalent Bonding and Molecular Structure
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-07.01-K1` | Covalent bonds | Regular | 0.5 | Planeado | — |
-| `CHEM-07.02-K1` | Naming molecular compounds and acids | Regular | 1 | Planeado | — |
-| `CHEM-07.03-K1` | Lewis structures | Regular | 2 | Planeado | — |
-| `CHEM-07.04-K1` | VSEPR and molecular shape | Regular | 1.5 | Planeado | — |
-| `CHEM-07.05-K1` | Bond polarity and molecular polarity | Regular | 1 | Planeado | — |
-| `CHEM-07.06-K1` | Hybridization | Honors | 1 | Planeado | — |
+| `CHEM-07.01-K1` | Covalent bonds | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-07.02-K1` | Naming molecular compounds and acids | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-07.03-K1` | Lewis structures | Regular | 2 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-07.04-K1` | VSEPR and molecular shape | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-07.05-K1` | Bond polarity and molecular polarity | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-07.06-K1` | Hybridization | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-08 · Intermolecular Forces and States of Matter
 
@@ -200,4 +200,4 @@
 
 ---
 
-**Avance:** 25 de 100 temas con kit.
+**Avance:** 41 de 100 temas con kit.
