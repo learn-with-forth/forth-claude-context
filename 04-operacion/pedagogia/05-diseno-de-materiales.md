@@ -1,12 +1,12 @@
 # Forth — Punto 5. Diseño de materiales educativos
 
-**Planeación académica y pedagógica | Versión 0.7 | 23 de diciembre de 2026 | Documento interno de trabajo**
+**Planeación académica y pedagógica | Versión 0.8 | 23 de diciembre de 2026 | Documento interno de trabajo**
 
 Desarrolla el punto 5 del [documento maestro](../../00-contexto/documento-maestro-2026-12-07.md) («Diseño de materiales educativos — pendiente de desarrollo»). Se apoya en el pilar 6 (Science Hooks y secuencia Engage → Assess, puntos 2.8.3–2.8.6), el pilar 7 (SCIENCE Method y Student Error Log, puntos 2.9.4 y 2.9.8), el [punto 3](03-enfoque-pedagogico.md) (plantilla de sesión 3.4.1, pistas graduadas 3.4.2, UDL 3.9, retroalimentación 3.8) y el manual de marca V1.0.
 
 **Prototipo visual (v0.1):** [`04-operacion/materiales/forth-materiales-v0.1.html`](../materiales/forth-materiales-v0.1.html). Se abre en el navegador; cada hoja se imprime en tamaño carta (la diapositiva y el exit ticket, en horizontal).
 
-**Materiales v1.0 de química:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html), con buscador. Unidades `CHEM-00` a `CHEM-15` (87 de 100 temas); detalle en las secciones 5.9 y 5.10. **Códigos y clasificación:** [`04-operacion/materiales/CLASIFICACION.md`](../materiales/CLASIFICACION.md).
+**Materiales v1.0 de química:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html), con buscador. Unidades `CHEM-00` a `CHEM-18` (los 100 temas); detalle en las secciones 5.9 y 5.10. **Códigos y clasificación:** [`04-operacion/materiales/CLASIFICACION.md`](../materiales/CLASIFICACION.md).
 
 **Estado.** Todo lo que sigue es **propuesta por aprobar**. El contenido científico del kit de ejemplo es real y está redondeado, pero no ha sido revisado por un maestro de química de Forth; los datos del Error Log son ilustrativos.
 
@@ -145,10 +145,10 @@ Antes de usar el kit con alumnos: revisión por un maestro de química de Forth,
 
 El documento maestro enumera los materiales del punto 5. Estado tras esta versión:
 
-| Material | Estado (v0.7) |
+| Material | Estado (v0.8) |
 |---|---|
-| Contenidos teóricos | Formato definido (Concept notes); en v0.7, 87 temas de química (unidades `CHEM-00` a `CHEM-15`, con el kit de la soda como `CHEM-11.03`) |
-| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.7, 87 kits |
+| Contenidos teóricos | Formato definido (Concept notes); en v0.8, los 100 temas de química (unidades `CHEM-00` a `CHEM-18`, con el kit de la soda como `CHEM-11.03`) |
+| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.8, 100 kits |
 | Ejercicios | Formato definido (Practice con apoyos que se retiran) |
 | Bancos de preguntas | Ficha del banco de hooks definida; banco de preguntas tipo examen pendiente (ficha técnica del punto 2.9.3) |
 | Rúbricas | Rúbrica de 4 puntos para el transfer (marco CER) en cada clave v1.0; pendientes las rúbricas de FRQ (punto 2.9.7) |
@@ -263,7 +263,7 @@ La directiva dio luz verde el 22 de diciembre de 2026. Se produce por unidades, 
 | 4 | CHEM-08 Intermolecular Forces and States of Matter, CHEM-09 The Mole, CHEM-10 Chemical Reactions | 18 | Borrador v1.0 |
 | 5 | CHEM-11 Solutions, CHEM-12 Stoichiometry, CHEM-13 Gases | 17 | Borrador v1.0 |
 | 6 | CHEM-14 Thermochemistry, CHEM-15 Reaction Rates and Equilibrium | 11 | Borrador v1.0 |
-| Siguientes | CHEM-16 a CHEM-18 | 13 | Planeado, con código asignado |
+| 7 | CHEM-16 Acids and Bases, CHEM-17 Redox and Electrochemistry, CHEM-18 Introduction to Organic Chemistry | 13 | Borrador v1.0 |
 
 El detalle por tema está en [CATALOGO.md](../materiales/chem-v1.0/CATALOGO.md).
 
@@ -286,9 +286,13 @@ Dos cambios respecto a lo planeado:
 
 No se repitieron dos hooks que sugería el temario porque ya tienen kit: el calentador de manos (`CHEM-10.07`) y la soda en su versión de equilibrio (`CHEM-11.03`). La Practice 2 de `CHEM-14.03` y la Practice 3 de `CHEM-15.02` usan los datos simulados de los puntos 2.6 y 2.9.6 del documento maestro.
 
+**Tanda 7** (`CHEM-16` a `CHEM-18`). Uno viene del banco 2.8.3 (la batería del teléfono) y cuatro del temario (la col morada, los antiácidos, la bici oxidada y la botella de plástico). Los ocho restantes son nuevos: el limón y el olor a pescado, el pH del refresco y del café, el vinagre en la ensalada, el conteo de gotas en la alberca, la Estatua de la Libertad, el blanqueador en los jeans, el gas, la gasolina y la cera, y el dulce que huele a plátano.
+
+El temario marca *Why does bread rise?* como hook del banco para la unidad 16, pero no está en la tabla 2.8.3 y no se usó: su química (la fermentación) no es de ácidos y bases. Del banco queda sin usar en química *Why do glow sticks produce light?*
+
 ### 5.10.3. Datos para la revisión científica
 
-Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron con búsquedas en la web la dureza del oro (06.05), los radios atómicos del periodo 3 y los iónicos de Na⁺, K⁺ y Cl⁻ (05.03), los puntos de fusión de las sales (06.02) y las energías de enlace (07.01). De la tanda 4 se cotejaron del mismo modo la adhesión del geco (08.01), los puntos de ebullición del propano, el éter dimetílico y el etanol (08.02), la ebullición en Denver y el Everest (08.05), las estimaciones de arena y estrellas (09.01) y las energías de enlace (10.07). De la tanda 5 se cotejaron la solubilidad del CO₂ (11.03), las temperaturas de las sales para carretera (11.06), el CO₂ por galón y por persona (12.02), la bolsa de aire (12.05), los globos meteorológicos (13.03) y las palomitas (13.04). De la tanda 6 se cotejaron las cáscaras de huevo (15.04) y el clima de Sacramento (14.02); se buscaron, sin encontrar fuente, los porcentajes de amoniaco (15.04) y las constantes del NO (15.05). Los demás no se cotejaron: el revisor debe confirmarlos todos.
+Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron con búsquedas en la web la dureza del oro (06.05), los radios atómicos del periodo 3 y los iónicos de Na⁺, K⁺ y Cl⁻ (05.03), los puntos de fusión de las sales (06.02) y las energías de enlace (07.01). De la tanda 4 se cotejaron del mismo modo la adhesión del geco (08.01), los puntos de ebullición del propano, el éter dimetílico y el etanol (08.02), la ebullición en Denver y el Everest (08.05), las estimaciones de arena y estrellas (09.01) y las energías de enlace (10.07). De la tanda 5 se cotejaron la solubilidad del CO₂ (11.03), las temperaturas de las sales para carretera (11.06), el CO₂ por galón y por persona (12.02), la bolsa de aire (12.05), los globos meteorológicos (13.03) y las palomitas (13.04). De la tanda 6 se cotejaron las cáscaras de huevo (15.04) y el clima de Sacramento (14.02); se buscaron, sin encontrar fuente, los porcentajes de amoniaco (15.04) y las constantes del NO (15.05). De la tanda 7 se cotejaron el pH del océano y el de los refrescos de cola (16.03), la Estatua de la Libertad (17.01), la batería (17.03), los puntos de ebullición del propano, el butano y el isobutano (18.01) y la duración del plástico (18.03). Los demás no se cotejaron: el revisor debe confirmarlos todos.
 
 | Tema | Dato | Nota |
 |---|---|---|
@@ -350,6 +354,22 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 | 15.04 | Porcentaje de NH₃: 25 y 47 % a 400 °C, 11 y 26 % a 500 °C (100 y 300 atm) | No se encontró fuente para los valores; la tendencia sí se confirmó |
 | 15.04 | Con calor, las gallinas jadean, pierden CO₂ y ponen huevos de cáscara más delgada; el agua carbonatada ayuda | La tesis de Odom (Universidad de Illinois, 1982) halló menos deterioro con agua carbonatada; un estudio de 1993 no halló beneficio. El mecanismo está simplificado |
 | 15.05 | N₂ + O₂ ⇌ 2 NO: *K* de 5 × 10⁻³¹ a 25 °C y 4 × 10⁻⁴ a unos 1,700 °C | No se encontró fuente; confirmar |
+| 16.01 | Colores del jugo de col morada por intervalo de pH; hortensias azules en suelo ácido y rosas en suelo básico | Colores aproximados, sin cotejar. En la hortensia también influye el aluminio |
+| 16.02 | El olor a pescado viene de aminas que el ácido cítrico convierte en iones | Sin cotejar; explicación usual |
+| 16.03 | Refresco con pH 2.5 y café con pH 5.0 | Un artículo de Sigma-Aldrich midió 2.45 a 2.52 en una cola. El del café no se confirmó |
+| 16.03 | pH del océano: de 8.2 a 8.1 desde 1850, 26 % más H⁺ | Coincide con la OMM y el WHOI; la NOAA redondea a 30 % |
+| 16.04 | *K*a: HF 6.3 × 10⁻⁴, CH₃COOH 1.8 × 10⁻⁵, H₂CO₃ 4.3 × 10⁻⁷ | Sin cotejar; varían un poco entre tablas |
+| 16.05 | Ácido del estómago tratado como HCl 0.10 M | Simplificación para el cálculo |
+| 16.06 | Contar gotas en un kit de alberca es una titulación | Vale para kits de gotas; muchos comparan solo el color |
+| 17.01 | La estatua era color cobre en 1886 y se volvió verde en unas décadas | Las fuentes dicen que ya era toda verde entre 1906 y 1920 |
+| 17.02 | El blanqueador oxida el colorante; la vitamina C reduce el yodo | Sin cotejar; explicación usual |
+| 17.03 | La batería pierde capacidad porque parte del litio queda atrapado en capas sólidas | Coincide con estudios del NREL y de Chalmers. Es la causa principal, no la única. Las horas del dibujo son ilustrativas |
+| 17.03 | Voltajes con cobre: Zn 1.10, Fe 0.78, Mg 2.71 V | Calculados con potenciales estándar de memoria, sin cotejar |
+| 17.04 | Clavos: óxido solo con agua y oxígeno, más con sal | Datos simulados |
+| 18.01 | Puntos de ebullición: metano −162, propano −42, butano −1, isobutano −12, octano 126 °C | Los de propano, butano e isobutano coinciden con lo consultado; metano y octano, sin cotejar |
+| 18.02 | El olor a plátano viene sobre todo del acetato de isoamilo; el ácido fórmico hierve a 101 °C | Sin cotejar |
+| 18.03 | La botella dura cientos de años | Estimación muy repetida, sin medición directa. La NOAA dice que no se sabe con exactitud; el kit lo aclara |
+| 18.03 | Polietileno: 0.92 g/cm³ y ~110 °C ramificado; 0.96 g/cm³ y ~130 °C lineal | Sin cotejar; valores usuales |
 
 ### 5.10.4. Cómo se comprobó
 
@@ -362,6 +382,8 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 **Tanda 5.** Las 105 hojas y las 17 diapositivas se midieron en el navegador, en computadora y en celular, y ninguna se desborda. Se vieron las 34 ilustraciones, al menos una hoja de cada tipo por unidad y la impresión a PDF de tres kits (`CHEM-11.03`, `CHEM-12.02` y `CHEM-13.04`). Se comprobaron las 51 claves de hooks y exit tickets contra sus opciones, el balance de las ecuaciones y los cálculos de concentración, estequiometría y gases, recalculados aparte.
 
 **Tanda 6.** Las 68 hojas y las 11 diapositivas se midieron en el navegador, en computadora y en celular, y ninguna se desborda. Se vieron las 22 ilustraciones, las Concept notes y las hojas de Practice de los once kits, y la impresión a PDF de dos (`CHEM-14.03` y `CHEM-15.04`). Se comprobaron las 33 claves de hooks y exit tickets contra sus opciones, el balance de las ecuaciones y los cálculos de calor, entalpía y equilibrio, recalculados aparte.
+
+**Tanda 7.** Las 81 hojas y las 13 diapositivas se midieron en el navegador, en computadora y en celular, y ninguna se desborda. Se vieron las 26 ilustraciones, las Concept notes y las hojas de Practice de los trece kits, y la impresión a PDF de cuatro (`CHEM-16.02`, `CHEM-17.01`, `CHEM-17.03` y `CHEM-18.02`). Se comprobaron las 39 claves de hooks y exit tickets contra sus opciones, el balance de las ecuaciones, con cargas, y los cálculos de pH, titulación y voltaje, recalculados aparte.
 
 **Nada de esto sustituye la revisión de un maestro de química.**
 
@@ -377,3 +399,4 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 - **v0.5 (22 dic 2026):** cuarta tanda de química en la sección 5.10: 18 kits más (`CHEM-08` a `CHEM-10`), 59 de 100 temas, con sus Science Hooks, sus datos para la revisión científica y lo que se comprobó.
 - **v0.6 (22 dic 2026):** quinta tanda de química en la sección 5.10: 17 kits más (`CHEM-11` a `CHEM-13`), 76 de 100 temas. El kit de la soda pasa al formato v1.0 como `CHEM-11.03-K1`, con otra Practice 3; el conteo de 5.7 ya no lo suma aparte.
 - **v0.7 (23 dic 2026):** sexta tanda de química en la sección 5.10: 11 kits más (`CHEM-14` y `CHEM-15`), 87 de 100 temas.
+- **v0.8 (23 dic 2026):** séptima y última tanda de química en la sección 5.10: 13 kits más (`CHEM-16` a `CHEM-18`). Los 100 temas del temario tienen kit en borrador; falta la revisión científica.

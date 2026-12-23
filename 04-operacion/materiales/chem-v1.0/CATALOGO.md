@@ -174,30 +174,30 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-16.01-K1` | Properties of acids and bases | Regular | 0.5 | Planeado | — |
-| `CHEM-16.02-K1` | Arrhenius and Brønsted–Lowry definitions | Regular | 1 | Planeado | — |
-| `CHEM-16.03-K1` | pH and pOH | Regular | 1.5 | Planeado | — |
-| `CHEM-16.04-K1` | Strong and weak acids and bases | Regular | 1 | Planeado | — |
-| `CHEM-16.05-K1` | Neutralization | Regular | 1 | Planeado | — |
-| `CHEM-16.06-K1` | Titration | Regular | 1.5 | Planeado | — |
+| `CHEM-16.01-K1` | Properties of acids and bases | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-16.02-K1` | Arrhenius and Brønsted–Lowry definitions | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-16.03-K1` | pH and pOH | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-16.04-K1` | Strong and weak acids and bases | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-16.05-K1` | Neutralization | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-16.06-K1` | Titration | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-17 · Redox and Electrochemistry (honors u opcional)
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-17.01-K1` | Oxidation numbers | Regular | 1 | Planeado | — |
-| `CHEM-17.02-K1` | Oxidation–reduction reactions | Regular | 1 | Planeado | — |
-| `CHEM-17.03-K1` | Galvanic cells and batteries | Regular | 1 | Planeado | — |
-| `CHEM-17.04-K1` | Electrolysis and corrosion | Regular | 0.5 | Planeado | — |
+| `CHEM-17.01-K1` | Oxidation numbers | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-17.02-K1` | Oxidation–reduction reactions | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-17.03-K1` | Galvanic cells and batteries | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-17.04-K1` | Electrolysis and corrosion | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-18 · Introduction to Organic Chemistry (opcional)
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-18.01-K1` | Hydrocarbons | Regular | 1 | Planeado | — |
-| `CHEM-18.02-K1` | Functional groups | Regular | 0.5 | Planeado | — |
-| `CHEM-18.03-K1` | Polymers | Regular | 0.5 | Planeado | — |
+| `CHEM-18.01-K1` | Hydrocarbons | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-18.02-K1` | Functional groups | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-18.03-K1` | Polymers | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ---
 
-**Avance:** 87 de 100 temas con kit.
+**Avance:** 100 de 100 temas con kit.
