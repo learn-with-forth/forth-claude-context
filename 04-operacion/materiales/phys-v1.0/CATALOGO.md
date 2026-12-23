@@ -82,29 +82,29 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-07.01-K1` | Rotational kinematics | Honors | 1 | Planeado | — |
-| `PHYS-07.02-K1` | Torque | Honors | 1 | Planeado | — |
-| `PHYS-07.03-K1` | Rotational equilibrium | Honors | 1 | Planeado | — |
-| `PHYS-07.04-K1` | Rotational inertia and angular momentum | Honors | 1 | Planeado | — |
+| `PHYS-07.01-K1` | Rotational kinematics | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-07.02-K1` | Torque | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-07.03-K1` | Rotational equilibrium | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-07.04-K1` | Rotational inertia and angular momentum | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-08 · Simple Harmonic Motion
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-08.01-K1` | Periodic motion and SHM | Regular | 1 | Planeado | — |
-| `PHYS-08.02-K1` | Mass–spring systems | Regular | 1 | Planeado | — |
-| `PHYS-08.03-K1` | Pendulums | Regular | 1 | Planeado | — |
-| `PHYS-08.04-K1` | Energy in SHM | Regular | 0.5 | Planeado | — |
+| `PHYS-08.01-K1` | Periodic motion and SHM | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-08.02-K1` | Mass–spring systems | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-08.03-K1` | Pendulums | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-08.04-K1` | Energy in SHM | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-09 · Waves
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-09.01-K1` | Types and properties of waves | Regular | 1 | Planeado | — |
-| `PHYS-09.02-K1` | The wave equation | Regular | 1 | Planeado | — |
-| `PHYS-09.03-K1` | Reflection and boundary behavior | Regular | 0.5 | Planeado | — |
-| `PHYS-09.04-K1` | Superposition and interference | Regular | 1 | Planeado | — |
-| `PHYS-09.05-K1` | Standing waves | Regular | 1 | Planeado | — |
+| `PHYS-09.01-K1` | Types and properties of waves | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-09.02-K1` | The wave equation | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-09.03-K1` | Reflection and boundary behavior | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-09.04-K1` | Superposition and interference | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-09.05-K1` | Standing waves | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-10 · Sound
 
@@ -184,4 +184,4 @@
 
 ---
 
-**Avance:** 40 de 94 temas con kit.
+**Avance:** 53 de 94 temas con kit.

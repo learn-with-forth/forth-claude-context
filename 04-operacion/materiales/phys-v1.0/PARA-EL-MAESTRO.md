@@ -44,6 +44,15 @@ En todo el curso, *g* = 9.8 m/s².
 | 06.04 | Récord mundial de salto con garrocha: poco más de 6 m; carrera a 9.5 m/s | Récord cotejado: 6.31 m (12 mar 2026). La rapidez de carrera, sin fuente |
 | 06.05 | El balón conserva 70 % de su energía en cada rebote | Dato de ejemplo |
 | 06.06 | Potencias: laptop 60 W, persona pedaleando 100 W, microondas 1,100 W, aire acondicionado 3,500 W; LED con 40 % de eficiencia | Valores típicos |
+| 07.03 | Bíceps a 0.050 m del codo y mano a 0.35 m; galón de leche de 38 N | Valores típicos |
+| 07.04 | Inercia de una patinadora: de 3.6 a 1.2 kg·m²; clavadista, de 15 a 4.0 | Valores de ejemplo |
+| 07.04 | Una estrella que se encoge 100 veces pasaría de 25 días a unos 4 minutos por vuelta | Simplificado: las estrellas reales pierden masa y momento angular |
+| 08.02 | Los astronautas miden su masa con un asiento y un resorte | Cotejado con la NASA. Otro aparato de la Estación usa *F* = *ma* en lugar de oscilar |
+| 08.02 | Auto con *k* = 80,000 N/m y 1,200 kg; asiento con *k* = 600 N/m | Valores de ejemplo |
+| 09.02 | Rapidez del sonido: aire 343, agua 1,480, acero 5,960 m/s | Valores usuales a 20 °C, sin cotejar |
+| 09.02 | Tsunami: 200 m/s en mar profundo y 10 m/s cerca de la costa | Orden de magnitud, sin cotejar |
+| 09.03 | Más de 99 % de la energía del sonido rebota en la superficie del agua | Cotejado: cerca de 99.9 %, por la diferencia de impedancia. Con sonidos graves puede ser menos |
+| 09.05 | Cuerda *mi* aguda de guitarra: 0.650 m y 330 Hz | 429 m/s sale de *v* = 2*Lf* |
 
 ## Cambios respecto al temario
 
