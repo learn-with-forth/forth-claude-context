@@ -83,7 +83,7 @@ Un **tema** equivale, en promedio, a una o dos sesiones. Un tema puede trabajars
 |---|---|---|
 | CHEM-GS-01 (soda, solubilidad de gases; será `CHEM-11.03-K1`) | `CHEM-11.03` Factors affecting solubility | Conexión AP: `APCHEM-7.1`, `APCHEM-7.9` (equilibrio y Le Châtelier) |
 | PHYS-PM-01 (baloncesto, previsto) | `PHYS-02.03` Projectile motion | Conexión AP: `AP1-1.5` |
-| `CHEM-00.01-K1` a `CHEM-07.06-K1` (v1.0) | Unidades `CHEM-00` a `CHEM-07` | 41 temas, en [`materiales/chem-v1.0/`](../../materiales/chem-v1.0/CATALOGO.md) |
+| `CHEM-00.01-K1` a `CHEM-10.07-K1` (v1.0) | Unidades `CHEM-00` a `CHEM-10` | 59 temas, en [`materiales/chem-v1.0/`](../../materiales/chem-v1.0/CATALOGO.md) |
 
 ---
 

@@ -1,12 +1,12 @@
 # Forth — Punto 5. Diseño de materiales educativos
 
-**Planeación académica y pedagógica | Versión 0.4 | 22 de diciembre de 2026 | Documento interno de trabajo**
+**Planeación académica y pedagógica | Versión 0.5 | 22 de diciembre de 2026 | Documento interno de trabajo**
 
 Desarrolla el punto 5 del [documento maestro](../../00-contexto/documento-maestro-2026-12-07.md) («Diseño de materiales educativos — pendiente de desarrollo»). Se apoya en el pilar 6 (Science Hooks y secuencia Engage → Assess, puntos 2.8.3–2.8.6), el pilar 7 (SCIENCE Method y Student Error Log, puntos 2.9.4 y 2.9.8), el [punto 3](03-enfoque-pedagogico.md) (plantilla de sesión 3.4.1, pistas graduadas 3.4.2, UDL 3.9, retroalimentación 3.8) y el manual de marca V1.0.
 
 **Prototipo visual (v0.1):** [`04-operacion/materiales/forth-materiales-v0.1.html`](../materiales/forth-materiales-v0.1.html). Se abre en el navegador; cada hoja se imprime en tamaño carta (la diapositiva y el exit ticket, en horizontal).
 
-**Materiales v1.0 de química:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html), con buscador. Unidades `CHEM-00` a `CHEM-07` (41 de 100 temas); detalle en las secciones 5.9 y 5.10. **Códigos y clasificación:** [`04-operacion/materiales/CLASIFICACION.md`](../materiales/CLASIFICACION.md).
+**Materiales v1.0 de química:** [`04-operacion/materiales/chem-v1.0/index.html`](../materiales/chem-v1.0/index.html), con buscador. Unidades `CHEM-00` a `CHEM-10` (59 de 100 temas); detalle en las secciones 5.9 y 5.10. **Códigos y clasificación:** [`04-operacion/materiales/CLASIFICACION.md`](../materiales/CLASIFICACION.md).
 
 **Estado.** Todo lo que sigue es **propuesta por aprobar**. El contenido científico del kit de ejemplo es real y está redondeado, pero no ha sido revisado por un maestro de química de Forth; los datos del Error Log son ilustrativos.
 
@@ -145,10 +145,10 @@ Antes de usar el kit con alumnos: revisión por un maestro de química de Forth,
 
 El documento maestro enumera los materiales del punto 5. Estado tras esta versión:
 
-| Material | Estado (v0.4) |
+| Material | Estado (v0.5) |
 |---|---|
-| Contenidos teóricos | Formato definido (Concept notes); en v0.4, 42 temas de química (kit de la soda y unidades `CHEM-00` a `CHEM-07`) |
-| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.4, 42 kits |
+| Contenidos teóricos | Formato definido (Concept notes); en v0.5, 60 temas de química (kit de la soda y unidades `CHEM-00` a `CHEM-10`) |
+| Secuencias didácticas | Formato definido (kit + guía del maestro + clave); en v0.5, 60 kits |
 | Ejercicios | Formato definido (Practice con apoyos que se retiran) |
 | Bancos de preguntas | Ficha del banco de hooks definida; banco de preguntas tipo examen pendiente (ficha técnica del punto 2.9.3) |
 | Rúbricas | Rúbrica de 4 puntos para el transfer (marco CER) en cada clave v1.0; pendientes las rúbricas de FRQ (punto 2.9.7) |
@@ -260,7 +260,8 @@ La directiva dio luz verde el 22 de diciembre de 2026. Se produce por unidades, 
 | 1 | CHEM-00 Foundations, CHEM-01 Matter and Change | 10 | Borrador v1.0 |
 | 2 | CHEM-02 Atomic Structure, CHEM-03 Nuclear Chemistry, CHEM-04 Electrons in Atoms | 15 | Borrador v1.0 |
 | 3 | CHEM-05 The Periodic Table, CHEM-06 Ionic and Metallic Bonding, CHEM-07 Covalent Bonding and Molecular Structure | 16 | Borrador v1.0 |
-| Siguientes | CHEM-08 a CHEM-18 | 59 | Planeado, con código asignado |
+| 4 | CHEM-08 Intermolecular Forces and States of Matter, CHEM-09 The Mole, CHEM-10 Chemical Reactions | 18 | Borrador v1.0 |
+| Siguientes | CHEM-11 a CHEM-18 | 41 | Planeado, con código asignado |
 
 El detalle por tema está en [CATALOGO.md](../materiales/chem-v1.0/CATALOGO.md).
 
@@ -270,9 +271,11 @@ El detalle por tema está en [CATALOGO.md](../materiales/chem-v1.0/CATALOGO.md).
 
 **Tanda 3** (`CHEM-05` a `CHEM-07`). Uno viene del banco 2.8.3 (el jabón y la grasa) y tres del temario (el sodio que explota y el oro que no, el agua con sal que conduce y la molécula de agua doblada). Los doce restantes son nuevos: el calendario, la alberca con la pasta de dientes y la sal yodada, la pantalla reforzada del celular, el pelo parado al quitarse el gorro, el calcio de la leche, las salchichas y los panes, «¿comerías *sodium hydrogen carbonate*?», el clip y el gis, el nitrógeno de las bolsas de papas, la alarma de monóxido, el sanitizante y el spray con la misma fórmula, y el grafito y el diamante.
 
+**Tanda 4** (`CHEM-08` a `CHEM-10`). Dos vienen del banco 2.8.3 (el hielo que flota y la cebolla) y cinco del temario (los insectos sobre el agua, el agua que hierve antes en Denver, las moléculas de un trago, el mol de centavos y la leña que desaparece en la fogata). Los once restantes son nuevos: el geco en la ventana, la mantequilla y la sal en el sartén, el frasco de gomitas, la etiqueta de la tableta de calcio, el vinagre y las uvas con los mismos porcentajes, la pared de yeso que frena el fuego, el agua que gotea del escape, el aluminio que limpia la plata, la costra de la regadera, los espectadores del partido y el calentador de manos.
+
 ### 5.10.3. Datos para la revisión científica
 
-Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron con búsquedas en la web la dureza del oro (06.05), los radios atómicos del periodo 3 y los iónicos de Na⁺, K⁺ y Cl⁻ (05.03), los puntos de fusión de las sales (06.02) y las energías de enlace (07.01). Los demás no se cotejaron: el revisor debe confirmarlos todos.
+Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron con búsquedas en la web la dureza del oro (06.05), los radios atómicos del periodo 3 y los iónicos de Na⁺, K⁺ y Cl⁻ (05.03), los puntos de fusión de las sales (06.02) y las energías de enlace (07.01). De la tanda 4 se cotejaron del mismo modo la adhesión del geco (08.01), los puntos de ebullición del propano, el éter dimetílico y el etanol (08.02), la ebullición en Denver y el Everest (08.05), las estimaciones de arena y estrellas (09.01) y las energías de enlace (10.07). Los demás no se cotejaron: el revisor debe confirmarlos todos.
 
 | Tema | Dato | Nota |
 |---|---|---|
@@ -299,12 +302,28 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 | 07.04 | Ángulos: PCl₃ cerca de 100°, OF₂ cerca de 103° | Redondeado |
 | 07.05 | Límites de diferencia de electronegatividad: 0.5 y 1.7 | Convención; varían según el libro |
 | 07.06 | Hibridación sp² y sp³ para explicar el grafito y el diamante | Modelo; tema de Honors |
+| 08.01 | El geco se pega sobre todo por fuerzas de dispersión | Es la explicación más aceptada (Autumn et al., 2002); un estudio de 2014 defiende un papel mayor de la carga eléctrica |
+| 08.02 | Ebullición en °C: propano −42, éter dimetílico −24, etanol 78, butano cerca de 0, octano 126; F₂ −188, Cl₂ −34, Br₂ 59, I₂ 184 | Redondeado; solo se cotejaron los tres primeros |
+| 08.03 | Densidad en g/mL: hielo 0.917; agua 0.9998 (0 °C), 1.0000 (4 °C), 0.9982 (20 °C). Calor específico de la arena, cerca de 0.8 J/(g·°C) | Sin cotejar |
+| 08.04 | Fusión en °C: cobre 1,085, cuarzo cerca de 1,710, naftaleno 80, una cera 64; el diamante sigue sólido sobre 3,000 | El diamante se convierte en grafito al calentarse; no se funde a 1 atm |
+| 08.05 | Denver 0.83 atm y 95 °C, Ciudad de México 0.77 y 93, Everest 0.33 y 71; agua: punto triple 0.01 °C y 0.006 atm; CO₂: −57 °C y 5.1 atm | Aproximado: cambia con el clima. No se encontró fuente para la Ciudad de México |
+| 09.01 | Un trago de 18 mL tiene más moléculas que granos de arena hay en todas las playas | Las estimaciones para las playas llegan a cerca de 10²². Contando desiertos y fondo del mar llegan a 10²⁴, así que la frase no vale para «toda la arena de la Tierra» |
+| 09.02 | Centavo de 2.50 g; Luna, 7.35 × 10²² kg | Vale para centavos desde 1982 |
+| 09.03 | 22.4 L/mol a 0 °C y 1 atm | Hay cursos que usan 1 bar y 22.7 L/mol; las notas lo dicen |
+| 09.04 | Límite de sodio: 2,300 mg al día; cucharadita de sal de 6.0 g | Recomendación para adultos en EE. UU. |
+| 09.06 | El yeso es 20.9 % agua y la placa se mantiene cerca de 100 °C mientras la pierde | Simplificado: el agua sale en dos etapas |
+| 10.01 | Al cortar la cebolla se forma un gas que irrita el ojo | Simplificado: intervienen dos enzimas |
+| 10.04 | El aluminio regresa la plata del Ag₂S a su forma de metal | El bicarbonato ayuda a quitar la capa de óxido y conduce la corriente |
+| 10.05 | CaSO₄ clasificado como insoluble | Es poco soluble; algunas tablas lo marcan aparte |
+| 10.07 | Energías de enlace en kJ/mol: H–H 436, Cl–Cl 243, H–Cl 432; las sumas de los ejercicios usan C–H 413, C=O 799 (en CO₂), O–H 467 y N–H 391 | Promedios; otras tablas dan C–H 411–415, O–H 464 y N–H 389–390, así que los totales cambian un poco |
 
 ### 5.10.4. Cómo se comprobó
 
 **Tandas 1 y 2.** Las 156 hojas y las 25 diapositivas se midieron en el navegador y ninguna se sale de su página. Se revisaron además las etiquetas de todas las ilustraciones, la vista de celular y la impresión a PDF de dos kits (`CHEM-03.02` y `CHEM-04.04`). Los resultados numéricos se recalcularon aparte.
 
 **Tanda 3.** Las 99 hojas y las 16 diapositivas se midieron en el navegador, en computadora y en celular, y ninguna se desborda. Se vieron las 32 ilustraciones, al menos una hoja de cada tipo por unidad y la impresión a PDF de tres kits (`CHEM-05.04`, `CHEM-06.03` y `CHEM-07.02`). Se comprobaron las claves de los hooks y exit tickets contra sus opciones, las cargas de las fórmulas iónicas y los electrones de valencia de las estructuras de Lewis.
+
+**Tanda 4.** Las 112 hojas y las 18 diapositivas se midieron en el navegador, en computadora y en celular, y ninguna se desborda. Se vieron las 36 ilustraciones, al menos una hoja de cada tipo por unidad y la impresión a PDF de tres kits (`CHEM-08.04`, `CHEM-09.05` y `CHEM-10.03`). Se comprobaron las 54 claves de hooks y exit tickets contra sus opciones, el balance de las ecuaciones y las masas molares, conversiones, porcentajes y fórmulas de `CHEM-09`, recalculadas aparte.
 
 **Nada de esto sustituye la revisión de un maestro de química.**
 
@@ -317,3 +336,4 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 - **v0.2 (17 dic 2026):** nueva sección 5.9 con los materiales v1.0 de química para los temas `CHEM-00.01` a `CHEM-01.05` (`materiales/chem-v1.0/`): siete piezas por tema, nueva clave de respuestas, ajustes de la plantilla de Practice, Error Log y banco de hooks del curso, siete Science Hooks nuevos y tabla de datos para la revisión científica.
 - **v0.3 (22 dic 2026):** códigos definitivos y catálogo con buscador ([CLASIFICACION.md](../materiales/CLASIFICACION.md)); nueva sección 5.10 con la producción del temario completo de química: 15 kits más (`CHEM-02` a `CHEM-04`), 25 de 100 temas.
 - **v0.4 (22 dic 2026):** tercera tanda de química en la sección 5.10: 16 kits más (`CHEM-05` a `CHEM-07`), 41 de 100 temas, con sus Science Hooks, sus datos para la revisión científica y lo que se comprobó.
+- **v0.5 (22 dic 2026):** cuarta tanda de química en la sección 5.10: 18 kits más (`CHEM-08` a `CHEM-10`), 59 de 100 temas, con sus Science Hooks, sus datos para la revisión científica y lo que se comprobó.

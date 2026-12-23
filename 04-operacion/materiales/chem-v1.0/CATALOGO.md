@@ -88,34 +88,34 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-08.01-K1` | Types of intermolecular forces | Regular | 1 | Planeado | — |
-| `CHEM-08.02-K1` | IMFs and physical properties | Regular | 1 | Planeado | — |
-| `CHEM-08.03-K1` | Properties of water | Regular | 0.5 | Planeado | — |
-| `CHEM-08.04-K1` | Types of solids | Regular | 1 | Planeado | — |
-| `CHEM-08.05-K1` | Phase diagrams and vapor pressure | Honors | 1 | Planeado | — |
+| `CHEM-08.01-K1` | Types of intermolecular forces | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-08.02-K1` | IMFs and physical properties | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-08.03-K1` | Properties of water | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-08.04-K1` | Types of solids | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-08.05-K1` | Phase diagrams and vapor pressure | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-09 · The Mole
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-09.01-K1` | The mole and Avogadro’s number | Regular | 1 | Planeado | — |
-| `CHEM-09.02-K1` | Molar mass | Regular | 0.5 | Planeado | — |
-| `CHEM-09.03-K1` | Mole conversions | Regular | 1.5 | Planeado | — |
-| `CHEM-09.04-K1` | Percent composition | Regular | 0.5 | Planeado | — |
-| `CHEM-09.05-K1` | Empirical and molecular formulas | Regular | 1.5 | Planeado | — |
-| `CHEM-09.06-K1` | Hydrates | Honors | 0.5 | Planeado | — |
+| `CHEM-09.01-K1` | The mole and Avogadro’s number | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-09.02-K1` | Molar mass | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-09.03-K1` | Mole conversions | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-09.04-K1` | Percent composition | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-09.05-K1` | Empirical and molecular formulas | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-09.06-K1` | Hydrates | Honors | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-10 · Chemical Reactions
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `CHEM-10.01-K1` | Writing chemical equations | Regular | 1 | Planeado | — |
-| `CHEM-10.02-K1` | Balancing equations | Regular | 1.5 | Planeado | — |
-| `CHEM-10.03-K1` | Types of reactions | Regular | 1.5 | Planeado | — |
-| `CHEM-10.04-K1` | Activity series | Regular | 0.5 | Planeado | — |
-| `CHEM-10.05-K1` | Solubility rules and precipitation | Regular | 1 | Planeado | — |
-| `CHEM-10.06-K1` | Net ionic equations | Honors | 1 | Planeado | — |
-| `CHEM-10.07-K1` | Energy in reactions (intro) | Regular | 0.5 | Planeado | — |
+| `CHEM-10.01-K1` | Writing chemical equations | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-10.02-K1` | Balancing equations | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-10.03-K1` | Types of reactions | Regular | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-10.04-K1` | Activity series | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-10.05-K1` | Solubility rules and precipitation | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-10.06-K1` | Net ionic equations | Honors | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `CHEM-10.07-K1` | Energy in reactions (intro) | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## CHEM-11 · Solutions
 
@@ -200,4 +200,4 @@
 
 ---
 
-**Avance:** 41 de 100 temas con kit.
+**Avance:** 59 de 100 temas con kit.
