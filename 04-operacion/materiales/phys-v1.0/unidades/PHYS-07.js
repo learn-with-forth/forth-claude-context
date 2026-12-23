@@ -84,11 +84,11 @@ window.ART = Object.assign(window.ART || {}, {
     subtitle: `Turns, radians, meters`,
     p1: { q: `A ceiling fan makes 3.0 turns per second. Its blades are 0.40 m long.`, fill: `ω = 3.0 × ___ = ___ rad/s<br>tip: v = ___ × ___<br>v = ___ m/s` },
     p2: { q: `A wheel starts from rest and gets to 12 rad/s in 4.0 s. What is its angular acceleration? Through how many radians does it turn?`, hint: `use the same steps as for a car that speeds up.` },
-    p3: { q: `Three things that turn. Find ω, and the speed of a point at the distance r.`, table: { head: [`Object`, `Turns`, `r (m)`, hw(`ω (rad/s)`, 150), hw(`v (m/s)`, 150)], rows: [[`second hand`, `1 in 60 s`, `0.10`, ``, ``], [`drill`, `25 per s`, `0.0050`, ``, ``], [`the Earth`, `1 in 86,400 s`, `6.37 × 10⁶`, ``, ``]] }, parts: [] },
+    p3: { q: `Three things that turn. Find ω, and the speed of a point at the distance r.`, table: { head: [`Object`, `Turns`, `r (m)`, hw(`ω (rad/s)`, 130), hw(`v (m/s)`, 130)], rows: [[`clock hand`, `1 in 60 s`, `0.10`, ``, ``], [`drill`, `25 per s`, `0.0050`, ``, ``], [`Earth`, `1 in 24 h`, `6.37 × 10⁶`, ``, ``]] }, parts: [] },
     transfer: { title: `bigger tires`, q: `A car's computer thinks that its wheels have a radius of 0.32 m. The owner puts on bigger ones, with a radius of 0.35 m. The speedometer says 60. mph.`, cols: [[`The wheel`, `What does the computer really count?`], [`Real speed`, `In mph`], [`A ticket?`, `The limit is 60. What happened?`]] }
   },
   exit: {
-    q1: { q: `All the points of a turning wheel have the same…`, opts: [`speed`, `angular velocity`, `distance traveled`, `centripetal acceleration`], inline: true, because: true },
+    q1: { q: `All the points of a turning wheel have the same…`, opts: [`angular velocity`, `speed`, `distance traveled`, `centripetal acceleration`], inline: true, because: true },
     q2: { q: `One full turn, in radians, is…`, opts: [`π`, `180`, `360`, `2π`], inline: true }
   },
   guide: {
@@ -104,9 +104,9 @@ window.ART = Object.assign(window.ART || {}, {
     hook: `<b>A</b>. A sensor counts how fast the wheels turn. The computer knows the radius, so it calculates v = rω. That's why it still works in a tunnel, and also why it's wrong if you change the size of the tires.`,
     p1: `2π, 19; 0.40 × 18.8; 7.5 m/s.`,
     p2: `α = 12 ÷ 4.0 = 3.0 rad/s²; θ = ½ × 3.0 × 4.0² = 24 rad (almost 4 turns).`,
-    p3: `Second hand: 0.10 rad/s, 0.010 m/s. Drill: 160 rad/s (157), 0.79 m/s. The Earth: 7.27 × 10⁻⁵ rad/s, 463 m/s at the equator.`,
+    p3: `Clock hand: 0.10 rad/s, 0.010 m/s. Drill: 160 rad/s (157), 0.79 m/s. The Earth: 24 h = 86,400 s; 7.27 × 10⁻⁵ rad/s, 463 m/s at the equator.`,
     transfer: `The wheel: it counts turns, so it knows ω, not v. Real speed: 60. × 0.35 ÷ 0.32 = 66 mph. A ticket: yes, it's possible. For the same ω, a bigger radius goes faster, so the speedometer reads too low.`,
-    x1: `<b>B</b>: they all turn together.`,
+    x1: `<b>A</b>: they all turn together.`,
     x2: `<b>D</b>: the circumference is 2π times the radius.`,
     note: `En este transfer se califica un punto por columna correcta y uno por las unidades.`
   }

@@ -261,7 +261,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `what does a seat belt do?`, q: `A car stops very quickly. The passengers were moving with it. Use Newton's first law to explain what a seat belt does.` }
   },
   exit: {
-    q1: { q: `An object moves in a straight line at a constant speed. The net force on it…`, opts: [`points forward`, `is zero`, `equals its weight`, `keeps growing`], inline: true, because: true },
+    q1: { q: `An object moves in a straight line at a constant speed. The net force on it…`, opts: [`is zero`, `points forward`, `equals its weight`, `keeps growing`], inline: true, because: true },
     q2: { q: `Which one has the most inertia?`, opts: [`a tennis ball at 50 m/s`, `a bike at 10 m/s`, `a bowling ball at rest`, `a parked truck`], inline: true }
   },
   guide: {
@@ -279,7 +279,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `No force keeps it moving. With zero net force, its velocity doesn't change: still 12 m/s.`,
     p3: `Steady car: no; yes. Turning car: yes, its direction changes; no. Skydiver: no; yes, the air pushes up as hard as gravity pulls down. Ball at the top: yes, gravity keeps changing it; no.`,
     transfer: `Claim: the belt gives the force that stops you. Evidence: you were moving at the car's speed. Reasoning: when the car stops, your body keeps moving unless a force acts on it. The belt pulls you back with the seat, so you slow down together with the car.`,
-    x1: `<b>B</b>: constant velocity means zero net force.`,
+    x1: `<b>A</b>: constant velocity means zero net force.`,
     x2: `<b>D</b>: inertia depends on mass, not on speed.`
   }
 },

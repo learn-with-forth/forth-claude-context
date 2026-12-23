@@ -251,7 +251,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `how tall should the mirror be?`, q: `You're 1.70 m tall, and you want to buy the smallest mirror that shows your whole body. Draw yourself, the mirror, and the rays that go from your shoes to your eyes.`, cols: [[`Your shoes`, `Where on the mirror do those rays bounce?`], [`Its height`, `The smallest one, in m`], [`Step back`, `Does it help to stand farther away?`]] }
   },
   exit: {
-    q1: { q: `Your image in a flat mirror is…`, opts: [`real, in front of the mirror`, `virtual, behind the mirror`, `on the surface of the glass`, `smaller than you`], because: true },
+    q1: { q: `Your image in a flat mirror is…`, opts: [`real, in front of the mirror`, `smaller than you`, `on the surface of the glass`, `virtual, behind the mirror`], because: true },
     q2: { q: `A ray arrives at 25° from the normal. The reflected ray leaves at…`, opts: [`25° from the normal`, `65° from the normal`, `50° from the normal`, `90° from the normal`] }
   },
   guide: {
@@ -270,7 +270,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `2.0 m/s. In one second, you move 1.0 m, and your image also moves 1.0 m toward the mirror.`,
     p3: `Still lake: smooth, yes. Paper: rough, no. Phone: smooth, yes (dark). Windy lake: rough, no; it's broken into pieces.`,
     transfer: `Your shoes: halfway between the height of your shoes and your eyes. Its height: half of yours, 0.85 m, hung at the right height. Step back: it doesn't help. The angles change, but the piece of mirror you use is the same.`,
-    x1: `<b>B</b>: the rays only seem to come from there.`,
+    x1: `<b>D</b>: the rays only seem to come from there.`,
     x2: `<b>A</b>: the two angles are equal.`,
     note: `En este transfer se califica un punto por columna correcta y uno por el dibujo con rayos.`
   }
@@ -423,7 +423,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `inside an internet cable`, q: `The core of an optical fiber has n = 1.48. Around it there's another layer of glass, with n = 1.46.`, cols: [[`Critical angle`, `From the core to the outer layer`], [`The path`, `How close to parallel must the light travel?`], [`Careful`, `Why shouldn't you bend the cable sharply?`]] }
   },
   exit: {
-    q1: { q: `Total internal reflection can happen when light goes from…`, opts: [`air into water`, `water into air`, `air into glass`, `empty space into glass`], inline: true, because: true },
+    q1: { q: `Total internal reflection can happen when light goes from…`, opts: [`water into air`, `air into water`, `air into glass`, `empty space into glass`], inline: true, because: true },
     q2: { q: `The angle is bigger than the critical angle. Then…`, opts: [`all the light gets out`, `half of it gets out`, `all the light is reflected`, `the light stops`], inline: true }
   },
   guide: {
@@ -442,7 +442,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `Most of the light that goes in reaches the inner faces at more than 24.4°, so it bounces several times before it finds a way out. It leaves through the top, toward your eyes, in bright flashes.`,
     p3: `Glass to air, 30°: yes; less than 41.8°. Glass to air, 50°: no; more than 41.8°. Air to glass, 50°: yes; it goes into a slower material. Water to air, 60°: no; more than 48.8°.`,
     transfer: `Critical angle: sin θ<sub>c</sub> = 1.46 ÷ 1.48; θ<sub>c</sub> = 80.6°. The path: less than 9.4° from the direction of the fiber. Careful: in a sharp bend, the light hits the side at a smaller angle than 80.6°, and part of it leaks out.`,
-    x1: `<b>B</b>: from the bigger n to the smaller one.`,
+    x1: `<b>A</b>: from the bigger n to the smaller one.`,
     x2: `<b>C</b>: that's why it's called total.`,
     note: `En este transfer se califica un punto por columna correcta y uno por las unidades. Los índices de la fibra son valores típicos.`
   }
@@ -539,7 +539,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `a rainbow on an old CD`, q: `A CD has tracks 1.6 μm apart. White light bounces off them, and each color adds up at its own angle: sin θ = λ ÷ d. Take red (650 nm) and blue (450 nm).`, cols: [[`Red`, `Its angle`], [`Blue`, `Its angle`], [`The rainbow`, `Why do the colors separate? Why do they change if you tilt it?`]] }
   },
   exit: {
-    q1: { q: `In a double-slit pattern, the dark bands are places where the light waves…`, opts: [`don't arrive`, `arrive opposite and cancel`, `are absorbed by the screen`, `arrive in step`], because: true },
+    q1: { q: `In a double-slit pattern, the dark bands are places where the light waves…`, opts: [`don't arrive`, `arrive in step`, `are absorbed by the screen`, `arrive opposite and cancel`], because: true },
     q2: { q: `Interference is evidence that light behaves like…`, opts: [`a particle`, `a sound`, `a wave`, `a gas`], inline: true }
   },
   guide: {
@@ -557,7 +557,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `Blue: a shorter λ, so the bands are closer together. Slits farther apart: a bigger d, so the bands are closer together, too.`,
     p3: `a) Directly proportional: Δy ÷ λ is the same in every row (0.020 mm for each nm). b) 10.0 mm.`,
     transfer: `Red: sin θ = 0.650 ÷ 1.6 = 0.406; 24°. Blue: 0.281; 16°. The rainbow: each wavelength adds up at a different angle, so your eye gets a different color from each place. If you tilt it, the angles change, and so do the colors.`,
-    x1: `<b>B</b>: crest with trough.`,
+    x1: `<b>D</b>: crest with trough.`,
     x2: `<b>C</b>: particles don't cancel each other.`,
     note: `En este transfer se califica un punto por columna correcta y uno por las unidades. Se supone luz que llega perpendicular al disco.`
   }

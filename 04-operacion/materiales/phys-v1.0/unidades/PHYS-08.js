@@ -92,7 +92,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `new shock absorbers`, q: `After the mechanic puts in new shock absorbers, the car goes down and up only once and stays still. A shock absorber is a piston that moves through thick oil. Explain what it does to the motion.` }
   },
   exit: {
-    q1: { q: `A mass moves back and forth on a spring. As it passes through the middle, it has…`, opts: [`zero speed`, `its biggest speed`, `its biggest force`, `its biggest displacement`], inline: true, because: true },
+    q1: { q: `A mass moves back and forth on a spring. As it passes through the middle, it has…`, opts: [`zero speed`, `its biggest displacement`, `its biggest force`, `its biggest speed`], inline: true, because: true },
     q2: { q: `The frequency is 4.0 Hz. The period is…`, opts: [`0.25 s`, `4.0 s`, `2.5 s`, `8.0 s`], inline: true }
   },
   guide: {
@@ -110,7 +110,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `Amplitude: 5.0 cm, half of the distance between the ends. Period: 1.0 s, there and back.`,
     p3: `a) A = 4 cm; T = 2 s; f = 0.5 Hz. b) Fastest at 0, 1, 2, 3 and 4 s, as it passes through zero. At rest at 0.5, 1.5, 2.5 and 3.5 s.`,
     transfer: `Claim: the shock absorber takes energy out of the motion. Evidence: with it, the car stops bouncing after one cycle. Reasoning: the oil pushes against the piston whenever it moves, like friction. It turns the energy of the bounce into heat, so the amplitude drops quickly.`,
-    x1: `<b>B</b>: the force is zero there, but the speed is the biggest.`,
+    x1: `<b>D</b>: the force is zero there, but the speed is the biggest.`,
     x2: `<b>A</b>: T = 1 ÷ 4.0.`
   }
 },

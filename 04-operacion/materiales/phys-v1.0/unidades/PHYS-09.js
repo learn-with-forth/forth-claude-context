@@ -95,7 +95,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `looking inside the Earth`, q: `Earthquakes make two kinds of waves: P waves, which are longitudinal, and S waves, which are transverse. S waves can't travel through liquids. On the far side of the Earth, detectors get P waves, but no S waves. What does that tell us?` }
   },
   exit: {
-    q1: { q: `A wave passes under a leaf that floats on a pond. The leaf moves mostly…`, opts: [`forward with the wave`, `up and down`, `backward`, `it doesn't move`], inline: true, because: true },
+    q1: { q: `A wave passes under a leaf that floats on a pond. The leaf moves mostly…`, opts: [`up and down`, `forward with the wave`, `backward`, `it doesn't move`], inline: true, because: true },
     q2: { q: `The distance from one crest to the next one is the…`, opts: [`amplitude`, `period`, `frequency`, `wavelength`], inline: true }
   },
   guide: {
@@ -113,7 +113,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `No. The duck goes up and down, and a little back and forth, and ends up almost in the same place. The wave carries energy, not water. (Wind can push the duck.)`,
     p3: `Light: transverse; no. Voice: longitudinal; yes. Rope: transverse; yes. Slinky: longitudinal; yes.`,
     transfer: `Claim: part of the Earth's inside is liquid. Evidence: P waves get to the other side, but S waves don't. Reasoning: S waves can't cross a liquid, and P waves can. So on their way through the center, the waves must meet a liquid layer: the outer core.`,
-    x1: `<b>B</b>: the leaf moves around its place, and the wave goes on.`,
+    x1: `<b>A</b>: the leaf moves around its place, and the wave goes on.`,
     x2: `<b>D</b>: it's the length of one full wave.`
   }
 },

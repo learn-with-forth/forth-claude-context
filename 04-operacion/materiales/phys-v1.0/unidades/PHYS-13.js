@@ -154,7 +154,7 @@ window.ART = Object.assign(window.ART || {}, {
   },
   exit: {
     q1: { q: `You cut the distance between two charges in half. The force becomes…`, opts: [`half as big`, `twice as big`, `4 times as big`, `one fourth as big`], inline: true, because: true },
-    q2: { q: `Unlike gravity, the electric force can…`, opts: [`act at a distance`, `repel`, `get weaker with distance`, `be measured in newtons`], inline: true }
+    q2: { q: `Unlike gravity, the electric force can…`, opts: [`repel`, `act at a distance`, `get weaker with distance`, `be measured in newtons`], inline: true }
   },
   guide: {
     objetivo: `El alumno usa la ley de Coulomb, razona con el inverso del cuadrado y compara la fuerza eléctrica con la gravitatoria.`,
@@ -172,7 +172,7 @@ window.ART = Object.assign(window.ART || {}, {
     p3: `a) Yes: from 10 to 20 cm, r is 2 times as big, and F goes from 36 to 9.0, 4 times smaller. From 10 to 30 cm: 9 times smaller. b) 36 ÷ 36 = 1.0 mN.`,
     transfer: `Compare: 8.2 × 10⁻⁸ ÷ 3.6 × 10⁻⁴⁷ = 2.3 × 10³⁹ times. The atom: the electric force. The planets: planets and stars are almost neutral, so their electric forces cancel. Gravity only attracts, so it never cancels, and with huge masses it adds up.`,
     x1: `<b>C</b>: 1 ÷ (½)² = 4.`,
-    x2: `<b>B</b>: there are two kinds of charge, but only one kind of mass.`,
+    x2: `<b>A</b>: there are two kinds of charge, but only one kind of mass.`,
     note: `En este transfer se califica un punto por columna correcta y uno por usar bien las potencias de diez.`
   }
 },
@@ -210,7 +210,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `no signal in the elevator`, q: `You're on a call and get into an elevator with metal walls. The doors close, and the call drops. The antenna isn't any farther away than it was before. Explain.` }
   },
   exit: {
-    q1: { q: `The field lines around a positive charge point…`, opts: [`toward the charge`, `away from the charge`, `in circles around it`, `always up`], inline: true, because: true },
+    q1: { q: `The field lines around a positive charge point…`, opts: [`toward the charge`, `always up`, `in circles around it`, `away from the charge`], inline: true, because: true },
     q2: { q: `A 2.0 C charge is in a field of 10. N/C. The force on it is…`, opts: [`5.0 N`, `12 N`, `0.20 N`, `20. N`], inline: true }
   },
   guide: {
@@ -228,7 +228,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `The proton moves to the right, and the electron, to the left. The electron accelerates much more: same force, but about 1,800 times less mass.`,
     p3: `Out of a charge: it's positive. Closer together: the field gets stronger. Parallel and evenly spaced: a uniform field. No lines: E = 0; the metal shields the inside.`,
     transfer: `Claim: the metal walls block the signal. Evidence: the call drops when the doors close, at the same distance from the antenna. Reasoning: a phone signal is a wave of electric and magnetic fields. The electrons in the metal move and cancel the field inside, so almost no signal gets in.`,
-    x1: `<b>B</b>: that's how a positive test charge would move.`,
+    x1: `<b>D</b>: that's how a positive test charge would move.`,
     x2: `<b>D</b>: F = qE = 2.0 × 10.`
   }
 },

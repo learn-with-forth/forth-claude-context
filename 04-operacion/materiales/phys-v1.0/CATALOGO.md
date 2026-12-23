@@ -154,34 +154,34 @@
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-14.01-K1` | Electric current | Regular | 0.5 | Planeado | — |
-| `PHYS-14.02-K1` | Voltage, resistance and Ohm’s law | Regular | 1 | Planeado | — |
-| `PHYS-14.03-K1` | Resistivity | Regular | 0.5 | Planeado | — |
-| `PHYS-14.04-K1` | Electric power and energy cost | Regular | 1 | Planeado | — |
-| `PHYS-14.05-K1` | Series circuits | Regular | 1 | Planeado | — |
-| `PHYS-14.06-K1` | Parallel circuits | Regular | 1 | Planeado | — |
-| `PHYS-14.07-K1` | Combination circuits and Kirchhoff’s rules | Honors | 1.5 | Planeado | — |
-| `PHYS-14.08-K1` | Household electricity and safety | Regular | 0.5 | Planeado | — |
+| `PHYS-14.01-K1` | Electric current | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-14.02-K1` | Voltage, resistance and Ohm’s law | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-14.03-K1` | Resistivity | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-14.04-K1` | Electric power and energy cost | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-14.05-K1` | Series circuits | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-14.06-K1` | Parallel circuits | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-14.07-K1` | Combination circuits and Kirchhoff’s rules | Honors | 1.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-14.08-K1` | Household electricity and safety | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-15 · Magnetism and Electromagnetism
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-15.01-K1` | Magnets and magnetic fields | Regular | 0.5 | Planeado | — |
-| `PHYS-15.02-K1` | Magnetic fields from currents | Regular | 1 | Planeado | — |
-| `PHYS-15.03-K1` | Magnetic force on charges and wires | Regular | 1 | Planeado | — |
-| `PHYS-15.04-K1` | Electromagnetic induction | Regular | 1 | Planeado | — |
-| `PHYS-15.05-K1` | Motors, generators and transformers | Regular | 1 | Planeado | — |
+| `PHYS-15.01-K1` | Magnets and magnetic fields | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-15.02-K1` | Magnetic fields from currents | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-15.03-K1` | Magnetic force on charges and wires | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-15.04-K1` | Electromagnetic induction | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-15.05-K1` | Motors, generators and transformers | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ## PHYS-16 · Modern Physics (opcional)
 
 | Código | Tema | Nivel | Ses. | Estado | Piezas |
 |---|---|---|---:|---|---|
-| `PHYS-16.01-K1` | Photons and the photoelectric effect | Regular | 1 | Planeado | — |
-| `PHYS-16.02-K1` | Atomic spectra | Regular | 0.5 | Planeado | — |
-| `PHYS-16.03-K1` | Nuclear physics | Regular | 1 | Planeado | — |
-| `PHYS-16.04-K1` | Special relativity (conceptual) | Regular | 0.5 | Planeado | — |
+| `PHYS-16.01-K1` | Photons and the photoelectric effect | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-16.02-K1` | Atomic spectra | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-16.03-K1` | Nuclear physics | Regular | 1 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
+| `PHYS-16.04-K1` | Special relativity (conceptual) | Regular | 0.5 | **Borrador v1.0** | `SL` · `HC` · `CN` · `PR` · `XT` · `TG` · `AK` |
 
 ---
 
-**Avance:** 77 de 94 temas con kit.
+**Avance:** 94 de 94 temas con kit.

@@ -211,7 +211,7 @@ window.ART = Object.assign(window.ART || {}, {
   },
   exit: {
     q1: { q: `A person on a skateboard throws a heavy ball. Both were at rest. Right after, the total momentum is…`, opts: [`forward`, `backward`, `zero`, `bigger than before`], inline: true, because: true },
-    q2: { q: `The person moves back more slowly than the ball goes forward because the person has…`, opts: [`less force on them`, `more mass`, `more friction`, `less momentum`], inline: true }
+    q2: { q: `The person moves back more slowly than the ball goes forward because the person has…`, opts: [`more mass`, `less force on them`, `more friction`, `less momentum`], inline: true }
   },
   guide: {
     objetivo: `El alumno aplica la conservación de la cantidad de movimiento a retrocesos y explosiones en una dimensión.`,
@@ -229,7 +229,7 @@ window.ART = Object.assign(window.ART || {}, {
     p3: `a) +0.01, −0.02 and +0.015 kg·m/s: almost zero every time, so yes, within the error of the lab. b) v₂ = −1.0 ÷ 4.0 = −0.25 m/s.`,
     transfer: `The gas: 2.0 × 2,500 = 5,000 kg·m/s each second. The rocket: 5,000 N, because F = Δp ÷ Δt. The start: 5,000 ÷ 1,000 = 5.0 m/s². As it uses up its fuel, its mass drops, and its acceleration grows.`,
     x1: `<b>C</b>: it was zero before, and nothing from outside changed it.`,
-    x2: `<b>B</b>: same size of momentum, more mass, less speed.`,
+    x2: `<b>A</b>: same size of momentum, more mass, less speed.`,
     note: `El temario marca este hook como del banco, pero no está en la tabla 2.8.3. En este transfer se califica un punto por columna correcta y uno por las unidades.`
   }
 },

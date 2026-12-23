@@ -103,7 +103,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `the weather app`, q: `A weather app uses a computer model of the air. It's usually right about tomorrow and often wrong about ten days from now. Is it a bad model? Explain.` }
   },
   exit: {
-    q1: { q: `What makes a physics model useful?`, opts: [`It includes every detail`, `It predicts well within its limits`, `It's never wrong`, `It's hard to understand`], because: true },
+    q1: { q: `What makes a physics model useful?`, opts: [`It predicts well within its limits`, `It includes every detail`, `It's never wrong`, `It's hard to understand`], because: true },
     q2: { q: `You test how the height of a ramp affects the speed of a toy car. What is the independent variable?`, opts: [`The height of the ramp`, `The speed of the car`, `The mass of the car`, `The kind of floor`] }
   },
   guide: {
@@ -122,7 +122,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `Two things changed: the mass of the car and the slope of the ramp. You can't tell which one made it faster. Use the same ramp for both cars.`,
     p3: `a) Independent: string length. Dependent: time for 10 swings. b) The weight and how far you pull it back. The time will be longer; about 25 s if the pattern continues (4 times the length, twice the time).`,
     transfer: `Claim: it's a useful model with limits. Evidence: it predicts tomorrow well, but not ten days from now. Reasoning: a model starts from measurements that aren't perfect. Small differences grow with time, so the prediction is good only for a few days.`,
-    x1: `<b>B</b>: a model leaves details out on purpose.`,
+    x1: `<b>A</b>: a model leaves details out on purpose.`,
     x2: `<b>A</b>: it's the one you change. The speed is what you measure.`,
     note: `Los datos de Practice 3 son de ejemplo; coinciden con un péndulo simple, que se estudia en PHYS-08.03.`
   }

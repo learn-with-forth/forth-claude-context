@@ -158,7 +158,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `your own headphones`, q: `You listen at 94 dB for 3 hours a day. A friend turns hers down to 85 dB.`, cols: [[`Your time`, `Is 3 hours safe at 94 dB?`], [`9 dB less`, `How many times less energy?`], [`Advice`, `Two ways to protect your ears`]] }
   },
   exit: {
-    q1: { q: `A note with a higher pitch has…`, opts: [`a bigger amplitude`, `a higher frequency`, `a higher speed`, `more decibels`], inline: true, because: true },
+    q1: { q: `A note with a higher pitch has…`, opts: [`a bigger amplitude`, `more decibels`, `a higher speed`, `a higher frequency`], inline: true, because: true },
     q2: { q: `Compared with 20 dB, a sound of 40 dB has an intensity…`, opts: [`2 times as big`, `20 times as big`, `40 times as big`, `100 times as big`], inline: true }
   },
   guide: {
@@ -176,7 +176,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `I ÷ I₀ = 10⁻⁵ ÷ 10⁻¹² = 10⁷; β = 10 × 7 = 70 dB.`,
     p3: `a) It's cut in half. The energy per second doubles, so in half the time you get the same total. b) 97 dB: 30 min; 100 dB: 15 min.`,
     transfer: `Your time: no; at 94 dB the limit is 1 hour. 9 dB less: 3 steps of 3 dB, so 2 × 2 × 2 = 8 times less energy. Advice: turn it down, take breaks, or use headphones that block outside noise, so you don't need a high volume.`,
-    x1: `<b>B</b>: the frequency sets the pitch.`,
+    x1: `<b>D</b>: the frequency sets the pitch.`,
     x2: `<b>D</b>: two steps of 10 dB, 10 × 10.`,
     note: `Los tiempos son los del NIOSH (85 dBA por 8 horas y mitad de tiempo cada 3 dB). En este transfer se califica un punto por columna correcta y uno por el factor de 8.`
   }
@@ -329,7 +329,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `the engine and the baby`, q: `On the plane, noise-cancelling headphones remove the steady hum of the engines very well. But you still hear a baby crying three rows behind you. Why do they work better with one than with the other?` }
   },
   exit: {
-    q1: { q: `To cancel a sound, you need another one with the same frequency and amplitude, and…`, opts: [`in step with it`, `opposite to it`, `with a higher pitch`, `much louder`], inline: true, because: true },
+    q1: { q: `To cancel a sound, you need another one with the same frequency and amplitude, and…`, opts: [`opposite to it`, `in step with it`, `with a higher pitch`, `much louder`], inline: true, because: true },
     q2: { q: `You play 500 Hz and 503 Hz together. You hear…`, opts: [`1,003 beats per second`, `503 beats per second`, `no beats`, `3 beats per second`], inline: true }
   },
   guide: {
@@ -348,7 +348,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `10 ÷ 5.0 = 2 beats per second: 328 Hz or 332 Hz.`,
     p3: `a) Below: as f went up, the beats got slower. It was 434 Hz. b) The string and the fork have the same frequency: it's in tune.`,
     transfer: `Claim: steady, low sounds are easier to cancel. Evidence: the hum disappears, but the crying doesn't. Reasoning: the headphones need to make the exact opposite wave in time. The hum repeats all the time, and its waves are long. A cry changes fast and has short waves, so a tiny delay ruins the match.`,
-    x1: `<b>B</b>: crest with trough.`,
+    x1: `<b>A</b>: crest with trough.`,
     x2: `<b>D</b>: 503 − 500 = 3.`,
     note: `El temario marca este hook como del banco, pero no está en la tabla 2.8.3.`
   }

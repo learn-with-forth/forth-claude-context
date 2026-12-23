@@ -164,7 +164,7 @@ window.ART = Object.assign(window.ART || {}, {
   },
   exit: {
     q1: { q: `The Sun's heat gets to the Earth by…`, opts: [`conduction`, `convection`, `radiation`, `the solar wind`], inline: true, because: true },
-    q2: { q: `A metal bench feels colder than a wooden one at the same temperature because the metal…`, opts: [`is colder inside`, `takes heat from you faster`, `gives off cold`, `has no thermal energy`] }
+    q2: { q: `A metal bench feels colder than a wooden one at the same temperature because the metal…`, opts: [`takes heat from you faster`, `is colder inside`, `gives off cold`, `has no thermal energy`] }
   },
   guide: {
     objetivo: `El alumno explica conducción, convección y radiación con ejemplos, y distingue conductores de aislantes.`,
@@ -182,7 +182,7 @@ window.ART = Object.assign(window.ART || {}, {
     p3: `a) 3,000 ÷ 8,000 = 38%. b) The roof loses the most: put in thick insulation, such as foam or fiberglass, to slow down conduction. Other answers count if they use the data.`,
     transfer: `The vacuum: conduction and convection, because there's no matter to touch or to move. The shiny walls: radiation; they reflect it back in. The plastic lid: conduction, because plastic is an insulator, and convection, because hot air can't rise out.`,
     x1: `<b>C</b>: there's almost no matter in between.`,
-    x2: `<b>B</b>: metal is a good conductor.`,
+    x2: `<b>A</b>: metal is a good conductor.`,
     note: `El temario sugería «Why does metal feel colder than wood?», que ya se usa en CHEM-14.01; aquí quedó en las notas y en el exit ticket. En este transfer se califica un punto por columna correcta y uno por el vocabulario.`
   }
 },
@@ -392,7 +392,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `the air conditioner`, q: `For every 1,000 J of electricity it uses, an air conditioner takes 3,000 J of heat out of your room.`, cols: [[`Outside`, `How much heat does it throw out?`], [`Indoors?`, `What if the whole machine were inside the room?`], [`The fridge`, `Use this to explain the hook`]] }
   },
   exit: {
-    q1: { q: `An inventor says: "My engine turns 100% of its heat into work." This breaks…`, opts: [`Newton's first law`, `the second law of thermodynamics`, `the conservation of mass`, `no law at all`], because: true },
+    q1: { q: `An inventor says: "My engine turns 100% of its heat into work." This breaks…`, opts: [`Newton's first law`, `no law at all`, `the conservation of mass`, `the second law of thermodynamics`], because: true },
     q2: { q: `A gas gets 500 J of heat and does 200 J of work. Its internal energy changes by…`, opts: [`+700 J`, `−300 J`, `+200 J`, `+300 J`], inline: true }
   },
   guide: {
@@ -410,7 +410,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `600. K and 300. K: 1 − 300. ÷ 600. = 0.500, 50%. A real engine gets less.`,
     p3: `Steam train: 92 J, 8%. Car: 75 J, 25%. Power plant: 60 J, 40%.`,
     transfer: `Outside: 3,000 + 1,000 = 4,000 J. Indoors: it would take out 3,000 J and give back 4,000 J, so the room would get warmer. The fridge: with its door open, it's exactly that: the hot side and the cold side are in the same room.`,
-    x1: `<b>B</b>: part of the heat has to go to the cold side.`,
+    x1: `<b>D</b>: part of the heat has to go to the cold side.`,
     x2: `<b>D</b>: 500 − 200 = +300 J.`,
     note: `En este transfer se califica un punto por columna correcta y uno por las unidades. Si el curso usa ΔU = Q + W, en Practice 1 W = −300 J y el resultado es el mismo.`
   }

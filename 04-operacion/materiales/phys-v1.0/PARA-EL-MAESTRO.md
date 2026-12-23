@@ -75,10 +75,29 @@ En todo el curso, *g* = 9.8 m/s².
 | 13.03 | Dentro de un auto con techo de metal, el rayo rodea a los pasajeros | Explicación usual (jaula de Faraday). La clave aclara que las llantas no protegen |
 | 13.04 | Chispa de la perilla: campo de 3 × 10⁶ V/m, 2 mm, 6,000 V y unos 10⁻⁷ C | Órdenes de magnitud |
 | 13.05 | Desfibrilador: 150 J, 0.010 s y 1.0 × 10⁻⁴ F; flash de cámara: 100 μF y 300 V | Valores típicos redondeados |
+| 14.01 | Los electrones derivan a cerca de 10⁻⁴ m/s | Orden de magnitud: con 20 A en cable calibre 12 salen unos 4 × 10⁻⁴ m/s |
+| 14.02 | Piel seca 100,000 Ω, mojada 1,000 Ω; más de 0.010 A es peligroso | Valores usuales para explicar el riesgo, sin cotejar. No es una guía de seguridad |
+| 14.03 | Resistividades en Ω·m: cobre 1.68 × 10⁻⁸, aluminio 2.65 × 10⁻⁸, nicromo 1.10 × 10⁻⁶ | Valores usuales; cambian un poco entre tablas |
+| 14.04 | Cargar un teléfono cuesta cerca de 1 dólar al año (0.015 kWh por carga, a $0.18 por kWh) | Precio cotejado (EIA, 2026); la energía por carga es un valor típico |
+| 14.07 | Cables de la casa con 0.50 Ω y arranque del aire acondicionado con 30 A | Valores de ejemplo |
+| 14.08 | El GFCI corta la corriente con una diferencia de unos 5 mA | Cotejado: abre entre 4 y 6 mA. «Unas centésimas de segundo» viene de una ficha técnica (0.025 s), no de la norma |
+| 15.01 | Una moneda de un centavo no se pega al imán | Vale para las de EE. UU., salvo las de acero de 1943 |
+| 15.02 | Campo de la Tierra, unos 5 × 10⁻⁵ T; Oersted vio moverse la brújula en 1820 | Valores y fecha usuales, sin cotejar |
+| 15.03 | En Texas casi nunca se ven auroras | Cotejado: hubo una excepción en mayo de 2024 |
+| 15.04 | El cargador inalámbrico invierte su corriente miles de veces por segundo | Valor usual (más de 100,000), sin cotejar |
+| 15.05 | El auto eléctrico recupera 60 % de su energía al frenar; gasta 0.15 kWh por km | Valores de ejemplo. Las fuentes dan «hasta 70 %» en una frenada, pero cerca de 20 % del consumo en uso mixto |
+| 16.01 | Con el mismo sol, un panel frío da cerca de 10 % más | Cotejado: pierde de 0.3 a 0.5 % por cada °C. En un día completo puede ganar el verano, porque hay más horas de luz |
+| 16.01 | Función de trabajo: sodio 2.28 eV, zinc 4.3 eV; silicio 1.1 eV | Valores usuales; cambian un poco entre tablas |
+| 16.02 | Líneas en nm: hidrógeno 434, 486, 656; helio 447, 502, 588, 668; sodio 589 | Valores usuales, sin cotejar |
+| 16.03 | La desintegración radiactiva da cerca de la mitad del calor de la Tierra | Cotejado (KamLAND, 2011), con mucha incertidumbre: unos 20 ± 9 de 44 TW |
+| 16.03 | 1 g de masa convertida equivale a la electricidad de más de 2,000 casas en un año | Calculado con unos 10,500 kWh por casa al año |
+| 16.04 | Relojes del GPS: −7 μs por velocidad, +45 μs por gravedad, +38 μs en total; unos 11 km de error por día | Cotejado (*Physics Today*). Los 11 km son una estimación usual, no un valor medido |
 
 ## Cambios respecto al temario
 
-- **`PHYS-12.02`:** el temario sugería el metal que se siente más frío que la madera, que ya se usa en química (`CHEM-14.01`). El hook es ahora el termo; el metal quedó en las notas y en el exit ticket.
+- **`PHYS-14.04`:** la computadora que necesita enfriarse pasó al transfer; el hook es cuánto cuesta cargar un teléfono un año.
+- **`PHYS-15.05`:** el temario preguntaba cómo *guarda* energía un auto eléctrico; ahora pregunta cómo la *recupera* al frenar, que lleva a motores y generadores.
+- **`PHYS-16.02`:** los fuegos artificiales ya se usan en química (`CHEM-04.02`); el hook es cómo sabemos de qué están hechas las estrellas.- **`PHYS-12.02`:** el temario sugería el metal que se siente más frío que la madera, que ya se usa en química (`CHEM-14.01`). El hook es ahora el termo; el metal quedó en las notas y en el exit ticket.
 - **`PHYS-13.01`:** el globo que levanta el pelo se parece mucho al hook de `CHEM-05.04` (el gorro), así que se usó el otro que sugiere el temario, la perilla en invierno.
 - **`PHYS-11.01`:** el protector solar se parece al hook de `CHEM-04.01`; se cambió por el Wi-Fi que atraviesa la pared.
 - **`PHYS-05.02`:** el temario sugería las bolsas de aire, que ya se usan en química (`CHEM-12.05`). El hook es la funda del teléfono, y las bolsas de aire quedaron como transfer.

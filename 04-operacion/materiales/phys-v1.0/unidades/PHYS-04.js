@@ -98,7 +98,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `the spin cycle`, q: `The drum of a washing machine has a radius of 0.25 m and many small holes. In the spin cycle, it turns 20. times per second.`, cols: [[`Speed`, `Of the clothes on the edge`], [`Acceleration`, `How many times g?`], [`The water`, `Why does it leave through the holes?`]] }
   },
   exit: {
-    q1: { q: `A car goes around a circular track at a constant 20 m/s. Its acceleration is…`, opts: [`zero`, `toward the center`, `forward`, `away from the center`], inline: true, because: true },
+    q1: { q: `A car goes around a circular track at a constant 20 m/s. Its acceleration is…`, opts: [`zero`, `away from the center`, `forward`, `toward the center`], inline: true, because: true },
     q2: { q: `Same circle, twice the speed. The centripetal acceleration is…`, opts: [`the same`, `twice as big`, `half as big`, `4 times as big`], inline: true }
   },
   guide: {
@@ -116,7 +116,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `T = 1 ÷ 5.0 = 0.20 s; v = 2π × 0.30 ÷ 0.20 = 9.4 m/s.`,
     p3: `Inside: 0.94 m/s, 0.30 m/s². Middle: 1.6 m/s, 0.49 m/s². Outside: 2.2 m/s, 0.69 m/s². With the same period, both grow with r.`,
     transfer: `Speed: T = 0.050 s; v = 2π × 0.25 ÷ 0.050 = 31 m/s. Acceleration: 31.4² ÷ 0.25 = 3,900 m/s², about 400 times g. The water: the drum pushes the clothes toward the center, but nothing pushes the water at the holes, so it keeps going straight and gets out.`,
-    x1: `<b>B</b>: the direction of the velocity changes all the time.`,
+    x1: `<b>D</b>: the direction of the velocity changes all the time.`,
     x2: `<b>D</b>: a<sub>c</sub> depends on v².`,
     note: `En este transfer se califica un punto por columna correcta y uno por las unidades.`
   }
@@ -155,7 +155,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `the speed limit on a curve`, q: `A flat curve has a radius of 60. m. The fastest safe speed is v = √(μ<sub>s</sub>gr). On a dry road, μ<sub>s</sub> = 1.0. On ice, μ<sub>s</sub> = 0.10.`, cols: [[`Dry road`, `Speed in m/s`], [`Ice`, `Speed in m/s`], [`A truck`, `Does its mass change the limit?`]] }
   },
   exit: {
-    q1: { q: `A ball on a string moves in a circle, and the string breaks. The ball…`, opts: [`flies straight away from the center`, `goes in a straight line, tangent to the circle`, `keeps moving in a circle`, `falls toward the center`], because: true },
+    q1: { q: `A ball on a string moves in a circle, and the string breaks. The ball…`, opts: [`goes in a straight line, tangent to the circle`, `flies straight away from the center`, `keeps moving in a circle`, `falls toward the center`], because: true },
     q2: { q: `In a free-body diagram, the centripetal force is…`, opts: [`one more arrow, inward`, `always the weight`, `the sum of the forces toward the center`, `an arrow that points outward`] }
   },
   guide: {
@@ -173,7 +173,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `Static friction between the tires and the road: 1,200 × 15² ÷ 50. = 5,400 N.`,
     p3: `Moon: gravity; it would go off in a straight line. Car: friction; it would slide straight ahead. Clothes: the normal force of the drum; they'd go straight, along the tangent.`,
     transfer: `Dry road: √(1.0 × 9.8 × 60.) = 24 m/s (54 mph). Ice: √(0.10 × 9.8 × 60.) = 7.7 m/s (17 mph). A truck: no, the mass cancels, because a heavier truck also has more friction. (In real life, a tall truck can tip over sooner.)`,
-    x1: `<b>B</b>: with no force, it keeps the velocity it had.`,
+    x1: `<b>A</b>: with no force, it keeps the velocity it had.`,
     x2: `<b>C</b>: it's a net force, not a new one.`,
     note: `El temario marca este hook como del banco, pero no está en la tabla 2.8.3. En este transfer se califica un punto por columna correcta y uno por las unidades.`
   }
@@ -269,7 +269,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `floating in a plane`, q: `To train astronauts, a plane flies up and then follows the same curve as a thrown ball. For about 20 seconds, everybody inside floats. They never leave the Earth's atmosphere. Why do they float?` }
   },
   exit: {
-    q1: { q: `An astronaut in orbit seems weightless because…`, opts: [`there's no gravity in space`, `the astronaut and the ship fall together`, `the ship is too far from the Earth`, `the space suit blocks gravity`], because: true },
+    q1: { q: `An astronaut in orbit seems weightless because…`, opts: [`there's no gravity in space`, `the space suit blocks gravity`, `the ship is too far from the Earth`, `the astronaut and the ship fall together`], because: true },
     q2: { q: `A planet has the Earth's radius and twice its mass. On its surface, g is…`, opts: [`4.9 m/s²`, `9.8 m/s²`, `20. m/s²`, `39 m/s²`], inline: true }
   },
   guide: {
@@ -288,7 +288,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `Mass: 70. kg, the same. Weight: 70. × 1.6 = 110 N (112). On Earth, it was 690 N.`,
     p3: `Earth: 50.0 kg, 490 N, 1. Mars: 50.0 kg, 185 N (190), 0.38. Jupiter: 50.0 kg, 1,240 N, 2.5. The mass is always the same.`,
     transfer: `Claim: they float because they're in free fall with the plane. Evidence: the plane follows the same path as a thrown ball, and gravity up there is almost 9.8 m/s². Reasoning: if the plane and the people fall with the same acceleration, the floor doesn't push on them. With no normal force, they feel weightless.`,
-    x1: `<b>B</b>: gravity is there, and it makes them fall together.`,
+    x1: `<b>D</b>: gravity is there, and it makes them fall together.`,
     x2: `<b>C</b>: g depends directly on M: 2 × 9.8 = 20. m/s² (19.6).`,
     note: `Júpiter no tiene superficie sólida; su g se da en la parte alta de las nubes.`
   }

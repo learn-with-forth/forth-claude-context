@@ -331,7 +331,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `hot brakes`, q: `A 1,500 kg car goes 20. m/s and stops. All its kinetic energy ends up in its four steel brake discs, 10. kg each. It takes 450 J to warm 1 kg of steel by 1 °C.`, cols: [[`Energy`, `KE of the car, in J`], [`Warm-up`, `How many °C do the discs heat up?`], [`Down a mountain`, `What happens if you brake all the way?`]] }
   },
   exit: {
-    q1: { q: `A box slides on the floor and stops. Its kinetic energy…`, opts: [`was destroyed`, `became thermal energy`, `became potential energy`, `went into its mass`], because: true },
+    q1: { q: `A box slides on the floor and stops. Its kinetic energy…`, opts: [`was destroyed`, `went into its mass`, `became potential energy`, `became thermal energy`], because: true },
     q2: { q: `A friction force of 10. N acts along a 5.0 m path. It takes away…`, opts: [`50. J`, `2.0 J`, `15 J`, `0.50 J`], inline: true }
   },
   guide: {
@@ -349,7 +349,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `KE = ½ × 40. × 6.0² = 720 J; d = 720 ÷ 48 = 15 m.`,
     p3: `a) 140 ÷ 200 = 0.70; the same in the others: it keeps 70%. b) 0.70 × 48 = 34 cm.`,
     transfer: `Energy: ½ × 1,500 × 20.² = 300,000 J. Warm-up: 300,000 ÷ (40. × 450) = 17 °C. Down a mountain: the discs keep getting hotter and can fail, so drivers use a low gear. Hybrid cars turn part of that energy back into electricity.`,
-    x1: `<b>B</b>: friction warmed up the box and the floor.`,
+    x1: `<b>D</b>: friction warmed up the box and the floor.`,
     x2: `<b>A</b>: 10. × 5.0 = 50. J.`,
     note: `En este transfer se califica un punto por columna correcta y uno por las unidades.`
   }
@@ -384,7 +384,7 @@ window.ART = Object.assign(window.ART || {}, {
     subtitle: `How fast? How well?`,
     p1: { q: `A motor lifts a 500. N load 12 m in 10. s.`, fill: `W = ___ × ___ = ___ J<br>P = ___ ÷ ___<br>P = ___ W` },
     p2: { q: `A car engine gets 150,000 J from its gasoline, and it's 25% efficient. How much of that moves the car? What happens to the rest?`, hint: `25% means 25 out of every 100.` },
-    p3: { q: `Four devices that change energy from one form to another (typical values):`, table: { head: [`Device`, `In (J)`, `Useful (J)`, hw(`Efficiency`, 130), hw(`Wasted (J)`, 130)], rows: [[`old light bulb`, `100`, `5`, ``, ``], [`LED bulb`, `100`, `40`, ``, ``], [`electric motor`, `200`, `180`, ``, ``], [`solar panel`, `500`, `100`, ``, ``]] }, parts: [] },
+    p3: { q: `Four devices that change energy from one form to another (typical values, in joules):`, table: { head: [`Device`, `In`, `Useful`, hw(`Efficiency`, 130), hw(`Wasted`, 130)], rows: [[`old bulb`, `100`, `5`, ``, ``], [`LED bulb`, `100`, `40`, ``, ``], [`motor`, `200`, `180`, ``, ``], [`solar panel`, `500`, `100`, ``, ``]] }, parts: [] },
     transfer: { title: `solar panels for a house`, q: `A house uses 30. kWh a day. One solar panel gets 1.7 kW of sunlight for about 5.0 hours a day and turns 20.% of it into electricity.`, cols: [[`One panel`, `kWh of electricity per day`], [`The house`, `How many panels?`], [`Not so simple`, `What else would you need to think about?`]] }
   },
   exit: {

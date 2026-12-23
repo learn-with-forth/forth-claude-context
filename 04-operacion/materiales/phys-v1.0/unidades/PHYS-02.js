@@ -147,7 +147,7 @@ window.ART = Object.assign(window.ART || {}, {
     transfer: { title: `why is the flight back longer?`, q: `Dallas and New York are about 2,200 km apart. A jet flies at 900. km/h through the air. High up, a wind of 100. km/h often blows from west to east.`, cols: [[`Dallas → New York`, `Speed over the ground and time`], [`New York → Dallas`, `Speed over the ground and time`], [`Explain it`, `Would no wind be fairer?`]] }
   },
   exit: {
-    q1: { q: `You point straight across a river and swim. There's a current. Seen from the shore, you move…`, opts: [`straight across`, `diagonally, partly downstream`, `backward`, `straight downstream`], because: true },
+    q1: { q: `You point straight across a river and swim. There's a current. Seen from the shore, you move…`, opts: [`straight across`, `straight downstream`, `backward`, `diagonally, partly downstream`], because: true },
     q2: { q: `Two trains move toward each other, each at 30 m/s. Seen from one, the other one moves at…`, opts: [`0 m/s`, `30 m/s`, `60 m/s`, `900 m/s`], inline: true }
   },
   guide: {
@@ -166,7 +166,7 @@ window.ART = Object.assign(window.ART || {}, {
     p2: `1.4 + 0.80 = 2.2 m/s; 66 ÷ 2.2 = 30. s.`,
     p3: `a) Tailwind 290. m/s; headwind 210. m/s; crosswind √(250.² + 40.²) = 253 m/s. b) 500,000 ÷ 290. = 1,720 s = 28.7 min; 500,000 ÷ 210. = 2,380 s = 39.7 min.`,
     transfer: `To New York: 1,000 km/h; 2.2 h. To Dallas: 800 km/h; 2.75 h. Explain it: the round trip takes 4.95 h with wind and 4.89 h without it. The wind takes away more time than it gives, because the plane spends longer flying against it.`,
-    x1: `<b>B</b>: your velocity across and the current add up.`,
+    x1: `<b>D</b>: your velocity across and the current add up.`,
     x2: `<b>C</b>: 30 − (−30) = 60 m/s.`,
     note: `En este transfer se califica un punto por columna correcta y uno por las unidades. La rapidez del viento es un valor de ejemplo.`
   }

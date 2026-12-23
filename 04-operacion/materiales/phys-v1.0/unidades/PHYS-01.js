@@ -123,7 +123,7 @@ window.ART = Object.assign(window.ART || {}, {
   },
   exit: {
     q1: { q: `You walk 8 m east and then 8 m west. Your displacement is…`, opts: [`16 m`, `8 m east`, `0 m`, `−16 m`], inline: true, because: true },
-    q2: { q: `Which one can never be negative?`, opts: [`displacement`, `distance`, `position`, `velocity`], inline: true }
+    q2: { q: `Which one can never be negative?`, opts: [`displacement`, `velocity`, `position`, `distance`], inline: true }
   },
   guide: {
     objetivo: `El alumno distingue distancia de desplazamiento en una dimensión y usa el signo para indicar la dirección.`,
@@ -142,7 +142,7 @@ window.ART = Object.assign(window.ART || {}, {
     p3: `a) Ana 80 m; Ben 30 m; Cam 80 m. b) Ana +20 m; Ben −30 m; Cam 0. Ben: he's at x = −20 m.`,
     transfer: `Claim: the friend is only half right. Evidence: the van is in the same place, but the odometer shows 120 more miles. Reasoning: displacement compares only the start and the end, so it's zero. Distance adds up every street, so it's 120 miles.`,
     x1: `<b>C</b>: you end where you started.`,
-    x2: `<b>B</b>: distance only adds up.`
+    x2: `<b>D</b>: distance only adds up.`
   }
 },
 
@@ -294,7 +294,7 @@ window.ART = Object.assign(window.ART || {}, {
   },
   exit: {
     q1: { q: `A v–t graph is a flat line at 5 m/s. The object is…`, opts: [`moving at a constant velocity`, `standing still`, `speeding up`, `going up a hill`], because: true },
-    q2: { q: `The area under a velocity–time graph gives the…`, opts: [`acceleration`, `displacement`, `average speed`, `time`], inline: true }
+    q2: { q: `The area under a velocity–time graph gives the…`, opts: [`displacement`, `acceleration`, `average speed`, `time`], inline: true }
   },
   guide: {
     objetivo: `El alumno interpreta y dibuja gráficas de posición, velocidad y aceleración contra tiempo, con pendiente y área, y pasa de una a otra.`,
@@ -313,7 +313,7 @@ window.ART = Object.assign(window.ART || {}, {
     p3: `a) 0 to 2 s: 8 ÷ 2 = +4 m/s². 2 to 5 s: 0. 5 to 9 s: −8 ÷ 4 = −2 m/s². b) 8 + 24 + 16 = 48 m.`,
     transfer: `The story: you walk 200 m in 2 min, stop for 1 min, go back home for your homework, and then go all the way to school. The fastest part: going back home, 200 m in 1 min (3.3 m/s). The whole trip: distance 200 + 200 + 800 = 1,200 m; displacement +800 m.`,
     x1: `<b>A</b>: the velocity is 5 m/s all the time.`,
-    x2: `<b>B</b>: (m/s) × s = m.`,
+    x2: `<b>A</b>: (m/s) × s = m.`,
     note: `En este transfer se califica un punto por columna correcta y uno por las unidades. La última parte va a 160 m/min (2.7 m/s), más lento que el regreso.`
   }
 },
