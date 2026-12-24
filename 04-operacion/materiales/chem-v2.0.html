@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materiales de química v2.0</title>
+<meta name="claude:search" content="Forth chemistry lesson materials for high school tutoring, version 2.0. Step-by-step animations with sliders, printable visual guides and full lesson kits, searchable by code, topic or student error in English or Spanish. Forest green, ivory, sage and terracotta design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="chem-v1.0/kit.css">
+<link rel="stylesheet" href="v2.0/v2.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="56 56 474 176">
+    <path fill="currentColor" d="M79 223V133H62V109H79V94C79 72 92 62 115 62C125 62 133 64 140 66L136 88C129 86 124 85 119 86C113 87 110 92 110 99V109H132V133H110V223H79Z"/>
+    <path fill="currentColor" fill-rule="evenodd" d="M185 106C220 106 243 131 243 166C243 201 220 226 185 226C150 226 126 201 126 166C126 131 150 106 185 106ZM185 131C168 131 157 145 157 166C157 187 168 201 185 201C202 201 212 187 212 166C212 145 202 131 185 131Z"/>
+    <path fill="currentColor" d="M248 109H277V124C285 112 293 106 306 106C313 106 319 108 324 111L314 139C308 136 303 134 297 134C284 134 279 146 279 167V223H248V109Z"/>
+    <path fill="currentColor" d="M320 109V86L351 68V109H371V133H351V184C351 194 354 199 362 199C365 199 368 198 371 197L374 221C365 224 358 226 349 226C329 226 320 215 320 194V133H311V109H320Z"/>
+    <path fill="currentColor" d="M375 65H406V121C416 111 427 106 441 106C465 106 479 121 479 149V223H448V156C448 139 441 131 429 131C415 131 406 142 406 160V223H375V65Z"/>
+    <path fill="#BB8055" d="M523 192H492V223H523V192Z"/>
+  </symbol>
+</svg>
+
+<header class="top band">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <svg class="logo" viewBox="0 0 474 176" role="img" aria-label="forth."><use href="#logo"/></svg>
+        <h1>Materiales de química</h1>
+        <p class="lead">Busca por código, tema, palabra clave o error del alumno, en inglés o en español. Cada tema con kit trae siete piezas listas para imprimir.</p>
+        <span class="draft">Borrador v2.0, primera tanda: unidades CHEM-00 y CHEM-01</span>
+        <p class="v2note">Estas unidades ya tienen dos piezas nuevas por tema: AN, una animación por pasos para compartir en pantalla, y VG, una guía visual de una hoja. Los textos de las otras siete piezas siguen iguales a los de la v1.0, que está en revisión.</p>
+      </div>
+      <div class="anat" role="img" aria-label="Cómo leer el código CHEM-02.03-K1-PR: curso, unidad, tema, kit y pieza">
+        <div><b>CHEM</b><small>curso</small></div><div><b>02</b><small>unidad</small></div><div><b>03</b><small>tema</small></div><div><b>K1</b><small>kit</small></div><div><b class="pz">PR</b><small>pieza</small></div>
+      </div>
+    </div>
+    <form id="buscar" role="search">
+      <label for="q">Buscar<input id="q" type="search" autocomplete="off" placeholder="densidad, isotopes, E04, CHEM-02.03-K1-PR"></label>
+      <div class="filters">
+        <label for="f-unidad">Unidad<select id="f-unidad"></select></label>
+        <label for="f-pieza">Pieza<select id="f-pieza"></select></label>
+        <label for="f-error">Error que trabaja<select id="f-error"></select></label>
+        <label for="f-estado">Estado<select id="f-estado"></select></label>
+        <button type="button" id="limpiar">Limpiar</button>
+      </div>
+    </form>
+  </div>
+</header>
+
+<main class="band" id="kit"></main>
+
+<footer class="band foot">
+  <div class="wrap">
+    <p><b>Piezas.</b> AN animación, VG guía visual, SL diapositiva del hook, HC Hook card, CN Concept notes, PR Practice, XT exit ticket, TG guía del maestro, AK clave de respuestas. Hojas compartidas: <a href="#CHEM-EL" style="color:inherit">CHEM-EL</a> (Error Log del curso) y CHEM-UU-HB (fichas de hooks de cada unidad).</p>
+    <p>Al imprimir desde el navegador salen solo las hojas del tema abierto, en tamaño carta. Los datos de experimentos en Practice son ilustrativos.</p>
+  </div>
+</footer>
+
+<script src="chem-v1.0/catalogo.js"></script>
+<script src="chem-v1.0/unidades/CHEM-00.js"></script>
+<script src="chem-v1.0/unidades/CHEM-01.js"></script>
+<script src="chem-v1.0/unidades/CHEM-02.js"></script>
+<script src="chem-v1.0/unidades/CHEM-03.js"></script>
+<script src="chem-v1.0/unidades/CHEM-04.js"></script>
+<script src="chem-v1.0/unidades/CHEM-05.js"></script>
+<script src="chem-v1.0/unidades/CHEM-06.js"></script>
+<script src="chem-v1.0/unidades/CHEM-07.js"></script>
+<script src="chem-v1.0/unidades/CHEM-08.js"></script>
+<script src="chem-v1.0/unidades/CHEM-09.js"></script>
+<script src="chem-v1.0/unidades/CHEM-10.js"></script>
+<script src="chem-v1.0/unidades/CHEM-11.js"></script>
+<script src="chem-v1.0/unidades/CHEM-12.js"></script>
+<script src="chem-v1.0/unidades/CHEM-13.js"></script>
+<script src="chem-v1.0/unidades/CHEM-14.js"></script>
+<script src="chem-v1.0/unidades/CHEM-15.js"></script>
+<script src="chem-v1.0/unidades/CHEM-16.js"></script>
+<script src="chem-v1.0/unidades/CHEM-17.js"></script>
+<script src="chem-v1.0/unidades/CHEM-18.js"></script>
+<script src="phys-v1.0/dibujo.js"></script>
+<script src="v2.0/motor.js"></script>
+<script src="v2.0/CHEM-00.js"></script>
+<script src="v2.0/CHEM-01.js"></script>
+<script src="chem-v1.0/kit.js"></script>
+<script>V2.start();</script>
+</body>
+</html>

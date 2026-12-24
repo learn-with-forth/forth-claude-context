@@ -1,6 +1,6 @@
 # Forth — Punto 5. Diseño de materiales educativos
 
-**Planeación académica y pedagógica | Versión 0.8 | 23 de diciembre de 2026 | Documento interno de trabajo**
+**Planeación académica y pedagógica | Versión 0.9 | 24 de diciembre de 2026 | Documento interno de trabajo**
 
 Desarrolla el punto 5 del [documento maestro](../../00-contexto/documento-maestro-2026-12-07.md) («Diseño de materiales educativos — pendiente de desarrollo»). Se apoya en el pilar 6 (Science Hooks y secuencia Engage → Assess, puntos 2.8.3–2.8.6), el pilar 7 (SCIENCE Method y Student Error Log, puntos 2.9.4 y 2.9.8), el [punto 3](03-enfoque-pedagogico.md) (plantilla de sesión 3.4.1, pistas graduadas 3.4.2, UDL 3.9, retroalimentación 3.8) y el manual de marca V1.0.
 
@@ -389,6 +389,21 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 
 ---
 
+## 5.12. Materiales v2.0: animaciones y guías visuales
+
+El experto que revisa la v1.0 observó que había pocos ejemplos gráficos y propuso agregar animaciones cortas. La v2.0 suma dos piezas por tema y deja iguales los textos de las otras siete, que siguen en revisión.
+
+- **`AN`, animación por pasos:** se comparte en pantalla durante la explicación. Se detiene al final de cada paso con una pregunta para el alumno; 11 de las 21 tienen un control para cambiar un dato.
+- **`VG`, guía visual:** una hoja con tres momentos de la animación, una confusión común en imágenes, un ejercicio sobre un dibujo y un espacio para dibujar.
+
+**Primera tanda (24 dic 2026):** `CHEM-00`, `CHEM-01`, `PHYS-00` y `PHYS-01`, 21 temas. El resto de las unidades espera el visto bueno de esta tanda. La v3.0 reunirá la revisión completa del contenido y los cambios sugeridos a la v2.0.
+
+Qué revisar, datos por confirmar y cómo producir más: [v2.0/LEEME.md](../materiales/v2.0/LEEME.md). (La sección 5.11 queda reservada para los materiales v1.0 de física.)
+
+**Cómo se comprobó:** se midieron 1,807 cuadros de las animaciones y ningún texto queda cortado ni encimado; las 21 guías caben en su hoja y las páginas no se desbordan en celular. Se vio la impresión a PDF de dos guías (`CHEM-01.04` y `PHYS-01.04`). Falta la revisión científica.
+
+---
+
 ## Registro de versiones
 
 - **v0.1 (17 dic 2026):** versión preliminar. Principios de diseño, sistema visual (roles de color, tipografía, componentes), catálogo y prototipo HTML del kit CHEM-GS-01 (diapositiva, Hook card, Concept notes, Practice, exit ticket, Error Log, guía del maestro) y ficha del banco de Science Hooks con cuatro ejemplos. Estado del resto del alcance y decisiones abiertas.
@@ -400,3 +415,4 @@ Los valores de la tanda 3 son los de uso común en libros de texto. Se cotejaron
 - **v0.6 (22 dic 2026):** quinta tanda de química en la sección 5.10: 17 kits más (`CHEM-11` a `CHEM-13`), 76 de 100 temas. El kit de la soda pasa al formato v1.0 como `CHEM-11.03-K1`, con otra Practice 3; el conteo de 5.7 ya no lo suma aparte.
 - **v0.7 (23 dic 2026):** sexta tanda de química en la sección 5.10: 11 kits más (`CHEM-14` y `CHEM-15`), 87 de 100 temas.
 - **v0.8 (23 dic 2026):** séptima y última tanda de química en la sección 5.10: 13 kits más (`CHEM-16` a `CHEM-18`). Los 100 temas del temario tienen kit en borrador; falta la revisión científica.
+- **v0.9 (24 dic 2026):** nueva sección 5.12 con la primera tanda de los materiales v2.0: animaciones y guías visuales para 21 temas de química y física.

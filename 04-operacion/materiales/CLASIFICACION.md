@@ -1,6 +1,6 @@
 # Forth: clasificación y códigos de los materiales
 
-**Versión 1.0 | 22 de diciembre de 2026 | Documento interno de trabajo**
+**Versión 1.1 | 24 de diciembre de 2026 | Documento interno de trabajo**
 
 Cada hoja tiene un código único, impreso en su pie. Con ese código cualquiera la encuentra en el buscador, en GitHub o en Airtable.
 
@@ -26,11 +26,15 @@ El código puede acortarse: `CHEM-02.03` es el tema y `CHEM-02.03-K1` es el kit 
 |---|---|---|---|---|
 | `SL` | Diapositiva del hook (*slide*) | Maestro, en pantalla | Engage, Predict | Inglés |
 | `HC` | Science Hook card | Alumno | Engage, Predict, Assess | Inglés |
+| `AN` | Animación por pasos (v2.0) | Maestro, en pantalla | Explain | Inglés, con notas en español |
 | `CN` | Concept notes | Alumno | Explain | Inglés |
+| `VG` | Guía visual (v2.0) | Alumno | Explain, Apply | Inglés |
 | `PR` | Practice | Alumno | Apply, Transfer | Inglés |
 | `XT` | Exit ticket | Alumno | Assess | Inglés |
 | `TG` | Guía del maestro (*teacher guide*) | Maestro | Todas | Español |
 | `AK` | Clave de respuestas (*answer key*) | Maestro | Todas | Español e inglés |
+
+`AN` y `VG` existen por ahora en las unidades 00 y 01 de `CHEM` y `PHYS`: ver [v2.0/LEEME.md](v2.0/LEEME.md). Todavía no aparecen en `CATALOGO.md` ni en `catalogo.csv`; sí en el buscador de `chem-v2.0.html` y `phys-v2.0.html`.
 
 **Hojas compartidas,** que no pertenecen a un solo tema:
 
@@ -95,3 +99,4 @@ El título, el objetivo y las sesiones salen del temario, así que no hay que es
 ## Registro de versiones
 
 - **v1.0 (22 dic 2026):** códigos de curso a pieza, hojas compartidas, reglas, datos de clasificación y catálogo de química.
+- **v1.1 (24 dic 2026):** dos claves de pieza nuevas, `AN` (animación) y `VG` (guía visual), de la v2.0 de los materiales.
