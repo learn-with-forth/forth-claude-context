@@ -34,7 +34,7 @@ El código puede acortarse: `CHEM-02.03` es el tema y `CHEM-02.03-K1` es el kit 
 | `TG` | Guía del maestro (*teacher guide*) | Maestro | Todas | Español |
 | `AK` | Clave de respuestas (*answer key*) | Maestro | Todas | Español e inglés |
 
-`AN` y `VG` existen por ahora en las unidades 00 y 01 de `CHEM` y `PHYS`: ver [v2.0/LEEME.md](v2.0/LEEME.md). Todavía no aparecen en `CATALOGO.md` ni en `catalogo.csv`; sí en el buscador de `chem-v2.0.html` y `phys-v2.0.html`.
+`AN` y `VG` existen en todos los temas de `CHEM` y `PHYS`: ver [v2.0/LEEME.md](v2.0/LEEME.md). Todavía no aparecen en `CATALOGO.md` ni en `catalogo.csv`; sí en el buscador de `chem-v2.0.html` y `phys-v2.0.html`.
 
 **Hojas compartidas,** que no pertenecen a un solo tema:
 

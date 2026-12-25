@@ -1,0 +1,73 @@
+/* Forth v2.0: animaciones y guías visuales de PHYS-16 Modern Physics. Formato: ver motor.js y formas.js. */
+{
+const { F, C, S, I, D, W, SS, CR, SK, GR, RD, BL, SKY, YE, BR, tt, arr, dim, line, dash, path, plot, rect, circ, dot, axes, ground, fig, car, jet, limb, block, spring, wave, ang, add, cl, li, ez, mx, on, at, rn, atom, box, no, ok, duo } = window.V2;
+const { bd, lp, at2, lattice, st, es, L, M, N, scn, ap, wob, Cb, Cl, Na, Me, ball, e, nuc, ring, shell, mol, H2O, O2, H2, N2, CO2, NH3, CH4, gas, beaker, piston, therm, flame, spark, tag, cell, gr, curve, bar, crv, scale, walk, sg, calc } = window.V2;
+const lam = nm => nm < 400 ? '#6a5a9a' : nm < 450 ? '#6b4fc0' : nm < 490 ? '#3f6fd0' : nm < 560 ? '#3f9a55' : nm < 590 ? '#e0b830' : nm < 630 ? '#e0803a' : '#c9443a';
+/* Fotón: paquete de onda que avanza hacia el ángulo r (grados) */
+const phot = (x, y, r, nm = 400, k = 1) => at(x, y, line(Array.from({ length: 40 }, (_, i) => { const u = i / 39 * 2 - 1; return [u * 26, 11 * Math.exp(-u * u * 3) * Math.sin(u * 26 * 6.283 / (nm / 30))]; }), lam(nm), 4) + `<path d="M38 0l-12-7v14Z" fill="${lam(nm)}"/>`, r, k);
+
+/* ===================== PHYS-16.01 ===================== */
+add('PHYS-16.01', {
+  title: 'One photon, one electron',
+  steps: [
+    st('Red light on sodium: photons of 1.9 eV. Not enough (φ = 2.28 eV), so no electron comes out.', 'What if we use much brighter red light?', 5),
+    st('Brighter red: more photons, but each one still has too little energy. Nothing.', 'What do we have to change?', 5),
+    st('Violet, 400. nm: each photon has 3.10 eV. An electron comes out with 0.82 eV.', 'Where did the other 2.28 eV go?', 5)],
+  dial: { label: 'wavelength of the light', min: 250, max: 700, step: 10, val: 400, fmt: v => `${v} nm`, cap: 'E = 1,240 ÷ λ. Above about 544 nm, no electrons come out of sodium.' },
+  draw: (t, v) => { const nm = t <= 2 ? 650 : v, E = 1240 / nm, n_ = t > 1 && t <= 2 ? 9 : 3, p = t <= 1 ? t : t <= 2 ? t - 1 : t - 2, out = E > 2.28; return rect(60, 210, 340, 60, GR, 4, 3.5) + tt(110, 250, 'sodium', 23, 'm', 800, W) + Array.from({ length: 7 }, (_, i) => e(170 + i * 34, 232, 8)).join('') + Array.from({ length: n_ }, (_, i) => { const u = (p * 2 + i / n_) % 1, x = mx(90, 270, u) + (i % 3) * 38, y = mx(10, 206, u); return phot(x, y, 47, nm); }).join('') + (out ? [0, 1, 2].map(i => { const u = (p * 2 + i / 3 + .4) % 1; return e(290 + i * 26 + u * 90, 200 - u * (90 + (E - 2.28) * 40), 9) + ''; }).join('') : '')
+      + rect(450, 260 - E * 42, 60, E * 42, lam(nm), 3, 3) + dash(430, 260 - 2.28 * 42, 626, 260 - 2.28 * 42, F, 3.5) + path('M430 260H620', 'none', 4) + N(538, 260 - 2.28 * 42 + 26, 'φ = 2.28', 's') + tt(480, 288 - E * 42, E.toFixed(2), 23, 'm', 800, W) + tt(480, 312 - E * 42, 'eV', 21, 'm', 700, W) + N(510, 288, out ? `left over: ${(E - 2.28).toFixed(2)} eV` : 'not enough'); },
+  mix: { cap: 'Brighter light doesn\'t have stronger photons. It has more of them.', art: () => { const g = (a, k) => rect(40, 180, 240, 30, GR, 3, 3) + a.map(([x, y]) => phot(x, y, 60, 650, k)).join(''); return duo(g([[110, 100], [200, 100]], 2) + N(160, 40, 'bigger photons?'), g([[70, 80], [110, 130], [150, 80], [190, 130], [230, 80], [250, 140]], 1) + N(160, 40, 'more photons'), 'Bright = strong', 'Bright = many'); } },
+  turn: { q: 'Calculate E = 1,240 ÷ λ for each photon and draw its bar. Which ones free electrons from a metal with φ = 2.5 eV?', lines: 1, art: () => gr(90, 250, 480, 230, '', 'E (eV)') + [1, 2, 3, 4].map(i => dash(90, 250 - i * 48, 550, 250 - i * 48, S, 1.8) + N(80, 257 - i * 48, i, 'e')).join('') + dash(90, 130, 550, 130, RD, 3.5) + N(552, 122, 'φ = 2.5', 'e', RD) + ['620 nm', '413 nm', '310 nm'].map((s, i) => N(180 + i * 130, 278, s)).join('') },
+  es: es('Analogía: una máquina que solo acepta monedas de 25 centavos; muchas de 5 no sirven. Con el control, busca la longitud de onda donde empiezan a salir electrones.', '«Con más brillo, el rojo sí podría» (E02) y «más longitud de onda es más energía» (E03).', '620 nm: 2.0 eV, no. 413 nm: 3.0 eV, yes. 310 nm: 4.0 eV, yes.')
+});
+
+/* ===================== PHYS-16.02 ===================== */
+const EL = [[1, -13.6, 262], [2, -3.4, 162], [3, -1.51, 104], [4, -.85, 66]];
+add('PHYS-16.02', {
+  title: 'The bar code of an element',
+  steps: [
+    st('Emission: an electron drops from n = 3 to n = 2 and gives off a photon of 1.89 eV: red, 656 nm.', 'What color would a bigger drop give?', 5),
+    st('Absorption: a photon with exactly the right energy sends the electron up. If it doesn\'t match, it passes by.', 'What does this do to the light of a star?', 5),
+    st('Same element, same lines. The dark lines in starlight tell us what stars are made of.', 'How do we know that the Sun has hydrogen?')],
+  draw: t => { const lv = EL.map(([n_, en, y]) => path(`M110 ${y}H330`, 'none', 4.5) + N(100, y + 7, `n = ${n_}`, 'e') + N(340, y + 7, `${String(en).replace('-', '−')} eV`, 's')).join(''); return scn(t, 0,
+    p => { const q = ez(p, .3, .5); return lv + e(220, mx(104, 162, q), 11) + (q > .02 ? arr(260, 106, 260, mx(112, 158, q), RD, 5) : '') + (p > .5 ? phot(470 + li(p, .5, 1) * 110, 134, 0, 656, 1.4) : '') + ap(p, .6, N(540, 200, '−1.51 − (−3.40)') + L(540, 232, '= 1.89 eV', 'm', 800, RD, 26)); },
+    p => { const a = p < .5, q = a ? 0 : ez(p, .72, .85), u = a ? p * 2 : (p - .5) * 2; return lv + e(220, mx(162, 104, q), 11) + (a ? phot(mx(620, 40, u) , 134 + 0, 180, 560, 1.4) : u < .45 ? phot(mx(620, 250, u / .45), 134, 180, 656, 1.4) : '') + (q > .05 ? arr(260, 160, 260, mx(154, 108, q), RD, 5) : '') + N(538, 240, a ? '2.2 eV: no match' : '1.89 eV: a match') + N(538, 268, a ? 'it passes by' : 'it goes up a level'); },
+    p => [['hydrogen in the lab', 60, 0], ['light of a star', 170, 1]].map(([s, y, k], i) => ap(p, i * .35, N(40, y - 12, s, 's') + (k ? `<defs><linearGradient id="spx"><stop offset="0" stop-color="#6b4fc0"/><stop offset=".25" stop-color="#3f6fd0"/><stop offset=".5" stop-color="#3f9a55"/><stop offset=".68" stop-color="#e0b830"/><stop offset=".85" stop-color="#e0803a"/><stop offset="1" stop-color="#c9443a"/></linearGradient></defs><rect x="40" y="${y}" width="560" height="56" fill="url(#spx)"/>` : rect(40, y, 560, 56, '#101a15', 0, 0)) + [[434, '#6b4fc0'], [486, '#3f8fd0'], [656, '#e0503f']].map(([nm, c]) => `<rect x="${40 + (nm - 400) / 300 * 560}" y="${y}" width="7" height="56" fill="${k ? '#101a15' : c}"/>`).join(''))).join('') + ap(p, .65, [434, 486, 656].map(nm => dash(43.5 + (nm - 400) / 300 * 560, 116, 43.5 + (nm - 400) / 300 * 560, 170, F, 3)).join('') + N(320, 274, 'same places: the star has hydrogen'))); },
+  mix: { cap: 'The photon has the energy of the difference, not of one level.', art: () => { const g = (s, c) => path('M50 70H200M50 150H200', 'none', 4.5) + N(210, 77, '−1.51', 's') + N(210, 157, '−3.40', 's') + arr(120, 74, 120, 146, RD, 5) + M(160, 216, s, 27, c); return duo(g('1.51 eV ?', RD), g('1.89 eV', F), 'One level', 'The difference'); } },
+  turn: { q: 'Draw the arrow for the drop from n = 4 to n = 2. Find the energy of the photon and its wavelength.', lines: 1, art: () => EL.map(([n_, en, y]) => path(`M170 ${y}H430`, 'none', 4.5) + N(158, y + 7, `n = ${n_}`, 'e') + N(442, y + 7, `${String(en).replace('-', '−')} eV`, 's')).join('') },
+  es: es('Pide que reste con cuidado los niveles negativos. En el paso 2, pregunta por qué el primer fotón no hizo nada.', '«El fotón tiene la energía del nivel» (E06) y «cualquier fotón sube al electrón» (E02). Las distancias entre niveles no están a escala.', '−0.85 − (−3.40) = 2.55 eV; 1,240 ÷ 2.55 = 486 nm, blue-green.')
+});
+
+/* ===================== PHYS-16.03 ===================== */
+add('PHYS-16.03', {
+  title: 'Energy from the nucleus',
+  steps: [
+    st('Some nuclei fall apart by themselves. Inside the Earth, this keeps the rocks hot.', 'Which materials does the Earth have that do this?', 5),
+    st('Fission splits a big nucleus; fusion joins small ones. In both, a little mass becomes a lot of energy: E = mc².', 'Which one happens in the Sun?', 5),
+    st('Half-life: in each one, half of what is left decays. Cobalt-60: 80. → 40. → 20. → 10. mg in 15.9 years.', 'How much is left after one more?')],
+  dial: { label: 'time', min: 0, max: 26.5, step: 5.3, val: 15.9, fmt: v => `${v.toFixed(1)} years`, cap: 'Each 5.3 years, half of what is left.' },
+  draw: (t, v) => scn(t, v,
+    p => circ(170, 150, 126, '#7a5a42', 4) + circ(170, 150, 92, '#c0673a', 3) + circ(170, 150, 50, YE, 3) + Array.from({ length: 10 }, (_, i) => { const a = i * .63 + .2, r = 72, x = 170 + r * Math.cos(a), y = 150 + r * Math.sin(a), u = (p * 2 + rn(i)) % 1; return dot(x, y, 6, W) + (u < .4 ? spark(x, y, 9 + u * 26) : ''); }).join('') + nuc(450, 110, 18, 28, 8) + (() => { const u = (p * 1.6) % 1; return at(490 + u * 110, 90 - u * 40, nuc(0, 0, 2, 2, 8)); })() + N(450, 200, 'uranium, thorium') + N(450, 228, 'and potassium-40') + N(450, 262, 'give off energy'),
+    p => { const q = ez(p, .15, .5), r = ez(p, .5, .85); return M(160, 34, 'fission', 27) + (q < .3 ? nuc(160, 140, 20, 32, 8) : nuc(160 - q * 62, 140, 11, 17, 8) + nuc(160 + q * 62, 140, 9, 14, 8)) + (q > .2 && q < .9 ? spark(160, 140, 30 + q * 60) : '') + path('M320 20V250', 'none', 2.4, S) + M(480, 34, 'fusion', 27) + (r < .6 ? at(mx(400, 458, r / .6), 140, nuc(0, 0, 1, 1, 11)) + at(mx(560, 500, r / .6), 140, nuc(0, 0, 1, 2, 11)) : spark(480, 140, 40 + r * 40) + nuc(480, 140, 2, 2, 11)) + N(160, 236, 'big one splits') + N(480, 236, 'small ones join') + M(320, 286, 'E = mc²', 30, BR); },
+    (p, w) => { const h = w / 5.3, T = w === 15.9 ? 3 * ez(p, .05, .85) : h, m = 80 * .5 ** T; return gr(90, 244, 330, 220, 'years', 'mg') + curve(u => 80 * .5 ** (u * 5), u => 90 + u * 300, y => 244 - y * 2.3, 1, S, 5) + curve(u => 80 * .5 ** (u * 5), u => 90 + u * 300, y => 244 - y * 2.3, Math.max(.01, T / 5), C, 6) + dot(90 + T * 60, 244 - m * 2.3, 10) + [1, 2, 3].map(i => N(90 + i * 60, 271, (5.3 * i).toFixed(1))).join('') + [80, 40, 20].map(y => N(80, 251 - y * 2.3, y, 'e')).join('') + tag(530, 100, 160, `${m > 9.9 ? m.toFixed(0) + (Math.abs(m - Math.round(m)) < .01 ? '.' : '') : m.toFixed(1)} mg`, C, W, 30, 58) + N(530, 160, `half-lives: ${T.toFixed(1)}`); }),
+  mix: { cap: 'After two half-lives, a quarter is left, not zero.', art: () => { const g = a => a.map((h, i) => bar(76 + i * 84, 200, 56, h, C) + (h ? '' : M(76 + i * 84, 190, '0', 27, RD))).join('') + path('M30 200H290', 'none', 4) + ['0', '1', '2'].map((s, i) => N(76 + i * 84, 228, s)).join(''); return duo(g([130, 65, 0]), g([130, 65, 32]), 'All gone in two', 'A quarter is left'); } },
+  turn: { q: 'A sample has 64 mg and a half-life of 10 years. Draw the bars for 10, 20 and 30 years.', lines: 1, art: () => gr(90, 246, 470, 226, '', 'mg') + bar(170, 246, 60, 192, C) + N(170, 44, '64') + [96, 48, 24].map((y, i) => dash(90, 246 - y, 540, 246 - y, S, 1.8) + N(80, 253 - y, [32, 16, 8][i], 'e')).join('') + ['start', '10', '20', '30'].map((s, i) => N(170 + i * 110, 274, s)).join('') },
+  es: es('Relaciona el paso 1 con los volcanes. Este tema resume CHEM-03; si el alumno ya lo vio, pasa directo al control.', '«Después de dos vidas medias no queda nada» y «fisión y fusión son lo mismo» (E02).', '10 years: 32 mg. 20 years: 16 mg. 30 years: 8.0 mg.')
+});
+
+/* ===================== PHYS-16.04 ===================== */
+add('PHYS-16.04', {
+  title: 'Moving clocks run slow',
+  steps: [
+    st('A light clock: a flash goes up and down between two mirrors. Each round trip is one tick.', 'How long does each tick take?', 5),
+    st('If the clock moves past you, you see the light take a longer, diagonal path. But light always goes at c, so each tick takes longer.', 'What does the traveler see?', 6),
+    st('At 0.90c, 1 year for the traveler is 2.3 years for us. After 23 years on Earth, she is only 10 years older.', 'Does she feel time go slowly?')],
+  dial: { label: 'speed of the ship', min: 0, max: .99, step: .01, val: .9, fmt: v => `${v.toFixed(2)}c`, cap: 'At everyday speeds nothing changes. Close to c, the effect shoots up.' },
+  draw: (t, v) => { const g = b => 1 / Math.sqrt(1 - b * b), ck = (x, y) => rect(x - 40, 50, 80, 10, F, 2, 0) + rect(x - 40, 210, 80, 10, F, 2, 0) + circ(x, y, 9, YE, 3), tr = u => { const w = (u % 1) * 2; return w < 1 ? mx(200, 70, w) : mx(70, 200, w - 1); }; if (t <= 1) { const u = t * 3; return ck(320, tr(u)) + path('M320 70V200', 'none', 2.4, S) + M(500, 130, `ticks: ${Math.floor(u + 1e-6)}`, 30) + N(320, 262, 'a clock at rest'); }
+    if (t <= 2) { const p = t - 1, u = p * 1.5, x = 90 + p * 460, pts = Array.from({ length: 60 }, (_, i) => { const w = i / 59 * p; return [90 + w * 460, tr(w * 1.5)]; }); return line(pts, YE, 5) + line(pts, GR, 1.6) + ck(x, tr(u)) + arr(x - 24, 30, x + 40, 30, RD, 6) + M(110, 270, `ticks: ${Math.floor(u + 1e-6)}`, 27) + N(430, 270, 'longer path, same speed c'); }
+    const G = g(v), p = t - 2; return gr(330, 240, 290, 220, 'speed', 'years for us') + curve(u => Math.min(7.2, g(u * .99)), u => 330 + u * .99 * 262, y => 240 - y * 28, 1, S, 5) + dot(330 + v * 262, 240 - Math.min(7.2, G) * 28, 11, RD) + N(330 + 131, 267, '0.5c') + [[90, 'her', 1, C], [220, 'us', G, BL]].map(([x, s, y, c]) => circ(x, 90, 46, W, 4) + at(x, 90, path('M0 0V-34', 'none', 5, c), (y * 360 * p) % 360) + dot(x, 90, 5) + N(x, 164, s)).join('') + N(155, 208, '1 year for her is') + tag(155, 254, 230, `${G < 1.005 ? '1.0' : G.toFixed(G < 2 ? 2 : 1)} years for us`, F, I, 25, 48); },
+  mix: { cap: 'Don\'t add speeds to light. From a fast ship, its light still goes at c.', art: () => { const g = (s, c) => at(80, 120, path('M-50-20H20Q50-14 60 0 50 14 20 20H-50Z', W, 3.5) + path('M-50-20l-14-14v68l14-14', RD, 3)) + `<path d="M144 120L290 80V160Z" fill="${YE}" opacity=".7"/>` + N(70, 70, '0.5c') + M(210, 200, s, 28, c); return duo(g('1.5c ?', RD), g('c', F), 'Adding the speeds', 'Always c'); } },
+  turn: { q: 'A trip takes 7.1 years for us, at 0.99c. How long is it for the traveler? Draw both bars.', lines: 1, art: () => rect(150, 60, 420, 50, BL, 4, 3) + N(136, 94, 'for us', 'e') + tt(360, 94, '7.1 years', 25, 'm', 800, W) + N(136, 174, 'for her', 'e') + rect(150, 140, 420, 50, 'none', 4, 2.4, GR) + [0, 1, 2, 3, 4, 5, 6, 7].map(i => path(`M${150 + i * 59.2} 214v12`, 'none', 3) + N(150 + i * 59.2, 254, i)).join('') + N(360, 284, 'years') },
+  es: es('Pide que compare el largo de los dos caminos de luz en los pasos 1 y 2. Con el control, muestra que a 0.10c casi no cambia nada. Relaciona con el GPS.', '«La viajera siente que el tiempo va lento» y «la luz de una nave rápida va a más de c» (E02, E06).', 'About 1 year for her: 7.1 ÷ 7.1 = 1.0.')
+});
+}

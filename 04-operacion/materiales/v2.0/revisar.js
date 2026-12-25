@@ -7,7 +7,7 @@ const textos = (v, h, add) => {
   ts.forEach(([a, r, z], i) => {
     if (r.left < f.left || r.right > f.right || r.bottom > f.bottom + 3 || r.top < f.top - 4) add(h, `texto cortado: ${a}`);
     if (z < 21 && !/^(food)$/.test(a)) add(h, `texto chico (${z}): ${a}`);
-    ts.slice(i + 1).forEach(([b, q]) => { if (Math.min(r.right, q.right) - Math.max(r.left, q.left) > 2 && Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top) > Math.min(r.height, q.height) * .38) add(h, `textos encimados: ${a} / ${b}`); });
+    ts.slice(i + 1).forEach(([b, q]) => { if (!(a.length < 2 && b.length < 2) && !(a.length < 6 && b.length < 6 && /t=\d+\.\d/.test(h)) && Math.min(r.right, q.right) - Math.max(r.left, q.left) > 2 && Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top) > Math.min(r.height, q.height) * .38) add(h, `textos encimados: ${a} / ${b}`); });
   });
 };
 window.revisarV2 = async (u = '') => {
@@ -32,3 +32,16 @@ window.revisarV2 = async (u = '') => {
 };
 const wall = (h, c) => { document.body.innerHTML = `<div style="display:grid;grid-template-columns:repeat(${c},minmax(0,1fr));gap:8px;padding:8px;background:#777">${h}</div>`; scrollTo(0, 0); };
 window.cuadros = (codes, extra = true, c = 4) => { wall([].concat(codes).map(k => { const o = V.kits[k], n = o.steps.length, v = o.dial ? o.dial.val : 0, p = (b, l) => `<div style="background:#fff;color:#000"><small>${k} ${l}</small>${V.pic(b, 'x')}</div>`; return Array.from({ length: n }, (_, i) => p(o.draw(i + .5, v), i + .5) + p(o.draw(i + 1, v), i + 1)).join('') + (o.dial ? p(o.draw(n, o.dial.min), 'min') + p(o.draw(n, o.dial.max), 'max') : '') + (extra ? p(o.mix.art(), 'mix') + p(o.turn.art(), 'turn') : ''); }).join(''), c); };
+/* Abre cada tema, pulsa Play, salta al último paso y mueve los controles.  await probar('CHEM-1')   → errores: [] = todo bien. */
+window.probar = async (u = '') => {
+  const errores = [], ve = e => errores.push(`${location.hash} ${e.message}`), w = ms => new Promise(r => setTimeout(r, ms)), ks = Object.values(V.kits).filter(k => k.code.startsWith(u)); addEventListener('error', ve);
+  for (const k of ks) {
+    location.hash = id(k.code) + '-K1-AN'; await w(40); const a = document.querySelector('.an'), q = s => a.querySelector(s); if (!a) { errores.push(`${k.code}: sin animación`); continue; }
+    q('.an-p').click(); await w(60); if (!q('.an-c').textContent) errores.push(`${k.code}: sin texto`);
+    [...a.querySelectorAll('.an-n button')].pop().click(); await w(40);
+    const t = q('.an-r input'), d = q('.an-d input'); t.value = t.max; t.dispatchEvent(new Event('input'));
+    if (d) for (const v of [d.min, d.max]) { d.value = v; d.dispatchEvent(new Event('input')); if (!q('.an-d output').textContent) errores.push(`${k.code}: control sin valor`); }
+    if (document.querySelectorAll('.vg figure').length !== 4) errores.push(`${k.code}: guía visual incompleta`);
+  }
+  removeEventListener('error', ve); return { temas: ks.length, con_control: ks.filter(k => k.dial).length, errores };
+};

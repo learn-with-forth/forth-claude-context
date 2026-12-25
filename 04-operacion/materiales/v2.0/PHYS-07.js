@@ -1,0 +1,68 @@
+/* Forth v2.0: animaciones y guías visuales de PHYS-07 Rotational Motion. Formato: ver motor.js y formas.js. */
+{
+const { F, C, S, I, D, W, SS, CR, SK, GR, RD, BL, SKY, YE, BR, tt, arr, dim, line, dash, path, plot, rect, circ, dot, axes, ground, fig, car, jet, limb, block, spring, wave, ang, add, cl, li, ez, mx, on, at, rn, atom, box, no, ok, duo } = window.V2;
+const { bd, lp, at2, lattice, st, es, L, M, N, scn, ap, wob, Cb, Cl, Na, Me, ball, e, nuc, ring, shell, mol, H2O, O2, H2, N2, CO2, NH3, CH4, gas, beaker, piston, therm, flame, spark, tag, cell, gr, curve, bar, crv, scale, walk, sg, calc } = window.V2;
+const wheel = (x, y, r, a, c = D) => circ(x, y, r, c, 3) + circ(x, y, r * .66, Me, 2.6) + [0, 1, 2, 3, 4].map(i => { const q = a + i * 1.257; return path(`M${x} ${y}L${(x + r * .62 * Math.cos(q)).toFixed(1)} ${(y + r * .62 * Math.sin(q)).toFixed(1)}`, 'none', 5); }).join('') + dot(x, y, r * .12);
+
+/* ===================== PHYS-07.01 ===================== */
+add('PHYS-07.01', {
+  title: 'From turning to moving',
+  steps: [
+    st('One turn is 360° = 2π radians. When the arc is as long as the radius, the angle is 1 radian.', 'How many radii fit around the circle?', 5),
+    st('A wheel rolls: in one turn, the car moves forward one circumference, 2πr.', 'What if the wheel were bigger?', 5),
+    st('v = rω. With r = 0.30 m and ω = 90. rad/s, the car goes 27 m/s.', 'Do the edge and the middle of the wheel have the same ω?')],
+  dial: { label: 'angular velocity', min: 0, max: 120, step: 10, val: 90, fmt: v => `${v} rad/s`, cap: 'v = 0.30 × ω. Every point turns with the same ω, but the edge moves faster.' },
+  draw: (t, v) => scn(t, v,
+    p => { const X = 210, Y = 150, R = 112, a = ez(p, .1, .5), b = ez(p, .55, .95) * 5.283; return ring(X, Y, R, F, 4) + path(`M${X} ${Y}h${R}`, 'none', 6, BL) + `<path d="M${X} ${Y}L${X + R} ${Y}A${R} ${R} 0 0 0 ${(X + R * Math.cos(a)).toFixed(1)} ${(Y - R * Math.sin(a)).toFixed(1)}Z" fill="${CR}"/>` + path(`M${X} ${Y}L${(X + R * Math.cos(a)).toFixed(1)} ${(Y - R * Math.sin(a)).toFixed(1)}`, 'none', 6, BL) + ang(X, Y, R, 0, a * 57.3, RD, 9) + (b > .05 ? ang(X, Y, R, 57.3, 57.3 + b * 57.3, C, 7) : '') + (a > .95 ? L(X + 46, Y - 20, '1 rad', 's', 800, F, 22) : '') + N(X + 56, Y + 28, 'r') + L(X + R + 14, Y - 60, 'r', 's', 800, RD, 26) + M(490, 120, `${(a + b).toFixed(1)} rad`, 34) + N(490, 156, `${Math.round((a + b) * 57.3)}°`) + (b > 5.2 ? N(490, 210, '2π ≈ 6.28 in one turn') : ''); },
+    p => { const q = li(p, .1, .95), r = 46, d = 2 * Math.PI * r * q; return ground(0, 640, 210) + path(`M80 214h${d}`, 'none', 9, C) + wheel(80 + d, 160, r, q * 6.283) + dot(80 + d - r * Math.sin(q * 6.283), 160 + r * Math.cos(q * 6.283), 7, RD) + dim(80, 246, 80 + Math.max(20, d), 246) + N(80 + Math.max(60, d) / 2, 276, q > .97 ? '2πr = 1.9 m' : 'distance') + N(480, 60, 'r = 0.30 m'); },
+    (p, w) => { const a = p * w * .12; return wheel(190, 150, 100, a) + [0, 1, 2, 3].map(i => { const q = a + i * 1.571, x = 190 + 100 * Math.cos(q), y = 150 + 100 * Math.sin(q); return w ? arr(x, y, x - Math.sin(q) * (10 + w * .5), y + Math.cos(q) * (10 + w * .5), RD, 5) + (i % 2 ? '' : arr(190 + 50 * Math.cos(q), 150 + 50 * Math.sin(q), 190 + 50 * Math.cos(q) - Math.sin(q) * (8 + w * .25), 150 + 50 * Math.sin(q) + Math.cos(q) * (8 + w * .25), BL, 4)) : ''; }).join('') + M(480, 90, 'v = r × ω', 34) + N(480, 134, `0.30 × ${w}${w % 10 ? '' : '.'}`) + tag(480, 186, 190, `${(.3 * w).toFixed(0)} m/s`, C, W, 32, 58) + N(480, 246, `${(w / 6.283).toFixed(1)} turns per second`); }),
+  mix: { cap: 'Every point of a wheel has the same ω. The edge covers more distance, so its v is bigger.', art: () => { const g = (a, b, c) => ring(160, 126, 84, F, 4) + dot(160, 126, 6) + dot(200, 126, 8, BL) + dot(244, 126, 8, RD) + arr(200, 126, 200, 126 - a, BL, 5) + arr(244, 126, 244, 126 - b, RD, 5) + N(160, 236, c); return duo(g(50, 50, 'same v everywhere?'), g(28, 58, 'same ω, different v'), 'Same speed', 'Same ω'); } },
+  turn: { q: 'A bike wheel (r = 0.35 m) turns twice. Draw how far the bike goes and calculate the distance.', lines: 1, art: () => ground(0, 640, 210) + wheel(90, 160, 46, 0) + path('M90 230H620', 'none', 2.4, GR) + [0, 1, 2, 3, 4, 5].map(i => path(`M${90 + i * 100} 222v16`, 'none', 3) + N(90 + i * 100, 264, `${i} m`)).join('') },
+  es: es('Enrolla un hilo del largo del radio sobre el borde de una taza para ver un radián. Con el control, pide la rapidez en mph (27 m/s ≈ 60 mph).', '«El borde y el centro giran distinto» (E02) y usar rpm o grados en v = rω (E04).', '2 turns × 2π × 0.35 = 4.4 m.')
+});
+
+/* ===================== PHYS-07.02 ===================== */
+const door = (a, o = '') => at(130, 150, rect(0, -8, 330, 16, '#d9a05a', 3, 3) + circ(306, -16, 7, YE, 2.4) + o, -a);
+add('PHYS-07.02', {
+  title: 'Where you push matters',
+  steps: [
+    st('A door seen from above. Push near the handle, far from the hinge: it opens easily.', 'What if you push near the hinge?'),
+    st('Push near the hinge with the same force: it hardly turns. The torque is smaller because r is smaller.', 'How much more force would you need at half the distance?'),
+    st('τ = r × F × sin θ. An 80. N push on the end of a 0.25 m wrench, at 90°: 20. N·m.', 'What happens if you push along the wrench?')],
+  dial: { label: 'angle between the wrench and the force', min: 0, max: 90, step: 5, val: 90, fmt: v => `${v}°`, cap: 'Only the part of the force perpendicular to the wrench turns it. At 0°, nothing turns.' },
+  draw: (t, v) => { if (t <= 2) { const k = t <= 1, p = k ? t : t - 1, r = k ? 306 : 60, a = (k ? 24 : 4) * ez(p, .3, .95), push = arr(r, 78, r, 14, RD, 8); return path('M20 150H130M470 150H620', 'none', 14, GR) + circ(130, 150, 11, F, 0) + door(a, push) + N(130, 188, 'hinge') + at(0, 0, dim(130, 226, 130 + r, 226) + N(130 + r / 2, 258, k ? 'big r' : 'small r')) + L(k ? 220 : 500, 40, 'same force', 'm', 800, RD, 25) + (a > 15 ? N(220, 72, 'it opens') : !k && p > .8 ? N(500, 72, 'it hardly moves') : ''); }
+    const a = v * Math.PI / 180, hx = 330, hy = 190, tq = 20 * Math.sin(a); return circ(90, 190, 34, GR, 3.5) + path('M90 164l22 13v26l-22 13-22-13v-26Z', Me, 3) + rect(84, 176, 256, 28, Me, 12, 3) + path('M90 170l18 11v20l-18 11-18-11v-20Z', GR, 2.6) + arr(hx, hy, hx + 110 * Math.cos(a), hy - 110 * Math.sin(a), RD, 8) + (v > 4 && v < 86 ? ang(hx, hy, 44, 0, v, BR, 3.5) + arr(hx, hy, hx, hy - 110 * Math.sin(a), BL, 5) : '') + dim(90, 246, 330, 246) + N(210, 276, 'r = 0.25 m') + L(hx + 110 * Math.cos(a) + 8, Math.min(180, hy - 110 * Math.sin(a) + 4) + (v < 12 ? -20 : 0), '80. N', 's', 800, RD, 24).replace(/x="(4[3-9]\d|5\d\d)/, 'x="$1') + tag(520, 236, 200, `${tq.toFixed(tq < 9.95 && tq > 0 ? 1 : 0)}${tq === 20 ? '.' : ''} N·m`, F, I, 29, 56) + N(520, 288, `0.25 × 80. × sin ${v}°`); },
+  mix: { cap: 'More force isn\'t always more torque. At the hinge, r = 0, and nothing turns.', art: () => { const g = (x, w, c) => rect(60, 130, 220, 16, '#d9a05a', 3, 3) + circ(60, 138, 11, F, 0) + arr(x, 126, x, 126 - w, c, 8); return duo(g(66, 90, RD) + N(160, 200, '200 N at the hinge'), g(266, 40, F) + N(160, 200, '20 N at the handle'), 'Just more force', 'Force × distance'); } },
+  turn: { q: 'Four equal forces act on this bar. Order them from the smallest torque to the largest.', lines: 1, art: () => rect(80, 150, 440, 18, '#d9a05a', 3, 3) + circ(80, 159, 12, F, 0) + N(80, 206, 'axis') + [[80, 'A', 90], [300, 'B', 90], [510, 'C', 90]].map(([x, s, a]) => arr(x, 146, x, 70, RD, 7) + L(x + 14, 86, s, 's', 800, F, 25)).join('') + arr(520, 159, 600, 159, RD, 7) + L(576, 140, 'D', 'm', 800, F, 25) },
+  es: es('Pide que empuje una puerta real cerca de la bisagra y luego de la manija. Con el control, busca el ángulo que da la mitad de la torca (30°).', '«Con más fuerza siempre gira más» (E02) y «va coseno, como en el trabajo» (E06).', 'A = D = 0 (A acts at the axis; D acts along the bar). Then B, and C is the largest.')
+});
+
+/* ===================== PHYS-07.03 ===================== */
+add('PHYS-07.03', {
+  title: 'Balance a seesaw',
+  steps: [
+    st('A 25 kg child and a 75 kg adult sit at the same distance. The adult\'s side goes down.', 'How can they balance?', 3),
+    st('What has to match is weight × distance. The adult moves closer to the middle.', 'Where should the adult sit?', 5),
+    st('25 × 2.4 = 75 × 0.80: balanced. The adult is 3 times heavier, so sits 3 times closer.', 'What if another child gets on?')],
+  dial: { label: 'distance of the adult', min: .2, max: 2.4, step: .1, val: .8, fmt: v => `${v.toFixed(1)} m`, cap: 'It balances only when 75 × r = 25 × 2.4 = 60.' },
+  draw: (t, v) => { const r = t <= 1 ? 2.4 : t <= 2 ? mx(2.4, .8, ez(t, 1.1, 1.8)) : v, a = Math.max(-12, Math.min(12, (75 * r - 60) * .3)) * (t <= 1 ? ez(t, .2, .8) : 1), u = 105; return `<path d="M284 250L320 176L356 250Z" fill="${F}"/>` + ground(60, 580, 252) + at(320, 170, rect(-270, -7, 540, 14, '#d9a05a', 4, 3) + fig(-2.4 * u, -6, .72, { ll: [[10, -44], [14, -26]], lr: [[14, -44], [18, -26]] }) + fig(r * u, -6, 1.12, { shirt: BL, ll: [[-10, -44], [-14, -26]], lr: [[-14, -44], [-18, -26]] }) + dot(0, 0, 6), a) + L(150, 34, '25 × 2.4 = 60', 'm', 800, BR, 24) + L(480, 34, `75 × ${r.toFixed(r === .8 ? 2 : 1)} = ${(75 * r).toFixed(0)}`, 'm', 800, '#3f6f92', 24) + (Math.abs(75 * r - 60) < 1 ? tag(320, 280, 170, 'balanced', F, I, 25, 40) : N(320, 286, a > 0 ? 'the adult goes down' : 'the child goes down')); },
+  mix: { cap: 'They don\'t have to weigh the same. Force × distance has to match.', art: () => { const g = (x, c) => `<path d="M140 200L160 156L180 200Z" fill="${F}"/>` + rect(30, 146, 260, 10, '#d9a05a', 3, 2.6) + rect(40, 112, 34, 34, C, 3, 3) + rect(x, 88, 58, 58, BL, 3, 3); return duo(g(222) + N(160, 230, 'same distance?'), g(176) + N(160, 230, 'closer to the middle'), 'Equal weights', 'Equal torques'); } },
+  turn: { q: 'Each box weighs 10 N. Draw one box on the right side to balance the bar. Where does it go?', lines: 1, art: () => `<path d="M290 260L320 200L350 260Z" fill="${F}"/>` + rect(60, 188, 520, 14, '#d9a05a', 4, 3) + [-4, -3, -2, -1, 1, 2, 3, 4].map(i => path(`M${320 + i * 62} 188v14`, 'none', 3) + N(320 + i * 62, 232, Math.abs(i))).join('') + [[196, 148], [196, 108]].map(([x, y]) => rect(x - 18, y, 36, 38, C, 3, 3)).join('') },
+  es: es('Hazlo con una regla sobre un lápiz y monedas. En este dibujo la tabla es uniforme y su peso actúa en el centro, así que no cuenta.', '«Tienen que pesar igual» (E02) y medir cada distancia desde su orilla (E06).', '2 boxes × 2 = 4, so one box goes at 4 on the right.')
+});
+
+/* ===================== PHYS-07.04 ===================== */
+const skater = (x, y, open, a) => { const c = Math.cos(a), w = open ? 62 : 20; return fig(x, y, 1.7, { la: [[-w * .5 * c, open ? -72 : -60], [-w * c, open ? -72 : -52]], ra: [[w * .5 * c, open ? -72 : -60], [w * c, open ? -72 : -52]], ll: [[-3 * c, -22], [-3 * c, -3]], lr: [[3 * c, -22], [5 * c, -3]] }); };
+add('PHYS-07.04', {
+  title: 'Arms in, faster spin',
+  steps: [
+    st('Arms out: her mass is far from the axis. I = 3.6 kg·m², and she makes 2.0 turns per second.', 'What will happen if she pulls her arms in?', 5),
+    st('Arms in: I drops to 1.2 kg·m². Nobody pushed her, and she spins at 6.0 turns per second.', 'What stayed the same?', 5),
+    st('I × ω doesn\'t change: 3.6 × 2.0 = 1.2 × 6.0. Three times less I, three times more ω.', 'How does she slow down at the end?')],
+  dial: { label: 'rotational inertia, I', min: 1.2, max: 3.6, step: .2, val: 1.2, fmt: v => `${v.toFixed(1)} kg·m²`, cap: 'The product I × ω stays at 7.2. Less I means more ω.' },
+  draw: (t, v) => { const I_ = t <= 1 ? 3.6 : t <= 2 ? mx(3.6, 1.2, ez(t, 1.15, 1.6)) : v, w = 7.2 / I_, a = t <= 1 ? t * 12 : t <= 2 ? 12 + (t - 1) * 26 : t * 30, k = (I_ - 1.2) / 2.4; return `<ellipse cx="190" cy="262" rx="150" ry="18" fill="${SKY}"/>` + dash(190, 20, 190, 270, S, 2.4) + (() => { const c = Math.cos(a), q = mx(18, 60, k); return fig(190, 258, 1.7, { la: [[-q * .5 * c, mx(-58, -72, k)], [-q * c, mx(-50, -72, k)]], ra: [[q * .5 * c, mx(-58, -72, k)], [q * c, mx(-50, -72, k)]], ll: [[-3 * c, -22], [-3 * c, -3]], lr: [[3 * c, -22], [5 * c, -3]] }); })() + crv(110, 270, 270, 270, -20, RD, 4 + w * .6) + [['I', I_ / 3.6, `${I_.toFixed(1)}`, BL], ['ω', w / 6, `${w.toFixed(1)}`, RD], ['I × ω', 1, '7.2', F]].map(([s, h, n_, c], i) => bar(400 + i * 90, 240, 56, h * 150, c) + L(400 + i * 90, 230 - h * 150, n_, 'm', 800, F, 25) + N(400 + i * 90, 270, s)).join('') + path('M360 240H620', 'none', 4); },
+  mix: { cap: 'Two objects with the same mass can have different I. It depends on where the mass is.', art: () => { const g = s => ring(90, 110, 50, C, 13) + circ(230, 110, 54, C, 3) + N(90, 192, 'hoop') + N(230, 192, 'disk') + s; return duo(g(N(160, 230, 'same mass, same I?')), g(N(160, 230, 'mr²  and  ½mr²')), 'Only the mass', 'Mass and place'); } },
+  turn: { q: 'A diver leaves the board with her body straight and then tucks into a ball. Draw both positions. When does she spin faster?', lines: 2, art: () => rect(20, 90, 130, 12, F, 2, 0) + path('M36 102V270', 'none', 8) + line(Array.from({ length: 30 }, (_, i) => [150 + i * 13, 100 - 260 * (i / 29) * (1 - i / 29 * 1.55)]), S, 4) + `<rect x="0" y="262" width="640" height="38" fill="${SKY}"/>` + [[230, 60], [390, 90]].map(([x, y], i) => circ(x, y, 34, W, 2.4, GR) + N(x, y + 8, i + 1)).join('') },
+  es: es('Hazlo con una silla giratoria y dos botellas de agua. Con el control, pide que calcule ω para I = 2.4.', '«Se empuja otra vez con el patín» y «misma masa, misma inercia» (E02).', 'She spins faster when she is tucked: her mass is closer to the axis, I is smaller and ω is bigger.')
+});
+}
