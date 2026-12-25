@@ -3,7 +3,7 @@
 .chips a.n{background:var(--clay);color:var(--deep)}
 .chips a.n:hover{background:var(--forest);color:var(--ivory)}
 .v2note{display:inline-block;margin-top:10px;font-size:14.5px;color:#dfe5d8;max-width:78ch}
-.an{width:100%;max-width:960px;background:var(--ivory);color:var(--deep);border-radius:8px;overflow:hidden;box-shadow:0 8px 28px #17282030;color-scheme:light}
+.an{width:100%;flex:none;scroll-margin-top:16px;border:1.5px solid var(--forest);background:var(--ivory);color:var(--deep);border-radius:8px;overflow:hidden;color-scheme:light}
 .an-t{background:var(--forest);color:var(--ivory);font:800 clamp(18px,2.6vw,26px)/1.15 var(--h);padding:14px 24px}
 .an-s{background:var(--white)}
 .an-s svg{width:100%;height:auto}
@@ -37,5 +37,7 @@
 .vg-t{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:16px;align-items:center;border-color:var(--forest)}
 .vg-t p{margin:4px 0 6px}
 @media(max-width:700px){.vg-g,.vg-t{grid-template-columns:minmax(0,1fr)}.an-t,.an-x,.an-b,.an-d{padding-inline:16px}.an-r{flex-basis:100%}.an-m dl{grid-template-columns:minmax(0,1fr);gap:2px}.an-m dd{margin-bottom:8px}}
-@media print{.piece.AN{display:none}}
+@media print{.an,.an-m{display:none}}
 .vg-d{flex:1;min-height:110px;border-style:dashed}
+.pc .copy+.copy{margin-left:0}.pc .copy:has(+.copy){margin-right:0}
+@media screen{.sheet:has(>.an){aspect-ratio:auto}}   /* la hoja crece en pantalla; impresa queda como en la v1.0 */

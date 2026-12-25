@@ -6,7 +6,7 @@ Responde a la observación del experto: los materiales tenían pocos ejemplos gr
 
 | Clave | Pieza | Qué trae |
 |---|---|---|
-| `AN` | Animación | De 3 a 4 pasos, cada uno con una pregunta para el alumno. Se detiene sola al terminar cada paso. 11 de las 21 tienen un control para cambiar un dato y ver qué pasa. Incluye notas para el maestro, en español |
+| `AN` | Animación | Va dentro de las Concept notes (fase Explain), después de la idea central y antes de la regla, para usarla mientras se enseña. De 3 a 4 pasos, cada uno con una pregunta para el alumno. Se detiene sola al terminar cada paso. 11 de las 21 tienen un control para cambiar un dato y ver qué pasa. Sus notas para el maestro, en español, están en la guía del maestro. Al imprimir no sale: las Concept notes quedan igual que en la v1.0 |
 | `VG` | Guía visual | Una hoja para imprimir: tres momentos de la animación, una confusión común en imágenes, un ejercicio sobre un dibujo y un espacio para dibujar |
 
 **Avance:** 21 temas. Química `CHEM-00` y `CHEM-01` (10); física `PHYS-00` y `PHYS-01` (11).
@@ -40,7 +40,7 @@ Responde a la observación del experto: los materiales tenían pocos ejemplos gr
 
 | Orden | Para qué |
 |---|---|
-| `await import('/v2.0/revisar.js'); await revisarV2('CHEM-02')` | Textos cortados, encimados o chicos en todos los cuadros, y guías que se pasan de la página. Debe dar `fallas: []` |
+| `await import('/v2.0/revisar.js'); await revisarV2('CHEM-02')` | Textos cortados, encimados o chicos en todos los cuadros, guías que se pasan de la página y contenido que se sale de su hoja. Debe dar `fallas: []` |
 | `cuadros(['CHEM-02.01'])` | Ver la animación completa en un mosaico. Recarga la página para volver |
 
 **Reglas de dibujo:** lienzo de 640 × 300 y texto de 21 o más. El color nunca es la única pista. Nada se mueve hasta que alguien pulsa *Play*. La confusión común siempre va a la izquierda con ✗ y la idea correcta a la derecha con ✓.

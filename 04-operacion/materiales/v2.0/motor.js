@@ -55,13 +55,13 @@ window.V2 = (() => {
   };
 
   /* ---------- Animación con controles ---------- */
-  const stage = o => `<div class="an" lang="en"><p class="an-t">${o.title}</p>
+  const stage = o => `<div class="an" id="${id(o.code)}-K1-AN" lang="en"><p class="an-t">${o.title}</p>
     <div class="an-s">${pic(o.draw(0, init(o)), o.title)}</div>
     <div class="an-x" aria-live="polite"><p class="an-c"></p><p class="an-q"></p></div>
     <div class="an-b"><button type="button" class="an-p">Play</button><div class="an-n" role="group" aria-label="Steps">${o.steps.map((_, i) => `<button type="button" data-i="${i}" aria-label="Step ${i + 1}">${i + 1}</button>`).join('')}</div>
       <label class="an-r"><span>Move through time</span><input type="range" min="0" max="${o.steps.length}" step="0.01" value="0"></label></div>
-    ${o.dial ? `<label class="an-d"><span>Try it: ${o.dial.label}</span><input type="range" min="${o.dial.min}" max="${o.dial.max}" step="${o.dial.step}" value="${o.dial.val}"><output></output></label>` : ''}</div>
-    <details class="an-m"><summary>Notas para el maestro (ciérralas antes de compartir pantalla)</summary><dl><dt>Cómo usarla</dt><dd>${inHtml(o.es.uso)}</dd><dt>Error que ayuda a corregir</dt><dd>${inHtml(o.es.error)}</dd><dt>Clave de «Your turn» (guía visual)</dt><dd lang="en">${inHtml(o.es.clave)}</dd></dl></details>`;
+    ${o.dial ? `<label class="an-d"><span>Try it: ${o.dial.label}</span><input type="range" min="${o.dial.min}" max="${o.dial.max}" step="${o.dial.step}" value="${o.dial.val}"><output></output></label>` : ''}</div>`;
+  const tips = o => `<details class="an-m" open><summary>Cómo usar la animación y la guía visual</summary><dl><dt>Cómo usarla</dt><dd>${inHtml(o.es.uso)}</dd><dt>Error que ayuda a corregir</dt><dd>${inHtml(o.es.error)}</dd><dt>Clave de «Your turn» (guía visual)</dt><dd lang="en">${inHtml(o.es.clave)}</dd></dl></details>`;
 
   let live = null;   // la animación que está corriendo
   const wire = (root, o) => {
@@ -94,17 +94,23 @@ window.V2 = (() => {
   };
 
   /* ---------- Se agrega al visor de la v1.0 ---------- */
-  const NEW = [['AN', 'Animación', 'Maestro, en pantalla · bloque 4 (explicación)'], ['VG', 'Guía visual', 'Alumno · bloques 4 y 5, para imprimir']];
+  const NEW = [['AN', 'Animación', 'dentro de las Concept notes'], ['VG', 'Guía visual', 'Alumno · bloques 4 y 5, para imprimir']];
+  /* La animación va dentro de las Concept notes (fase Explain), entre la idea central y la regla; sus notas, en la guía del maestro. */
   const sec = (o, [p, name, who], html) => { const s = document.createElement('section'), c = `${o.code}-K1-${p}`; s.className = 'piece v2 ' + p; s.id = id(c); s.innerHTML = `<div class="pc"><h3>${name} <em class="new">nueva en v2.0</em></h3><button type="button" class="copy" data-code="${c}" title="Copiar código">${c}</button><span>${who}</span></div>${html}`; return s; };
   const enhance = main => {
     main.querySelectorAll('.row-t').forEach(r => {
       const o = kits[r.querySelector('.cd').textContent], ch = r.querySelector('.chips'); if (!o || r.dataset.v2) return; r.dataset.v2 = 1;
-      ch.insertAdjacentHTML('afterbegin', NEW.map(([p, name]) => `<a class="n" href="#${id(o.code)}-K1-${p}" title="${o.code}-K1-${p} · ${name}">${p}</a>`).join(''));
+      const h = NEW.map(([p, name]) => `<a class="n" href="#${id(o.code)}-K1-${p}" title="${o.code}-K1-${p} · ${name}">${p}</a>`).join(''), c = ch.querySelector('a[href$="-CN"]');
+      c ? c.insertAdjacentHTML('afterend', h) : ch.insertAdjacentHTML('afterbegin', h);
     });
     const cn = main.querySelector('.piece[id$="-K1-CN"]'), code = cn && cn.id.slice(0, -6).replace(/-(\d\d)$/, '.$1'), o = kits[code];
     if (!o || main.querySelector('.v2')) return;
-    const a = sec(o, NEW[0], stage(o)), b = sec(o, NEW[1], sheet(o)); cn.before(a); cn.after(b); wire(a, o);
-    main.querySelector('.jump').insertAdjacentHTML('afterbegin', NEW.map(([p, name]) => `<a href="#${id(code)}-K1-${p}"><b>${name}</b></a>`).join(''));
+    cn.querySelector('.sheet > .pr').insertAdjacentHTML('afterend', stage(o)); wire(cn.querySelector('.an'), o);
+    cn.querySelector('.pc > .copy').insertAdjacentHTML('afterend', `<button type="button" class="copy" data-code="${code}-K1-AN" title="Copiar código">${code}-K1-AN</button>`);
+    cn.querySelector('.pc h3').insertAdjacentHTML('beforeend', ' <em class="new">con animación</em>');
+    cn.after(sec(o, NEW[1], sheet(o)));
+    main.querySelector('.piece[id$="-K1-TG"] .pc').insertAdjacentHTML('afterend', tips(o));
+    main.querySelector('.jump a[href$="-CN"]').insertAdjacentHTML('afterend', NEW.map(([p, name]) => `<a href="#${id(code)}-K1-${p}"><b>${name}</b></a>`).join(''));
     const h = location.hash.slice(1), g = h.length > 13 && document.getElementById(h); if (g) g.scrollIntoView();
   };
   const start = () => { const m = document.getElementById('kit'); new MutationObserver(() => enhance(m)).observe(m, { childList: true }); enhance(m); };

@@ -22,6 +22,9 @@ window.revisarV2 = async (u = '') => {
     see(o.mix.art(), `${o.code} mix`); see(o.turn.art(), `${o.code} turn`);
     location.hash = id(o.code) + '-K1-VG'; await new Promise(r => setTimeout(r, 90));
     const s = document.querySelector('.vg'); if (!s) { add(o.code, 'sin guía'); continue; }
+    if (!document.querySelector('[id$="-K1-CN"] .sheet > .an')) add(o.code, 'la animación no está dentro de las Concept notes');
+    document.querySelectorAll('.piece .sheet').forEach(h => { if (h.lastElementChild.getBoundingClientRect().bottom > h.getBoundingClientRect().bottom - 4) add(o.code, 'el contenido se sale de la hoja ' + h.parentNode.id.slice(-2)); });
+    if (!document.querySelector('[id$="-K1-TG"] > .an-m')) add(o.code, 'faltan las notas en la guía del maestro');
     if (innerWidth > 900) { const h = s.getBoundingClientRect().height; s.style.aspectRatio = "auto"; const l = Math.round(h - s.getBoundingClientRect().height); s.style.aspectRatio = ""; margen = Math.min(margen, l); if (l < 5) add(o.code, `la guía se pasa de la página (${l} px)`); }
     if (document.scrollingElement.scrollWidth > innerWidth) add(o.code, 'la página se desborda a lo ancho');
   }

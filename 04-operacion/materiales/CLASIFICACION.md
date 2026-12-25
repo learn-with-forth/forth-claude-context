@@ -26,7 +26,7 @@ El código puede acortarse: `CHEM-02.03` es el tema y `CHEM-02.03-K1` es el kit 
 |---|---|---|---|---|
 | `SL` | Diapositiva del hook (*slide*) | Maestro, en pantalla | Engage, Predict | Inglés |
 | `HC` | Science Hook card | Alumno | Engage, Predict, Assess | Inglés |
-| `AN` | Animación por pasos (v2.0) | Maestro, en pantalla | Explain | Inglés, con notas en español |
+| `AN` | Animación por pasos (v2.0), dentro de las Concept notes | Maestro, en pantalla | Explain | Inglés, con notas en español en la guía del maestro |
 | `CN` | Concept notes | Alumno | Explain | Inglés |
 | `VG` | Guía visual (v2.0) | Alumno | Explain, Apply | Inglés |
 | `PR` | Practice | Alumno | Apply, Transfer | Inglés |
